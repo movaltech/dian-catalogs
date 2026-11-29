@@ -51,8 +51,8 @@
     {
         "code": "2026",
         "name": "SMMLV 2026",
-        "description": "Salario Mínimo Mensual Legal Vigente en Colombia, año 2026, en pesos colombianos.",
+        "description": "Salario Mínimo Mensual Legal Vigente en Colombia, año 2026, en pesos colombianos (Decreto 1469 de 2025; Decreto 0159 de 2026, transitorio, lo mantiene).",
         "year": 2026,
-        "value_cents": 150000000
+        "value_cents": 175090500
     }
 ]

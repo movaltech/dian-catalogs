@@ -1,0 +1,12 @@
+[
+    {
+        "code": "00",
+        "name": "No Aplica",
+        "description": "Subtipo de trabajador (SubTipoTrabajador): No Aplica (tabla 5.5.4, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "01",
+        "name": "Dependiente pensionado por vejez activo",
+        "description": "Subtipo de trabajador (SubTipoTrabajador): Dependiente pensionado por vejez activo (tabla 5.5.4, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    }
+]

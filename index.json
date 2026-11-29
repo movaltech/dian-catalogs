@@ -1,5 +1,5 @@
 {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "updated": "2026-11-29",
     "catalogs": [
         {
@@ -181,6 +181,90 @@
             "file": "catalogs/holidays.json",
             "description": "Días festivos de Colombia por año (Ley 51 de 1983), de 2024 a 2035. code = la fecha (AAAA-MM-DD); para contar días hábiles, como los tres del reclamo de una factura (Decreto 1074 de 2015, art. 2.2.2.53.4)",
             "rows": 214
+        },
+        {
+            "id": "transport_allowance",
+            "file": "catalogs/transport_allowance.json",
+            "description": "Auxilio de transporte por año, en centavos de peso, para quien devenga hasta dos salarios mínimos",
+            "rows": 8
+        },
+        {
+            "id": "payroll_periods",
+            "file": "catalogs/payroll_periods.json",
+            "description": "Periodo de nómina (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0): PeriodoNomina",
+            "rows": 6
+        },
+        {
+            "id": "contract_types",
+            "file": "catalogs/contract_types.json",
+            "description": "Tipo de contrato (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0): TipoContrato",
+            "rows": 5
+        },
+        {
+            "id": "worker_types",
+            "file": "catalogs/worker_types.json",
+            "description": "Tipo de trabajador (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0): TipoTrabajador",
+            "rows": 16
+        },
+        {
+            "id": "worker_subtypes",
+            "file": "catalogs/worker_subtypes.json",
+            "description": "Subtipo de trabajador (tabla 5.5.4, Anexo Técnico Nómina Electrónica V1.0): SubTipoTrabajador",
+            "rows": 2
+        },
+        {
+            "id": "overtime_types",
+            "file": "catalogs/overtime_types.json",
+            "description": "Tipo de hora extra o recargo (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0) con el Porcentaje que exige la regla NIE077 en el XML",
+            "rows": 7
+        },
+        {
+            "id": "disability_types",
+            "file": "catalogs/disability_types.json",
+            "description": "Tipo de incapacidad (tabla 5.5.6, Anexo Técnico Nómina Electrónica V1.0)",
+            "rows": 3
+        },
+        {
+            "id": "payroll_xml_types",
+            "file": "catalogs/payroll_xml_types.json",
+            "description": "Tipo de XML de nómina (tabla 5.5.7, Anexo Técnico Nómina Electrónica V1.0): 102 y 103",
+            "rows": 2
+        },
+        {
+            "id": "payroll_note_types",
+            "file": "catalogs/payroll_note_types.json",
+            "description": "Tipo de nota de ajuste de nómina (tabla 5.5.8, Anexo Técnico Nómina Electrónica V1.0): Reemplazar o Eliminar",
+            "rows": 2
+        },
+        {
+            "id": "overtime_rates",
+            "file": "catalogs/overtime_rates.json",
+            "description": "Recargos de horas extra, nocturnas, dominicales y festivas que se pagan por ley, por período de vigencia (CST arts. 168 y 179; Ley 2466 de 2025). concept = código de la tabla 5.5.5",
+            "rows": 19
+        },
+        {
+            "id": "working_time",
+            "file": "catalogs/working_time.json",
+            "description": "Jornada máxima semanal (Ley 2101 de 2021) e inicio y fin del trabajo nocturno (Ley 2466 de 2025), por período de vigencia",
+            "rows": 8
+        },
+        {
+            "id": "payroll_withholding_table",
+            "file": "catalogs/payroll_withholding_table.json",
+            "description": "Tabla de retención en la fuente sobre ingresos laborales, procedimiento 1 (art. 383 ET), en UVT",
+            "rows": 7
+        },
+        {
+            "id": "solidarity_fund_rates",
+            "file": "catalogs/solidarity_fund_rates.json",
+            "description": "Aporte al Fondo de Solidaridad Pensional según el ingreso base en salarios mínimos (Ley 797 de 2003)",
+            "rows": 6
+        },
+        {
+            "id": "payroll_contribution_rates",
+            "file": "catalogs/payroll_contribution_rates.json",
+            "description": "Aportes a salud y pensión del trabajador y del empleador, y parafiscales (caja, ICBF, SENA)",
+            "rows": 7
         }
     ]
 }

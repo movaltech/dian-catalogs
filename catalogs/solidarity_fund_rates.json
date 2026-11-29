@@ -1,0 +1,55 @@
+[
+    {
+        "code": "01",
+        "name": "Fondo de Solidaridad Pensional 1,0%",
+        "description": "Aporte del trabajador al Fondo de Solidaridad Pensional cuando su ingreso base de cotización va desde 4 hasta menos de 16 salarios mínimos.",
+        "rate_bp": 100,
+        "from_smmlv": 4,
+        "source": "Ley 100 de 1993 art. 27, modificado por la Ley 797 de 2003 art. 8",
+        "to_smmlv": 16
+    },
+    {
+        "code": "02",
+        "name": "Fondo de Solidaridad Pensional 1,2%",
+        "description": "Aporte del trabajador al Fondo de Solidaridad Pensional cuando su ingreso base de cotización va desde 16 hasta menos de 17 salarios mínimos.",
+        "rate_bp": 120,
+        "from_smmlv": 16,
+        "source": "Ley 100 de 1993 art. 27, modificado por la Ley 797 de 2003 art. 8",
+        "to_smmlv": 17
+    },
+    {
+        "code": "03",
+        "name": "Fondo de Solidaridad Pensional 1,4%",
+        "description": "Aporte del trabajador al Fondo de Solidaridad Pensional cuando su ingreso base de cotización va desde 17 hasta menos de 18 salarios mínimos.",
+        "rate_bp": 140,
+        "from_smmlv": 17,
+        "source": "Ley 100 de 1993 art. 27, modificado por la Ley 797 de 2003 art. 8",
+        "to_smmlv": 18
+    },
+    {
+        "code": "04",
+        "name": "Fondo de Solidaridad Pensional 1,6%",
+        "description": "Aporte del trabajador al Fondo de Solidaridad Pensional cuando su ingreso base de cotización va desde 18 hasta menos de 19 salarios mínimos.",
+        "rate_bp": 160,
+        "from_smmlv": 18,
+        "source": "Ley 100 de 1993 art. 27, modificado por la Ley 797 de 2003 art. 8",
+        "to_smmlv": 19
+    },
+    {
+        "code": "05",
+        "name": "Fondo de Solidaridad Pensional 1,8%",
+        "description": "Aporte del trabajador al Fondo de Solidaridad Pensional cuando su ingreso base de cotización va desde 19 hasta menos de 20 salarios mínimos.",
+        "rate_bp": 180,
+        "from_smmlv": 19,
+        "source": "Ley 100 de 1993 art. 27, modificado por la Ley 797 de 2003 art. 8",
+        "to_smmlv": 20
+    },
+    {
+        "code": "06",
+        "name": "Fondo de Solidaridad Pensional 2,0%",
+        "description": "Aporte del trabajador al Fondo de Solidaridad Pensional cuando su ingreso base de cotización va desde 20 salarios mínimos.",
+        "rate_bp": 200,
+        "from_smmlv": 20,
+        "source": "Ley 100 de 1993 art. 27, modificado por la Ley 797 de 2003 art. 8"
+    }
+]

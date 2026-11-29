@@ -1,0 +1,27 @@
+[
+    {
+        "code": "1",
+        "name": "Termino Fijo",
+        "description": "Tipo de contrato (TipoContrato): Termino Fijo (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "2",
+        "name": "Término Indefinido",
+        "description": "Tipo de contrato (TipoContrato): Término Indefinido (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "3",
+        "name": "Obra o Labor",
+        "description": "Tipo de contrato (TipoContrato): Obra o Labor (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "4",
+        "name": "Aprendizaje",
+        "description": "Tipo de contrato (TipoContrato): Aprendizaje (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "5",
+        "name": "Prácticas o Pasantías",
+        "description": "Tipo de contrato (TipoContrato): Prácticas o Pasantías (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    }
+]

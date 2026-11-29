@@ -1,0 +1,71 @@
+[
+    {
+        "code": "01",
+        "name": "Rango 1 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual hasta 95 UVT: no hay retención.",
+        "rate_bp": 0,
+        "from_uvt": 0,
+        "plus_uvt": 0,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019",
+        "to_uvt": 95
+    },
+    {
+        "code": "02",
+        "name": "Rango 2 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual más de 95 UVT hasta 150: (19% del exceso sobre 95 UVT).",
+        "rate_bp": 1900,
+        "from_uvt": 95,
+        "plus_uvt": 0,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019",
+        "to_uvt": 150
+    },
+    {
+        "code": "03",
+        "name": "Rango 3 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual más de 150 UVT hasta 360: (28% del exceso sobre 150 UVT) + 10 UVT.",
+        "rate_bp": 2800,
+        "from_uvt": 150,
+        "plus_uvt": 10,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019",
+        "to_uvt": 360
+    },
+    {
+        "code": "04",
+        "name": "Rango 4 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual más de 360 UVT hasta 640: (33% del exceso sobre 360 UVT) + 69 UVT.",
+        "rate_bp": 3300,
+        "from_uvt": 360,
+        "plus_uvt": 69,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019",
+        "to_uvt": 640
+    },
+    {
+        "code": "05",
+        "name": "Rango 5 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual más de 640 UVT hasta 945: (35% del exceso sobre 640 UVT) + 162 UVT.",
+        "rate_bp": 3500,
+        "from_uvt": 640,
+        "plus_uvt": 162,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019",
+        "to_uvt": 945
+    },
+    {
+        "code": "06",
+        "name": "Rango 6 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual más de 945 UVT hasta 2300: (37% del exceso sobre 945 UVT) + 268 UVT.",
+        "rate_bp": 3700,
+        "from_uvt": 945,
+        "plus_uvt": 268,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019",
+        "to_uvt": 2300
+    },
+    {
+        "code": "07",
+        "name": "Rango 7 del art. 383 ET",
+        "description": "Ingreso laboral gravado mensual más de 2300 UVT: (39% del exceso sobre 2300 UVT) + 770 UVT.",
+        "rate_bp": 3900,
+        "from_uvt": 2300,
+        "plus_uvt": 770,
+        "source": "Estatuto Tributario art. 383, modificado por la Ley 2010 de 2019"
+    }
+]

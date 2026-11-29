@@ -1,0 +1,32 @@
+[
+    {
+        "code": "1",
+        "name": "Semanal",
+        "description": "Periodo de nómina (PeriodoNomina): Semanal (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "2",
+        "name": "Decenal",
+        "description": "Periodo de nómina (PeriodoNomina): Decenal (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "3",
+        "name": "Catorcenal",
+        "description": "Periodo de nómina (PeriodoNomina): Catorcenal (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "4",
+        "name": "Quincenal",
+        "description": "Periodo de nómina (PeriodoNomina): Quincenal (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "5",
+        "name": "Mensual",
+        "description": "Periodo de nómina (PeriodoNomina): Mensual (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "6",
+        "name": "Otro",
+        "description": "Periodo de nómina (PeriodoNomina): Otro (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    }
+]

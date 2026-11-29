@@ -1,0 +1,134 @@
+package catalogs
+
+import (
+	"fmt"
+	"testing"
+)
+
+// TestPayrollTablesMatchAnnex checks the electronic payroll annex's tables 5.5.1 to 5.5.8 by
+// their size and a code of each.
+func TestPayrollTablesMatchAnnex(t *testing.T) {
+	for _, c := range []struct {
+		id, code, name string
+		rows           int
+	}{
+		{PayrollPeriods, "4", "Quincenal", 6},
+		{ContractTypes, "2", "Término Indefinido", 5},
+		{WorkerTypes, "01", "Dependiente", 16},
+		{WorkerSubtypes, "00", "No Aplica", 2},
+		{OvertimeTypes, "5", "Hora Recargo Diurno Dominical y Festivos", 7},
+		{DisabilityTypes, "1", "Común", 3},
+		{PayrollXMLTypes, "103", "NominaIndividualDeAjuste", 2},
+		{PayrollNoteTypes, "2", "Eliminar", 2},
+	} {
+		if n := len(All(c.id)); n != c.rows {
+			t.Errorf("%s: %d rows, want %d", c.id, n, c.rows)
+		}
+		if e, _ := Get(c.id, c.code); e.Name != c.name {
+			t.Errorf("%s %s: name %q, want %q", c.id, c.code, e.Name, c.name)
+		}
+	}
+	if e, _ := Get(OvertimeTypes, "5"); e.Concept != "HRDDF" || e.RateBp != 7500 {
+		t.Errorf("overtime type 5 = %+v, want HRDDF at 7500", e)
+	}
+}
+
+// TestPeriodsInForce checks that each concept of the catalogs kept by period has exactly one
+// row in force on every day from 2023 to 2028.
+func TestPeriodsInForce(t *testing.T) {
+	concepts := map[string][]string{
+		OvertimeRates: {"1", "2", "3", "4", "5", "6", "7"},
+		WorkingTime:   {"weekly_hours", "night_start", "night_end"},
+	}
+	for id, want := range concepts {
+		for y := 2023; y <= 2028; y++ {
+			for m := 1; m <= 12; m++ {
+				for d := 1; d <= 28; d++ {
+					date := fmt.Sprintf("%d-%02d-%02d", y, m, d)
+					seen := map[string]int{}
+					for _, e := range On(id, date) {
+						seen[e.Concept]++
+					}
+					for _, c := range want {
+						if seen[c] != 1 {
+							t.Fatalf("%s %s on %s: %d rows in force", id, c, date, seen[c])
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+func TestOvertimeRatesFollowLey2466(t *testing.T) {
+	rate := func(code, date string) int {
+		for _, e := range On(OvertimeRates, date) {
+			if e.Concept == code {
+				return e.RateBp
+			}
+		}
+		return -1
+	}
+	for _, c := range []struct {
+		code, date string
+		bp         int
+	}{
+		{"5", "2025-06-30", 7500}, {"5", "2025-07-01", 8000}, {"5", "2026-07-01", 9000}, {"5", "2027-07-01", 10000},
+		{"4", "2026-07-01", 11500}, {"6", "2026-07-01", 16500}, {"7", "2026-07-01", 12500}, {"3", "2027-07-01", 3500},
+	} {
+		if got := rate(c.code, c.date); got != c.bp {
+			t.Errorf("overtime %s on %s = %d, want %d", c.code, c.date, got, c.bp)
+		}
+	}
+	hours := func(concept, date string) int {
+		for _, e := range On(WorkingTime, date) {
+			if e.Concept == concept {
+				return e.Hours
+			}
+		}
+		return -1
+	}
+	if h := hours("weekly_hours", "2026-07-15"); h != 42 {
+		t.Errorf("weekly hours on 2026-07-15 = %d, want 42", h)
+	}
+	if h := hours("night_start", "2025-12-25"); h != 19 {
+		t.Errorf("night start on 2025-12-25 = %d, want 19", h)
+	}
+}
+
+// TestRangesAreContiguous checks that the withholding table and the solidarity fund scales
+// leave no gap: each range starts where the one before ends, and only the last is open.
+func TestRangesAreContiguous(t *testing.T) {
+	w := All(PayrollWithholdingTable)
+	for i, e := range w {
+		if i > 0 && e.FromUVT != w[i-1].ToUVT {
+			t.Errorf("withholding range %s starts at %d, the one before ends at %d", e.Code, e.FromUVT, w[i-1].ToUVT)
+		}
+		if (e.ToUVT == 0) != (i == len(w)-1) {
+			t.Errorf("withholding range %s: only the last is open", e.Code)
+		}
+	}
+	if w[0].FromUVT != 0 || w[0].RateBp != 0 || w[len(w)-1].RateBp != 3900 {
+		t.Errorf("withholding table ends = %+v, %+v", w[0], w[len(w)-1])
+	}
+	f := All(SolidarityFundRates)
+	for i, e := range f {
+		if i > 0 && e.FromSMMLV != f[i-1].ToSMMLV {
+			t.Errorf("solidarity range %s starts at %d, the one before ends at %d", e.Code, e.FromSMMLV, f[i-1].ToSMMLV)
+		}
+	}
+	if f[0].FromSMMLV != 4 || f[0].RateBp != 100 || f[len(f)-1].ToSMMLV != 0 {
+		t.Errorf("solidarity scales ends = %+v, %+v", f[0], f[len(f)-1])
+	}
+}
+
+func TestPayrollValues2026(t *testing.T) {
+	if e, _ := Get(TransportAllowance, "2026"); e.ValueCents != 24909500 || e.Year != 2026 {
+		t.Errorf("transport allowance 2026 = %+v", e)
+	}
+	for code, bp := range map[string]int{"health-employee": 400, "health-employer": 850, "pension-employer": 1200, "sena-employer": 200} {
+		if e, _ := Get(PayrollContributionRates, code); e.RateBp != bp {
+			t.Errorf("%s = %d, want %d", code, e.RateBp, bp)
+		}
+	}
+}

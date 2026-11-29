@@ -1,0 +1,51 @@
+[
+    {
+        "code": "1",
+        "name": "Hora Extra Diurna",
+        "description": "Tipo de hora extra o recargo HED (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HED",
+        "rate_bp": 2500
+    },
+    {
+        "code": "2",
+        "name": "Hora Extra Nocturna",
+        "description": "Tipo de hora extra o recargo HEN (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HEN",
+        "rate_bp": 7500
+    },
+    {
+        "code": "3",
+        "name": "Hora Recargo Nocturno",
+        "description": "Tipo de hora extra o recargo HRN (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HRN",
+        "rate_bp": 3500
+    },
+    {
+        "code": "4",
+        "name": "Hora Extra Diurna Dominical y Festivos",
+        "description": "Tipo de hora extra o recargo HEDDF (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HEDDF",
+        "rate_bp": 10000
+    },
+    {
+        "code": "5",
+        "name": "Hora Recargo Diurno Dominical y Festivos",
+        "description": "Tipo de hora extra o recargo HRDDF (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HRDDF",
+        "rate_bp": 7500
+    },
+    {
+        "code": "6",
+        "name": "Hora Extra Nocturna Dominical y Festivos",
+        "description": "Tipo de hora extra o recargo HENDF (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HENDF",
+        "rate_bp": 15000
+    },
+    {
+        "code": "7",
+        "name": "Hora Recargo Nocturno Dominical y Festivos",
+        "description": "Tipo de hora extra o recargo HRNDF (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)). rate_bp es el Porcentaje de la tabla, el que la regla NIE077 exige en el XML; el recargo que se paga por ley está en overtime_rates.",
+        "concept": "HRNDF",
+        "rate_bp": 11000
+    }
+]

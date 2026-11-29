@@ -1,0 +1,82 @@
+[
+    {
+        "code": "01",
+        "name": "Dependiente",
+        "description": "Tipo de trabajador (TipoTrabajador): Dependiente (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "02",
+        "name": "Servicio domestico",
+        "description": "Tipo de trabajador (TipoTrabajador): Servicio domestico (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "04",
+        "name": "Madre comunitaria",
+        "description": "Tipo de trabajador (TipoTrabajador): Madre comunitaria (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "12",
+        "name": "Aprendices del Sena en etapa lectiva",
+        "description": "Tipo de trabajador (TipoTrabajador): Aprendices del Sena en etapa lectiva (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "18",
+        "name": "Funcionarios públicos sin tope máximo de ibc",
+        "description": "Tipo de trabajador (TipoTrabajador): Funcionarios públicos sin tope máximo de ibc (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "19",
+        "name": "Aprendices del SENA en etapa productiva",
+        "description": "Tipo de trabajador (TipoTrabajador): Aprendices del SENA en etapa productiva (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "21",
+        "name": "Estudiantes de postgrado en salud",
+        "description": "Tipo de trabajador (TipoTrabajador): Estudiantes de postgrado en salud (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "22",
+        "name": "Profesor de establecimiento particular",
+        "description": "Tipo de trabajador (TipoTrabajador): Profesor de establecimiento particular (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "23",
+        "name": "Estudiantes aportes solo riesgos laborales",
+        "description": "Tipo de trabajador (TipoTrabajador): Estudiantes aportes solo riesgos laborales (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "30",
+        "name": "Dependiente entidades o universidades públicas con régimen especial en salud",
+        "description": "Tipo de trabajador (TipoTrabajador): Dependiente entidades o universidades públicas con régimen especial en salud (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "31",
+        "name": "Cooperados o pre cooperativas de trabajo asociado",
+        "description": "Tipo de trabajador (TipoTrabajador): Cooperados o pre cooperativas de trabajo asociado (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "47",
+        "name": "Trabajador dependiente de entidad beneficiaria del sistema general de participaciones - aportes patronales",
+        "description": "Tipo de trabajador (TipoTrabajador): Trabajador dependiente de entidad beneficiaria del sistema general de participaciones - aportes patronales (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "51",
+        "name": "Trabajador de tiempo parcial",
+        "description": "Tipo de trabajador (TipoTrabajador): Trabajador de tiempo parcial (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "54",
+        "name": "Pre pensionado de entidad en liquidación.",
+        "description": "Tipo de trabajador (TipoTrabajador): Pre pensionado de entidad en liquidación. (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "56",
+        "name": "Pre pensionado con aporte voluntario a salud",
+        "description": "Tipo de trabajador (TipoTrabajador): Pre pensionado con aporte voluntario a salud (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "58",
+        "name": "Estudiantes de prácticas laborales en el sector público",
+        "description": "Tipo de trabajador (TipoTrabajador): Estudiantes de prácticas laborales en el sector público (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    }
+]

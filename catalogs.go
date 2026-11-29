@@ -116,6 +116,55 @@ const (
 	// a buyer has to claim an invoice after receiving the goods (Decreto 1074 de 2015, art.
 	// 2.2.2.53.4): IsValid(Holidays, date) says whether a date is one. Weekends are not listed.
 	Holidays = "holidays"
+
+	// TransportAllowance is the monthly auxilio de transporte of each year, keyed by year like
+	// SMMLV: ValueCents is paid to whoever earns up to two minimum wages (Ley 15 de 1959).
+	TransportAllowance = "transport_allowance"
+
+	// PayrollPeriods, ContractTypes, WorkerTypes, WorkerSubtypes, DisabilityTypes,
+	// PayrollXMLTypes and PayrollNoteTypes are tables 5.5.1 to 5.5.8 of the electronic payroll
+	// annex V1.0 (Resolución 000013 de 2021), keyed by DIAN's code.
+	PayrollPeriods   = "payroll_periods"
+	ContractTypes    = "contract_types"
+	WorkerTypes      = "worker_types"
+	WorkerSubtypes   = "worker_subtypes"
+	DisabilityTypes  = "disability_types"
+	PayrollXMLTypes  = "payroll_xml_types"
+	PayrollNoteTypes = "payroll_note_types"
+
+	// OvertimeTypes is table 5.5.5: Concept is the XML element (HED, HEN, HRN, HEDDF, HRDDF,
+	// HENDF, HRNDF) and RateBp the table's Porcentaje, the one rule NIE077 requires in the
+	// element's @Porcentaje. It keeps the 75% Sunday surcharge of 2021; what is paid by law is in
+	// OvertimeRates.
+	OvertimeTypes = "overtime_types"
+
+	// OvertimeRates are the surcharges paid by law over the ordinary hour (CST arts. 168 and
+	// 179, Ley 2466 de 2025), one row per OvertimeTypes code (Concept) and period in force
+	// (ValidFrom, ValidTo). A combined one (Sunday overtime) adds the Sunday surcharge to the
+	// overtime one, as table 5.5.5 does. The code is the type's code, plus "-{valid_from}" for a
+	// period. On(OvertimeRates, date) returns the ones in force.
+	OvertimeRates = "overtime_rates"
+
+	// WorkingTime holds the legal working time by period in force: Concept "weekly_hours" (the
+	// maximum ordinary week, Ley 2101 de 2021), "night_start" and "night_end" (the hour night
+	// work starts and ends, Ley 2466 de 2025), each with Hours.
+	WorkingTime = "working_time"
+
+	// PayrollWithholdingTable is the monthly withholding table on labor income of art. 383 of
+	// the Estatuto Tributario (procedure 1): for a taxable income above FromUVT and up to ToUVT
+	// (0 when open), the withholding is RateBp of the excess over FromUVT plus PlusUVT, in UVT.
+	PayrollWithholdingTable = "payroll_withholding_table"
+
+	// SolidarityFundRates are the employee's contribution to the Fondo de Solidaridad Pensional
+	// (Ley 797 de 2003): RateBp for a contribution base from FromSMMLV up to less than ToSMMLV
+	// minimum wages (0 when open). Below 4 there is none.
+	SolidarityFundRates = "solidarity_fund_rates"
+
+	// PayrollContributionRates are the social security and parafiscal rates over the
+	// contribution base, keyed by "{concept}-{payee}": Concept "health", "pension",
+	// "family_fund", "icbf" or "sena", Payee "employee" or "employer", RateBp and Source.
+	// Exemptions (art. 114-1 ET) are the caller's rule. ARL is in ARLRates.
+	PayrollContributionRates = "payroll_contribution_rates"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
@@ -175,6 +224,17 @@ type Entry struct {
 	ValidFrom     string `json:"valid_from,omitempty"`
 	ValidTo       string `json:"valid_to,omitempty"`
 	Source        string `json:"source,omitempty"`
+
+	// FromUVT, ToUVT and PlusUVT are set only by PayrollWithholdingTable, FromSMMLV and ToSMMLV
+	// only by SolidarityFundRates (see their doc comments). A To of 0 means the range is open.
+	FromUVT   int `json:"from_uvt,omitempty"`
+	ToUVT     int `json:"to_uvt,omitempty"`
+	PlusUVT   int `json:"plus_uvt,omitempty"`
+	FromSMMLV int `json:"from_smmlv,omitempty"`
+	ToSMMLV   int `json:"to_smmlv,omitempty"`
+	// Hours is set only by WorkingTime: the weekly hours, or the hour of the day (0-23) night
+	// work starts or ends.
+	Hours int `json:"hours,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
@@ -187,8 +247,14 @@ func (e Entry) InForce(date string) bool {
 // WithholdingRatesOn returns the WithholdingRates rows in force on date ("YYYY-MM-DD"),
 // sorted by code.
 func WithholdingRatesOn(date string) []Entry {
+	return On(WithholdingRates, date)
+}
+
+// On returns the entries of a catalog in force on date ("YYYY-MM-DD"), sorted by code: the
+// ones whose ValidFrom and ValidTo include it, and those without either.
+func On(catalogID, date string) []Entry {
 	var out []Entry
-	for _, e := range All(WithholdingRates) {
+	for _, e := range All(catalogID) {
 		if e.InForce(date) {
 			out = append(out, e)
 		}

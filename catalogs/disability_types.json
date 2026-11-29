@@ -1,0 +1,17 @@
+[
+    {
+        "code": "1",
+        "name": "Común",
+        "description": "Tipo de incapacidad (Incapacidad/@Tipo): Común (tabla 5.5.6, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "2",
+        "name": "Profesional",
+        "description": "Tipo de incapacidad (Incapacidad/@Tipo): Profesional (tabla 5.5.6, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "3",
+        "name": "Laboral",
+        "description": "Tipo de incapacidad (Incapacidad/@Tipo): Laboral (tabla 5.5.6, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "code": "1",
+        "name": "Reemplazar",
+        "description": "Tipo de nota de ajuste (TipoNota, tabla 5.5.8, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)): corrige un documento de nómina o una nota de ajuste por errores aritméticos, contables o de contenido."
+    },
+    {
+        "code": "2",
+        "name": "Eliminar",
+        "description": "Tipo de nota de ajuste (TipoNota, tabla 5.5.8, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021)): invalida un documento enviado por error contable o de procedimiento; el documento sigue en la base de DIAN, marcado."
+    }
+]

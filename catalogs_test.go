@@ -36,8 +36,8 @@ func TestIndexMatchesEmbeddedFiles(t *testing.T) {
 
 func TestCatalogIDsMatchesIndex(t *testing.T) {
 	ids := CatalogIDs()
-	if len(ids) != 30 {
-		t.Fatalf("expected 30 catalogs, got %d: %v", len(ids), ids)
+	if len(ids) != 44 {
+		t.Fatalf("expected 44 catalogs, got %d: %v", len(ids), ids)
 	}
 }
 
@@ -128,8 +128,8 @@ func TestGetSMMLVHasValue(t *testing.T) {
 	if !ok {
 		t.Fatal("expected smmlv 2026 to exist")
 	}
-	if entry.ValueCents != 150000000 {
-		t.Fatalf("entry.ValueCents = %d, want 150000000", entry.ValueCents)
+	if entry.ValueCents != 175090500 {
+		t.Fatalf("entry.ValueCents = %d, want 175090500", entry.ValueCents)
 	}
 }
 

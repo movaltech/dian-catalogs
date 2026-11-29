@@ -5,6 +5,31 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.0] - 2026-11-29
+
+### Added
+
+- The electronic payroll annex V1.0's tables (Resolución 000013 de 2021): `payroll_periods`
+  (5.5.1), `contract_types` (5.5.2), `worker_types` (5.5.3), `worker_subtypes` (5.5.4),
+  `overtime_types` (5.5.5, with the table's Porcentaje that rule NIE077 requires in the XML),
+  `disability_types` (5.5.6), `payroll_xml_types` (5.5.7) and `payroll_note_types` (5.5.8).
+- `transport_allowance`: the monthly auxilio de transporte from 2019 to 2026, with its decree.
+- `overtime_rates`: the overtime, night, Sunday and holiday surcharges paid by law, by period:
+  the Sunday surcharge goes from 75% to 80% on 1 July 2025, 90% on 1 July 2026 and 100% on
+  1 July 2027 (Ley 2466 de 2025, art. 14), and the combined ones add it to the overtime one.
+- `working_time`: the maximum week (48 to 42 hours, Ley 2101 de 2021) and the hours night work
+  starts and ends (19:00 from 25 December 2025, Ley 2466 de 2025), by period.
+- `payroll_withholding_table`: the withholding table on labor income of art. 383 ET, in UVT.
+- `solidarity_fund_rates`: the Fondo de Solidaridad Pensional scales (Ley 797 de 2003).
+- `payroll_contribution_rates`: health, pension, family fund, ICBF and SENA rates.
+- `Entry` fields `FromUVT`, `ToUVT`, `PlusUVT`, `FromSMMLV`, `ToSMMLV` and `Hours`, and
+  `On(catalogID, date)`, the rows of any catalog in force on a date.
+
+### Fixed
+
+- `smmlv` 2026 is $1.750.905 (Decreto 1469 de 2025, kept by the transitory Decreto 0159 de
+  2026), not $1.500.000.
+
 ## [2.3.0] - 2026-11-29
 
 ### Added

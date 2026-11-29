@@ -1,0 +1,76 @@
+[
+    {
+        "code": "weekly_hours",
+        "name": "Jornada máxima semanal de 48 horas",
+        "description": "Jornada ordinaria máxima legal: 48 horas a la semana.",
+        "concept": "weekly_hours",
+        "hours": 48,
+        "source": "CST art. 161",
+        "valid_to": "2023-07-14"
+    },
+    {
+        "code": "weekly_hours-2023-07-15",
+        "name": "Jornada máxima semanal de 47 horas",
+        "description": "Jornada ordinaria máxima legal: 47 horas a la semana.",
+        "concept": "weekly_hours",
+        "hours": 47,
+        "source": "Ley 2101 de 2021",
+        "valid_from": "2023-07-15",
+        "valid_to": "2024-07-14"
+    },
+    {
+        "code": "weekly_hours-2024-07-15",
+        "name": "Jornada máxima semanal de 46 horas",
+        "description": "Jornada ordinaria máxima legal: 46 horas a la semana.",
+        "concept": "weekly_hours",
+        "hours": 46,
+        "source": "Ley 2101 de 2021",
+        "valid_from": "2024-07-15",
+        "valid_to": "2025-07-14"
+    },
+    {
+        "code": "weekly_hours-2025-07-15",
+        "name": "Jornada máxima semanal de 44 horas",
+        "description": "Jornada ordinaria máxima legal: 44 horas a la semana.",
+        "concept": "weekly_hours",
+        "hours": 44,
+        "source": "Ley 2101 de 2021",
+        "valid_from": "2025-07-15",
+        "valid_to": "2026-07-14"
+    },
+    {
+        "code": "weekly_hours-2026-07-15",
+        "name": "Jornada máxima semanal de 42 horas",
+        "description": "Jornada ordinaria máxima legal: 42 horas a la semana.",
+        "concept": "weekly_hours",
+        "hours": 42,
+        "source": "Ley 2101 de 2021",
+        "valid_from": "2026-07-15"
+    },
+    {
+        "code": "night_start",
+        "name": "Inicio del trabajo nocturno a las 21:00",
+        "description": "El trabajo nocturno va de las 21:00 a las 06:00.",
+        "concept": "night_start",
+        "hours": 21,
+        "source": "CST art. 160 (Ley 1846 de 2017)",
+        "valid_to": "2025-12-24"
+    },
+    {
+        "code": "night_start-2025-12-25",
+        "name": "Inicio del trabajo nocturno a las 19:00",
+        "description": "El trabajo nocturno va de las 19:00 a las 06:00.",
+        "concept": "night_start",
+        "hours": 19,
+        "source": "CST art. 160, modificado por la Ley 2466 de 2025, art. 10",
+        "valid_from": "2025-12-25"
+    },
+    {
+        "code": "night_end",
+        "name": "Fin del trabajo nocturno a las 06:00",
+        "description": "El trabajo nocturno termina a las 06:00.",
+        "concept": "night_end",
+        "hours": 6,
+        "source": "CST art. 160"
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "code": "health-employee",
+        "name": "Salud a cargo del trabajador",
+        "description": "Salud a cargo del trabajador: 4% del ingreso base de cotización.",
+        "concept": "health",
+        "payee": "employee",
+        "rate_bp": 400,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 1122 de 2007 art. 10"
+    },
+    {
+        "code": "health-employer",
+        "name": "Salud a cargo del empleador",
+        "description": "Salud a cargo del empleador: 8,5% del ingreso base de cotización.",
+        "concept": "health",
+        "payee": "employer",
+        "rate_bp": 850,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 1122 de 2007 art. 10; exonerado en los casos del art. 114-1 ET"
+    },
+    {
+        "code": "pension-employee",
+        "name": "Pensión a cargo del trabajador",
+        "description": "Pensión a cargo del trabajador: 4% del ingreso base de cotización.",
+        "concept": "pension",
+        "payee": "employee",
+        "rate_bp": 400,
+        "source": "Ley 100 de 1993 art. 20, modificado por la Ley 797 de 2003 art. 7"
+    },
+    {
+        "code": "pension-employer",
+        "name": "Pensión a cargo del empleador",
+        "description": "Pensión a cargo del empleador: 12% del ingreso base de cotización.",
+        "concept": "pension",
+        "payee": "employer",
+        "rate_bp": 1200,
+        "source": "Ley 100 de 1993 art. 20, modificado por la Ley 797 de 2003 art. 7"
+    },
+    {
+        "code": "family_fund-employer",
+        "name": "Caja de compensación familiar",
+        "description": "Caja de compensación familiar: 4% del ingreso base de cotización.",
+        "concept": "family_fund",
+        "payee": "employer",
+        "rate_bp": 400,
+        "source": "Ley 21 de 1982 art. 12"
+    },
+    {
+        "code": "icbf-employer",
+        "name": "ICBF",
+        "description": "ICBF: 3% del ingreso base de cotización.",
+        "concept": "icbf",
+        "payee": "employer",
+        "rate_bp": 300,
+        "source": "Ley 89 de 1988 art. 1; exonerado en los casos del art. 114-1 ET"
+    },
+    {
+        "code": "sena-employer",
+        "name": "SENA",
+        "description": "SENA: 2% del ingreso base de cotización.",
+        "concept": "sena",
+        "payee": "employer",
+        "rate_bp": 200,
+        "source": "Ley 21 de 1982 art. 12; exonerado en los casos del art. 114-1 ET"
+    }
+]

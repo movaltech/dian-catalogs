@@ -1,0 +1,12 @@
+[
+    {
+        "code": "102",
+        "name": "NominaIndividual",
+        "description": "Documento Soporte de Pago de Nómina Electrónica (TipoXML, tabla 5.5.7, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    },
+    {
+        "code": "103",
+        "name": "NominaIndividualDeAjuste",
+        "description": "Nota de Ajuste de Documento Soporte de Pago de Nómina Electrónica (TipoXML, tabla 5.5.7, Anexo Técnico Nómina Electrónica V1.0 (Resolución 000013 de 2021))."
+    }
+]

@@ -44,6 +44,16 @@ since a rate can change in the middle of a year (Decreto 572 de 2025). In Go,
 the reasons of a claim (event 031); their names go in the event's XML exactly as written.
 `holidays` keys by date (`"2026-01-12"`): Colombia's public holidays per year, for counting
 business days; weekends are not listed.
+The payroll catalogs follow the electronic payroll annex V1.0 (tables 5.5.1 to 5.5.8:
+`payroll_periods`, `contract_types`, `worker_types`, `worker_subtypes`, `overtime_types`,
+`disability_types`, `payroll_xml_types`, `payroll_note_types`) and the labor law:
+`transport_allowance` keys by year; `overtime_rates` and `working_time` key by concept plus
+`"-{valid_from}"` for each period, since Ley 2466 de 2025 raises the Sunday surcharge every
+July and Ley 2101 de 2021 shortens the week (in Go, `On(OvertimeRates, date)`);
+`payroll_withholding_table` (art. 383 ET, in UVT), `solidarity_fund_rates` (in minimum wages)
+and `payroll_contribution_rates` (`"{concept}-{payee}"`) carry the rates over the base.
+`overtime_types` keeps the annex's Porcentaje, which DIAN requires in the XML (rule NIE077),
+while `overtime_rates` is what is paid.
 
 Catalog values (codes, names, descriptions) are kept in the original Spanish used by
 DIAN's own technical documentation, since that's the authoritative source — this
