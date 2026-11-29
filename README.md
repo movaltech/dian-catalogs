@@ -36,7 +36,10 @@ key by something other than a plain DIAN code: `uvt`, `income_tax_rates`, `smmlv
 (e.g. `"2025-III"`); `withholding_concepts` keys by
 `"{concepto}-{JURIDICA|NATURAL|BOTH}"` (e.g. `"01-JURIDICA"`, `"04-BOTH"`), since some
 withholding concepts have a different rate for a declarante than a no-declarante and
-others share one rate for both.
+others share one rate for both. `withholding_concepts` is deprecated (removed in v3): use
+`withholding_rates`, keyed by `"{concept}-{payee}"` plus `"-{valid_from}"` for each period,
+since a rate can change in the middle of a year (Decreto 572 de 2025). In Go,
+`WithholdingRatesOn("2026-07-01")` returns the rows in force on that date.
 
 Catalog values (codes, names, descriptions) are kept in the original Spanish used by
 DIAN's own technical documentation, since that's the authoritative source — this

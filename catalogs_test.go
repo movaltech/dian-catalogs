@@ -34,8 +34,8 @@ func TestIndexMatchesEmbeddedFiles(t *testing.T) {
 
 func TestCatalogIDsMatchesIndex(t *testing.T) {
 	ids := CatalogIDs()
-	if len(ids) != 26 {
-		t.Fatalf("expected 26 catalogs, got %d: %v", len(ids), ids)
+	if len(ids) != 27 {
+		t.Fatalf("expected 27 catalogs, got %d: %v", len(ids), ids)
 	}
 }
 
@@ -257,6 +257,62 @@ func TestTaxRegimesIncludeVATPair(t *testing.T) {
 	for i := 1; i < len(entries); i++ {
 		if entries[i-1].Code >= entries[i].Code {
 			t.Errorf("tax_regimes.json is not sorted by code: %q comes before %q", entries[i-1].Code, entries[i].Code)
+		}
+	}
+}
+
+// The rates in force follow Decreto 572 de 2025, its suspension and its return.
+func TestWithholdingRatesOn(t *testing.T) {
+	base := func(date, concept, payee string) int {
+		t.Helper()
+		found := -1
+		for _, e := range WithholdingRatesOn(date) {
+			if e.Concept == concept && e.Payee == payee && e.AnnualOverUVT == 0 {
+				if found >= 0 {
+					t.Fatalf("%s %s-%s: two rows in force", date, concept, payee)
+				}
+				found = e.MinBaseUVT
+			}
+		}
+		if found < 0 {
+			t.Fatalf("%s %s-%s: no row in force", date, concept, payee)
+		}
+		return found
+	}
+	cases := []struct {
+		date              string
+		compras, servicio int
+	}{
+		{"2025-05-31", 27, 4},
+		{"2025-06-01", 10, 2},
+		{"2026-05-07", 10, 2},
+		{"2026-05-08", 27, 4},
+		{"2026-06-30", 27, 4},
+		{"2026-07-01", 10, 2},
+		{"2026-11-29", 10, 2},
+	}
+	for _, c := range cases {
+		if got := base(c.date, "compras", "declarante"); got != c.compras {
+			t.Errorf("%s: compras base %d UVT, want %d", c.date, got, c.compras)
+		}
+		if got := base(c.date, "servicios", "no_declarante"); got != c.servicio {
+			t.Errorf("%s: servicios base %d UVT, want %d", c.date, got, c.servicio)
+		}
+	}
+	e, ok := Get(WithholdingRates, "servicios-no_declarante-2026-07-01")
+	if !ok || e.RateBp != 600 || e.Type != "RETEFUENTE" || e.Source == "" {
+		t.Errorf("servicios no declarante = %+v, want 6%% with its source", e)
+	}
+	if e, ok := Get(WithholdingRates, "honorarios-natural-over-3300"); !ok || e.RateBp != 1100 || e.AnnualOverUVT != 3300 {
+		t.Errorf("honorarios above 3300 UVT = %+v", e)
+	}
+	// Every row has its rate, its payee and a valid period.
+	for _, e := range All(WithholdingRates) {
+		if e.RateBp <= 0 || e.Concept == "" || e.Payee == "" || e.Source == "" {
+			t.Errorf("%s: incomplete row %+v", e.Code, e)
+		}
+		if e.ValidFrom != "" && e.ValidTo != "" && e.ValidTo < e.ValidFrom {
+			t.Errorf("%s: ends before it starts", e.Code)
 		}
 	}
 }

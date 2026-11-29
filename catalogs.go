@@ -41,6 +41,10 @@ const (
 	// code (falling back to the "-BOTH" suffix for concepts that never
 	// split). UVT/IncomeTaxRates/SMMLV key by year alone (e.g. "2025");
 	// ARLRates by "{year}-{risk_class}" (e.g. "2025-III").
+	//
+	// Deprecated: WithholdingConcepts mixes the declarante with the persona jurídica, keeps
+	// the bases in force before Decreto 572 de 2025, and carries PUC accounts and reference
+	// ReteICA rates that are not DIAN's tables. Use WithholdingRates; it is removed in v3.
 	WithholdingConcepts = "withholding_concepts"
 	UVT                 = "uvt"
 	IncomeTaxRates      = "income_tax_rates"
@@ -52,6 +56,17 @@ const (
 	// certifies the next year's rate every December by circular, updated with the CPI and
 	// rounded to the nearest peso. It keys by year alone (e.g. "2026"), as UVT does.
 	PlasticBagTax = "plastic_bag_tax"
+
+	// WithholdingRates are the rates of retención en la fuente (renta) and ReteIVA a
+	// withholding agent applies, one row per concept, payee and period in force: Concept
+	// ("compras", "servicios", "honorarios"…), Payee ("declarante", "no_declarante",
+	// "juridica", "natural" or "any"), RateBp, MinBaseUVT (the base below which nothing is
+	// withheld), AnnualOverUVT (when the rate only applies above a year's payments to the
+	// payee), ValidFrom and ValidTo (inclusive dates, empty when open) and Source (the
+	// articles of law it comes from). A rate can change in the middle of a year, as Decreto 572
+	// de 2025 did, so a caller picks the rows in force on the payment's date with
+	// WithholdingRatesOn. The code is "{concept}-{payee}", plus "-{valid_from}" for a period.
+	WithholdingRates = "withholding_rates"
 
 	// CreditNoteConcepts and DebitNoteConcepts are the correction concepts of DIAN tables
 	// 13.2.4 and 13.2.5 (cac:DiscrepancyResponse/cbc:ResponseCode). DIAN rejects a note whose
@@ -130,9 +145,37 @@ type Entry struct {
 	// own value (UVT), the minimum wage (SMMLV) or the tax per plastic
 	// bag (PlasticBagTax) for Year.
 	ValueCents int64 `json:"value_cents,omitempty"`
-	// Type is set only by WithholdingConcepts: "RETEFUENTE", "RETEIVA",
-	// or "RETEICA".
+	// Type is set only by WithholdingConcepts and WithholdingRates: "RETEFUENTE",
+	// "RETEIVA", or "RETEICA" (only WithholdingConcepts).
 	Type string `json:"type,omitempty"`
+
+	// Concept, Payee, AnnualOverUVT, ValidFrom, ValidTo and Source are set only by
+	// WithholdingRates (see its doc comment). RateBp and MinBaseUVT carry its rate and base.
+	Concept       string `json:"concept,omitempty"`
+	Payee         string `json:"payee,omitempty"`
+	AnnualOverUVT int    `json:"annual_over_uvt,omitempty"`
+	ValidFrom     string `json:"valid_from,omitempty"`
+	ValidTo       string `json:"valid_to,omitempty"`
+	Source        string `json:"source,omitempty"`
+}
+
+// InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
+// dates, empty when open) is in force on date, given as "YYYY-MM-DD". An entry without
+// either date is always in force.
+func (e Entry) InForce(date string) bool {
+	return (e.ValidFrom == "" || e.ValidFrom <= date) && (e.ValidTo == "" || date <= e.ValidTo)
+}
+
+// WithholdingRatesOn returns the WithholdingRates rows in force on date ("YYYY-MM-DD"),
+// sorted by code.
+func WithholdingRatesOn(date string) []Entry {
+	var out []Entry
+	for _, e := range All(WithholdingRates) {
+		if e.InForce(date) {
+			out = append(out, e)
+		}
+	}
+	return out
 }
 
 //go:embed index.json catalogs/*.json

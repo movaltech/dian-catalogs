@@ -5,6 +5,26 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-11-29
+
+### Added
+
+- `withholding_rates`: the rates of retención en la fuente (renta) and ReteIVA by concept
+  (compras, servicios, honorarios, arrendamientos, transporte, hoteles y restaurantes, aseo y
+  vigilancia, servicios temporales, construcción, tarjetas, combustibles, rendimientos
+  financieros, agrícolas, café), by payee (declarante or not, persona jurídica or natural) and
+  by period in force, with the articles of law each comes from. It follows Decreto 572 de 2025:
+  its bases from 1 June 2025, the old ones again from 8 May to 30 June 2026 while the Consejo
+  de Estado suspended it, and its bases again from 1 July 2026.
+- `Entry.Concept`, `Payee`, `AnnualOverUVT`, `ValidFrom`, `ValidTo` and `Source`;
+  `Entry.InForce` and `WithholdingRatesOn`, the rows in force on a date.
+
+### Deprecated
+
+- `withholding_concepts`: it mixes the declarante with the persona jurídica, keeps the bases
+  before Decreto 572 de 2025, and carries PUC accounts and reference ReteICA rates that are not
+  DIAN's tables. Use `withholding_rates`; it is removed in v3.
+
 ## [2.0.0] - 2026-11-28
 
 ### Removed
