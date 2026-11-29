@@ -42,6 +42,8 @@ since a rate can change in the middle of a year (Decreto 572 de 2025). In Go,
 `WithholdingRatesOn("2026-07-01")` returns the rows in force on that date.
 `event_types` (table 13.1.6) and `claim_reasons` (table 13.3.12) are the RADIAN events and
 the reasons of a claim (event 031); their names go in the event's XML exactly as written.
+`holidays` keys by date (`"2026-01-12"`): Colombia's public holidays per year, for counting
+business days; weekends are not listed.
 
 Catalog values (codes, names, descriptions) are kept in the original Spanish used by
 DIAN's own technical documentation, since that's the authoritative source — this

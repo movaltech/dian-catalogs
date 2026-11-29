@@ -109,6 +109,13 @@ const (
 	// in cbc:ResponseCode/@listID and the Name, exactly as written (code 03 has DIAN's double
 	// space), in @name.
 	ClaimReasons = "claim_reasons"
+
+	// Holidays are Colombia's public holidays (Ley 51 de 1983), one row per date: the code is the
+	// date ("2026-01-12"), Year its year and Name the holiday. Seven of them move to the next
+	// Monday and three follow Easter. A caller counts business days with them, such as the three
+	// a buyer has to claim an invoice after receiving the goods (Decreto 1074 de 2015, art.
+	// 2.2.2.53.4): IsValid(Holidays, date) says whether a date is one. Weekends are not listed.
+	Holidays = "holidays"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
