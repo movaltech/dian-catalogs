@@ -1,0 +1,37 @@
+[
+    {
+        "code": "02",
+        "name": "Documento validado por la DIAN",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9 (Caja de Herramientas 2026), cac:DocumentResponse/cac:Response/cbc:ResponseCode. Lo registra la DIAN (tabla 13.3.1)"
+    },
+    {
+        "code": "030",
+        "name": "Acuse de recibo de Factura Electrónica de Venta",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9. Lo registra el receptor de la factura (tabla 13.3.1); el campo AAH04 exige este literal"
+    },
+    {
+        "code": "031",
+        "name": "Reclamo de la Factura Electrónica de Venta",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9. Lo registra el receptor de la factura, con un motivo de claim_reasons; el campo AAH04 exige este literal"
+    },
+    {
+        "code": "032",
+        "name": "Recibo del bien o prestación del servicio",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9. Lo registra el receptor de la factura. El campo AAH04 (sección 6.5.5.5) pide el literal \"Recibo del bien y prestación de servicio\" y el título de la sección dice \"y/o\": el texto que la DIAN acepta se confirma en habilitación"
+    },
+    {
+        "code": "033",
+        "name": "Aceptación expresa",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9. Lo registra el receptor de la factura; el campo AAH04 exige este literal"
+    },
+    {
+        "code": "034",
+        "name": "Aceptación Tácita",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9. Lo registra el emisor de la factura, no el receptor (tabla 13.3.1); el campo AAH04 exige este literal"
+    },
+    {
+        "code": "04",
+        "name": "Documento rechazado por la DIAN",
+        "description": "Tabla 13.1.6 del Anexo Técnico FE V1.9. Lo registra la DIAN (tabla 13.3.1)"
+    }
+]

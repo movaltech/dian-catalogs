@@ -1,0 +1,22 @@
+[
+    {
+        "code": "01",
+        "name": "Documento con inconsistencias",
+        "description": "Tabla 13.3.12 del Anexo Técnico FE V1.9 (Caja de Herramientas 2026), motivo del reclamo (evento 031): cac:DocumentResponse/cac:Response/cbc:ResponseCode @listID y @name"
+    },
+    {
+        "code": "02",
+        "name": "Mercancía no entregada",
+        "description": "Tabla 13.3.12 del Anexo Técnico FE V1.9"
+    },
+    {
+        "code": "03",
+        "name": "Mercancía  entregada parcialmente",
+        "description": "Tabla 13.3.12 del Anexo Técnico FE V1.9. El doble espacio después de 'Mercancía' es del texto oficial; la DIAN notifica un @name que no sea el de la tabla (campo AAH92), como pasó con el concepto 3 de las notas crédito"
+    },
+    {
+        "code": "04",
+        "name": "Servicio no prestado",
+        "description": "Tabla 13.3.12 del Anexo Técnico FE V1.9"
+    }
+]

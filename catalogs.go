@@ -98,6 +98,17 @@ const (
 	// code is compound, "{tax}-{rate}" with the rate at 2 decimals (e.g. "01-19.00"). Taxes
 	// with nominal values (INPP, IBUA, ICL) and other taxes are not in it.
 	TaxRates = "tax_rates"
+
+	// EventTypes are the events of an electronic document (DIAN table 13.1.6,
+	// cac:DocumentResponse/cac:Response/cbc:ResponseCode): DIAN's own 02 and 04, and the RADIAN
+	// events 030 to 034 (acuse de recibo, reclamo, recibo del bien, aceptación expresa and
+	// tácita). The receiver of an invoice registers 030 to 033; its issuer registers 034.
+	EventTypes = "event_types"
+
+	// ClaimReasons are the reasons of the Reclamo event (031), DIAN table 13.3.12: the code goes
+	// in cbc:ResponseCode/@listID and the Name, exactly as written (code 03 has DIAN's double
+	// space), in @name.
+	ClaimReasons = "claim_reasons"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode

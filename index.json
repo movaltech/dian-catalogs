@@ -1,5 +1,5 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "updated": "2026-11-29",
     "catalogs": [
         {
@@ -163,6 +163,18 @@
             "file": "catalogs/withholding_rates.json",
             "description": "Tarifas de retención en la fuente (renta) y ReteIVA por concepto, beneficiario del pago y vigencia",
             "rows": 60
+        },
+        {
+            "id": "event_types",
+            "file": "catalogs/event_types.json",
+            "description": "Eventos de un documento electrónico (tabla 13.1.6, cac:DocumentResponse/cac:Response/cbc:ResponseCode): los de la DIAN (02, 04) y los RADIAN de aceptación y reclamo (030 a 034)",
+            "rows": 7
+        },
+        {
+            "id": "claim_reasons",
+            "file": "catalogs/claim_reasons.json",
+            "description": "Motivos del reclamo de una factura (evento 031, tabla 13.3.12, @listID y @name de cbc:ResponseCode). El @name debe ser el nombre exacto, espacios incluidos",
+            "rows": 4
         }
     ]
 }
