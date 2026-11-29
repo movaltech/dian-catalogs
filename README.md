@@ -53,7 +53,10 @@ July and Ley 2101 de 2021 shortens the week (in Go, `On(OvertimeRates, date)`);
 `payroll_withholding_table` (art. 383 ET, in UVT), `solidarity_fund_rates` (in minimum wages)
 and `payroll_contribution_rates` (`"{concept}-{payee}"`) carry the rates over the base.
 `overtime_types` keeps the annex's Porcentaje, which DIAN requires in the XML (rule NIE077),
-while `overtime_rates` is what is paid.
+while `overtime_rates` is what is paid. `payroll_withholding_limits` keys by `exempt_income` and
+`total_relief`, the limits of the withholding's reliefs.
+`social_security_entities` keys by PILA code (`"EPS037"`, `"14-23"`), with `type` AFP,
+ARL, CCF or EPS.
 
 Catalog values (codes, names, descriptions) are kept in the original Spanish used by
 DIAN's own technical documentation, since that's the authoritative source — this

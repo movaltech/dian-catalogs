@@ -132,3 +132,27 @@ func TestPayrollValues2026(t *testing.T) {
 		}
 	}
 }
+
+func TestPayrollWithholdingLimits(t *testing.T) {
+	if e, _ := Get(PayrollWithholdingLimits, "exempt_income"); e.RateBp != 2500 || e.CapUVT != 790 {
+		t.Errorf("exempt_income = %+v", e)
+	}
+	if e, _ := Get(PayrollWithholdingLimits, "total_relief"); e.RateBp != 4000 || e.CapUVT != 1340 {
+		t.Errorf("total_relief = %+v", e)
+	}
+}
+
+func TestSocialSecurityEntities(t *testing.T) {
+	count := map[string]int{}
+	for _, e := range All(SocialSecurityEntities) {
+		count[e.Type]++
+	}
+	if count["AFP"] != 8 || count["ARL"] != 10 || count["CCF"] != 42 || count["EPS"] != 27 {
+		t.Errorf("entities by type = %v", count)
+	}
+	for code, name := range map[string]string{"25-14": "AFP COLPENSIONES", "14-23": "ARL POSITIVA", "CCF24": "CCF COMPENSAR", "EPS037": "NUEVA EPS SA."} {
+		if e, _ := Get(SocialSecurityEntities, code); e.Name != name {
+			t.Errorf("%s = %q, want %q", code, e.Name, name)
+		}
+	}
+}

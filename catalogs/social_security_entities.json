@@ -1,0 +1,524 @@
+[
+    {
+        "code": "230201",
+        "name": "AFP PROTECCION",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 230201 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "230301",
+        "name": "AFP PORVENIR",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 230301 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "230901",
+        "name": "AFP SKANDIA PENSIONES Y CESANTÍAS S.A.",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 230901 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "231001",
+        "name": "AFP COLFONDOS",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 231001 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "230904",
+        "name": "AFP SKANDIA PENSIONES Y CESANTÍAS S.A.",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 230904 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "25-14",
+        "name": "AFP COLPENSIONES",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 25-14 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "25-2",
+        "name": "AFP CAXDAC",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 25-2 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "25-3",
+        "name": "AFP FONPRECON",
+        "description": "Administradora de fondos de pensiones (AFP), código PILA 25-3 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "AFP"
+    },
+    {
+        "code": "14-11",
+        "name": "ARL SURA",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-11 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-17",
+        "name": "ARL SEGUROS ALFA",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-17 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-23",
+        "name": "ARL POSITIVA",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-23 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-25",
+        "name": "ARL COLMENA",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-25 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-29",
+        "name": "ARL LA EQUIDAD SEGUROS",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-29 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-30",
+        "name": "ARL MAPFRE",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-30 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-4",
+        "name": "ARL COLPATRIA",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-4 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-7",
+        "name": "ARL SEGUROS BOLIVAR",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-7 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-8",
+        "name": "ARL SEGUROS AURORA",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-8 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "14-33",
+        "name": "ARL SANITAS",
+        "description": "Administradora de riesgos laborales (ARL), código PILA 14-33 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "ARL"
+    },
+    {
+        "code": "CCF03",
+        "name": "CCF COMFENALCO ANTIOQUIA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF03 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF04",
+        "name": "CCF COMFAMA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF04 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF05",
+        "name": "CCF CAJACOPI",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF05 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF06",
+        "name": "CCF COMBARRANQUILLA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF06 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF07",
+        "name": "CCF COMFAMILIAR ATLANTICO",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF07 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF08",
+        "name": "CCF COMFENALCO CARTAGENA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF08 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF09",
+        "name": "CCF CARTAGENA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF09 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF10",
+        "name": "CCF COMFABOY",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF10 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF11",
+        "name": "CCF CALDAS",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF11 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF13",
+        "name": "CCF COMFACA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF13 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF14",
+        "name": "CCF COMFACAUCA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF14 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF15",
+        "name": "CCF COMFACESAR",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF15 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF16",
+        "name": "CCF COMFACOR",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF16 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF21",
+        "name": "CCF CAFAM",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF21 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF22",
+        "name": "CCF COLSUBSIDIO",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF22 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF24",
+        "name": "CCF COMPENSAR",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF24 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF26",
+        "name": "CCF COMFACUNDI",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF26 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF29",
+        "name": "CCF CHOCO",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF29 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF30",
+        "name": "CCF GUAJIRA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF30 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF32",
+        "name": "CCF COMFAMILIAR HUILA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF32 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF33",
+        "name": "CCF CAJAMAG",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF33 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF34",
+        "name": "CCF COFREM",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF34 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF35",
+        "name": "CCF NARIÑO",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF35 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF36",
+        "name": "CCF COMFAORIENTE",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF36 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF37",
+        "name": "CCF COMFANORTE",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF37 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF38",
+        "name": "CCF CAFABA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF38 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF39",
+        "name": "CCF CAJASAN",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF39 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF40",
+        "name": "CCF COMFENALCO SANTANDER",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF40 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF41",
+        "name": "CCF SUCRE",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF41 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF43",
+        "name": "CCF COMFENALCO QUINDIO",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF43 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF44",
+        "name": "CCF COMFAMILIAR RISARALDA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF44 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF46",
+        "name": "CCF CAFASUR",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF46 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF48",
+        "name": "CCF COMFATOLIMA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF48 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF50",
+        "name": "CCF COMFENALCO TOLIMA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF50 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF56",
+        "name": "CCF COMFENALCO VALLE",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF56 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF57",
+        "name": "CCF COMFANDI",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF57 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF63",
+        "name": "CCF COMFAMILIAR PUTUMAYO",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF63 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF64",
+        "name": "CCF CAJASAI",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF64 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF65",
+        "name": "CCF CAFAMAZ",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF65 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF67",
+        "name": "CCF COMFIAR",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF67 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF68",
+        "name": "CCF COMCAJA",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF68 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "CCF69",
+        "name": "CCF COMFACASANARE",
+        "description": "Caja de compensación familiar (CCF), código PILA CCF69 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "CCF"
+    },
+    {
+        "code": "EPS001",
+        "name": "ALIANSALUD EPS",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS001 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS002",
+        "name": "EPS SALUD TOTAL",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS002 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS005",
+        "name": "EPS SANITAS",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS005 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS008",
+        "name": "EPS COMPENSAR",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS008 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS010",
+        "name": "EPS SURA",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS010 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS012",
+        "name": "EPS COMFENALCO VALLE",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS012 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS017",
+        "name": "EPS FAMISANAR",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS017 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS018",
+        "name": "EPS SOS",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS018 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS037",
+        "name": "NUEVA EPS SA.",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS037 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS040",
+        "name": "EPS SAVIA SALUD",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS040 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS046",
+        "name": "EPS SALUD MIA",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS046 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSC34",
+        "name": "EPS CAPITAL SALUD",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSC34 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSIC3",
+        "name": "EPS AIC",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSIC3 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSIC5",
+        "name": "EPS MALLAMAS",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSIC5 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSIC6",
+        "name": "EPS PIJAOS SALUD",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSIC6 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "ESSC07",
+        "name": "EPS MUTUAL SER",
+        "description": "Entidad promotora de salud (EPS), código PILA ESSC07 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "ESSC18",
+        "name": "EPS EMSSANAR",
+        "description": "Entidad promotora de salud (EPS), código PILA ESSC18 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "ESSC24",
+        "name": "EPS COOSALUD",
+        "description": "Entidad promotora de salud (EPS), código PILA ESSC24 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "ESSC62",
+        "name": "EPS ASMETSALUD",
+        "description": "Entidad promotora de salud (EPS), código PILA ESSC62 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSIC4",
+        "name": "EPSI ANAS WAYUU",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSIC4 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "CCFC55",
+        "name": "CAJACOPI EPS",
+        "description": "Entidad promotora de salud (EPS), código PILA CCFC55 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPS047",
+        "name": "EPS SALUD BOLIVAR",
+        "description": "Entidad promotora de salud (EPS), código PILA EPS047 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSS47",
+        "name": "EPS- S SALUD BOLIVAR",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSS47 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "CCFC33",
+        "name": "EPS FAMILIAR COLOMBIA",
+        "description": "Entidad promotora de salud (EPS), código PILA CCFC33 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "CCFC20",
+        "name": "COMFACHOCO EPS-S",
+        "description": "Entidad promotora de salud (EPS), código PILA CCFC20 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "CCFC50",
+        "name": "COMFAORIENTE EPS-S",
+        "description": "Entidad promotora de salud (EPS), código PILA CCFC50 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    },
+    {
+        "code": "EPSIC1",
+        "name": "EPSI DUSAKAWI",
+        "description": "Entidad promotora de salud (EPS), código PILA EPSIC1 (listado de códigos PILA de administradoras de la UGPP, 2024).",
+        "type": "EPS"
+    }
+]

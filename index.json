@@ -1,5 +1,5 @@
 {
-    "version": "2.4.0",
+    "version": "2.5.0",
     "updated": "2026-11-29",
     "catalogs": [
         {
@@ -265,6 +265,18 @@
             "file": "catalogs/payroll_contribution_rates.json",
             "description": "Aportes a salud y pensión del trabajador y del empleador, y parafiscales (caja, ICBF, SENA)",
             "rows": 7
+        },
+        {
+            "id": "payroll_withholding_limits",
+            "file": "catalogs/payroll_withholding_limits.json",
+            "description": "Límites de la depuración de la retención sobre ingresos laborales: renta exenta del 25% (hasta 790 UVT al año) y el 40% de rentas exentas y deducciones (hasta 1.340 UVT al año)",
+            "rows": 2
+        },
+        {
+            "id": "social_security_entities",
+            "file": "catalogs/social_security_entities.json",
+            "description": "Administradoras de la seguridad social y parafiscales por código PILA (UGPP, 2024): fondos de pensiones (AFP), riesgos laborales (ARL), cajas de compensación (CCF) y EPS. type = AFP, ARL, CCF o EPS",
+            "rows": 87
         }
     ]
 }

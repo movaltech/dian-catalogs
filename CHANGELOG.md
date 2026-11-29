@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.5.0] - 2026-11-29
+
+### Added
+
+- `payroll_withholding_limits`: the limits of the reliefs of the withholding on labor income,
+  the 25% exempt income up to 790 UVT a year (art. 206 num. 10 ET) and every relief together up
+  to 40% of the net income and 1,340 UVT a year (art. 336 ET), with the `Entry` field `CapUVT`.
+- `social_security_entities`: the administrators by PILA code, from the UGPP's list of 2024: 8
+  pension funds (AFP), 10 ARL, 42 family funds (CCF) and 27 EPS, with `Type` saying which.
+
 ## [2.4.0] - 2026-11-29
 
 ### Added

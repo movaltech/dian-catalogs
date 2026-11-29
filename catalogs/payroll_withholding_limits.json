@@ -1,0 +1,18 @@
+[
+    {
+        "code": "exempt_income",
+        "name": "Renta exenta del 25% de los pagos laborales",
+        "description": "El 25% del ingreso laboral neto, después de las deducciones y de las demás rentas exentas, es renta exenta, hasta 790 UVT al año.",
+        "rate_bp": 2500,
+        "cap_uvt": 790,
+        "source": "Estatuto Tributario art. 206 num. 10, modificado por la Ley 2277 de 2022"
+    },
+    {
+        "code": "total_relief",
+        "name": "Límite de las rentas exentas y deducciones",
+        "description": "Las deducciones y las rentas exentas, juntas, no pueden pasar del 40% del ingreso neto ni de 1.340 UVT al año.",
+        "rate_bp": 4000,
+        "cap_uvt": 1340,
+        "source": "Estatuto Tributario art. 336 num. 3, modificado por la Ley 2277 de 2022"
+    }
+]

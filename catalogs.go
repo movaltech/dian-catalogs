@@ -165,6 +165,18 @@ const (
 	// "family_fund", "icbf" or "sena", Payee "employee" or "employer", RateBp and Source.
 	// Exemptions (art. 114-1 ET) are the caller's rule. ARL is in ARLRates.
 	PayrollContributionRates = "payroll_contribution_rates"
+
+	// PayrollWithholdingLimits are the limits of the reliefs of the withholding on labor income:
+	// "exempt_income", the 25% exempt income (RateBp) up to CapUVT a year (art. 206 num. 10 ET),
+	// and "total_relief", every deduction and exempt income together up to RateBp of the net
+	// income and CapUVT a year (art. 336 ET).
+	PayrollWithholdingLimits = "payroll_withholding_limits"
+
+	// SocialSecurityEntities are the administrators of social security and the family funds by
+	// their PILA code (the UGPP's list of 2024): Type is "AFP" (pension funds, which also keep
+	// severance), "ARL" (occupational risks), "CCF" (family funds) or "EPS" (health). A contract
+	// names its EPS, pension fund, ARL and family fund with them.
+	SocialSecurityEntities = "social_security_entities"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
@@ -212,8 +224,9 @@ type Entry struct {
 	// own value (UVT), the minimum wage (SMMLV) or the tax per plastic
 	// bag (PlasticBagTax) for Year.
 	ValueCents int64 `json:"value_cents,omitempty"`
-	// Type is set only by WithholdingConcepts and WithholdingRates: "RETEFUENTE",
-	// "RETEIVA", or "RETEICA" (only WithholdingConcepts).
+	// Type is set by WithholdingConcepts and WithholdingRates: "RETEFUENTE", "RETEIVA", or
+	// "RETEICA" (only WithholdingConcepts); and by SocialSecurityEntities: "AFP", "ARL", "CCF"
+	// or "EPS".
 	Type string `json:"type,omitempty"`
 
 	// Concept, Payee, AnnualOverUVT, ValidFrom, ValidTo and Source are set only by
@@ -235,6 +248,8 @@ type Entry struct {
 	// Hours is set only by WorkingTime: the weekly hours, or the hour of the day (0-23) night
 	// work starts or ends.
 	Hours int `json:"hours,omitempty"`
+	// CapUVT is set only by PayrollWithholdingLimits: the annual limit, in UVT.
+	CapUVT int `json:"cap_uvt,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
