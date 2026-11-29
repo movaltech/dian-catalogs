@@ -5,6 +5,18 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-11-29
+
+### Added
+
+- `event_types`: the events of an electronic document, DIAN table 13.1.6 (Anexo Técnico FE
+  V1.9): DIAN's 02 and 04 and the RADIAN events 030 to 034, with who registers each one
+  (table 13.3.1). The annex writes event 032 three ways (table 13.1.6, its section title and
+  field AAH04); the catalog keeps the table's and its description says so, until a send in
+  habilitación shows which one DIAN accepts.
+- `claim_reasons`: the reasons of the Reclamo event (031), DIAN table 13.3.12, with code 03's
+  double space as in DIAN's text.
+
 ## [2.1.0] - 2026-11-29
 
 ### Added

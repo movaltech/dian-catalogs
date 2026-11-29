@@ -34,8 +34,8 @@ func TestIndexMatchesEmbeddedFiles(t *testing.T) {
 
 func TestCatalogIDsMatchesIndex(t *testing.T) {
 	ids := CatalogIDs()
-	if len(ids) != 27 {
-		t.Fatalf("expected 27 catalogs, got %d: %v", len(ids), ids)
+	if len(ids) != 29 {
+		t.Fatalf("expected 29 catalogs, got %d: %v", len(ids), ids)
 	}
 }
 
@@ -314,5 +314,31 @@ func TestWithholdingRatesOn(t *testing.T) {
 		if e.ValidFrom != "" && e.ValidTo != "" && e.ValidTo < e.ValidFrom {
 			t.Errorf("%s: ends before it starts", e.Code)
 		}
+	}
+}
+
+// TestRadianCatalogsMatchDianTables locks in DIAN tables 13.1.6 and 13.3.12, whose names go in
+// the event's XML as they are.
+func TestRadianCatalogsMatchDianTables(t *testing.T) {
+	for code, name := range map[string]string{
+		"030": "Acuse de recibo de Factura Electrónica de Venta",
+		"031": "Reclamo de la Factura Electrónica de Venta",
+		"032": "Recibo del bien o prestación del servicio",
+		"033": "Aceptación expresa",
+		"034": "Aceptación Tácita",
+	} {
+		if e, ok := Get(EventTypes, code); !ok || e.Name != name {
+			t.Errorf("event %s = %q, %v; want %q", code, e.Name, ok, name)
+		}
+	}
+	if n := len(All(ClaimReasons)); n != 4 {
+		t.Errorf("claim_reasons has %d entries, want 4", n)
+	}
+	// The double space is DIAN's own text, as in credit note concept 3.
+	if e, _ := Get(ClaimReasons, "03"); e.Name != "Mercancía  entregada parcialmente" {
+		t.Errorf("claim reason 03 = %q", e.Name)
+	}
+	if e, _ := Get(ClaimReasons, "01"); e.Name != "Documento con inconsistencias" {
+		t.Errorf("claim reason 01 = %q", e.Name)
 	}
 }
