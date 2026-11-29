@@ -2,7 +2,9 @@ package catalogs
 
 import (
 	"encoding/json"
+	"strconv"
 	"testing"
+	"time"
 )
 
 func TestIndexMatchesEmbeddedFiles(t *testing.T) {
@@ -34,8 +36,8 @@ func TestIndexMatchesEmbeddedFiles(t *testing.T) {
 
 func TestCatalogIDsMatchesIndex(t *testing.T) {
 	ids := CatalogIDs()
-	if len(ids) != 29 {
-		t.Fatalf("expected 29 catalogs, got %d: %v", len(ids), ids)
+	if len(ids) != 30 {
+		t.Fatalf("expected 30 catalogs, got %d: %v", len(ids), ids)
 	}
 }
 
@@ -341,4 +343,69 @@ func TestRadianCatalogsMatchDianTables(t *testing.T) {
 	if e, _ := Get(ClaimReasons, "01"); e.Name != "Documento con inconsistencias" {
 		t.Errorf("claim reason 01 = %q", e.Name)
 	}
+}
+
+// TestHolidays recomputes every year of the catalog from Ley 51 de 1983 (fixed dates, dates
+// moved to the next Monday, and Easter's), so a hand edit that breaks a year fails here.
+func TestHolidays(t *testing.T) {
+	byYear := map[int]map[string]bool{}
+	for _, e := range All(Holidays) {
+		if e.Year == 0 || e.Code[:4] != strconv.Itoa(e.Year) {
+			t.Errorf("holiday %s has year %d", e.Code, e.Year)
+		}
+		if byYear[e.Year] == nil {
+			byYear[e.Year] = map[string]bool{}
+		}
+		byYear[e.Year][e.Code] = true
+	}
+	day := func(y int, m time.Month, d int) time.Time { return time.Date(y, m, d, 0, 0, 0, 0, time.UTC) }
+	monday := func(d time.Time) time.Time { return d.AddDate(0, 0, (8-int(d.Weekday()))%7) }
+	for y := 2024; y <= 2035; y++ {
+		easter := easterSunday(y)
+		want := []time.Time{
+			day(y, 1, 1), monday(day(y, 1, 6)), monday(day(y, 3, 19)), easter.AddDate(0, 0, -3), easter.AddDate(0, 0, -2),
+			day(y, 5, 1), easter.AddDate(0, 0, 43), easter.AddDate(0, 0, 64), easter.AddDate(0, 0, 71), monday(day(y, 6, 29)),
+			day(y, 7, 20), day(y, 8, 7), monday(day(y, 8, 15)), monday(day(y, 10, 12)), monday(day(y, 11, 1)),
+			monday(day(y, 11, 11)), day(y, 12, 8), day(y, 12, 25),
+		}
+		dates := map[string]bool{}
+		for _, d := range want {
+			dates[d.Format("2006-01-02")] = true
+		}
+		if len(byYear[y]) != len(dates) {
+			t.Errorf("%d has %d holidays, want %d", y, len(byYear[y]), len(dates))
+		}
+		for _, d := range want {
+			if !byYear[y][d.Format("2006-01-02")] {
+				t.Errorf("%d is missing %s", y, d.Format("2006-01-02"))
+			}
+		}
+	}
+	// 2026 as published: Reyes on 12 January, Ascensión on 18 May, Cartagena on 16 November.
+	for _, d := range []string{"2026-01-12", "2026-05-18", "2026-11-16"} {
+		if !IsValid(Holidays, d) {
+			t.Errorf("%s is not a holiday", d)
+		}
+	}
+	if e, _ := Get(Holidays, "2025-06-30"); e.Name != "Sagrado Corazón de Jesús y San Pedro y San Pablo" {
+		t.Errorf("30 June 2025 = %q; two holidays fell on it", e.Name)
+	}
+	if IsValid(Holidays, "2026-01-06") {
+		t.Error("6 January 2026 moved to Monday 12")
+	}
+}
+
+// easterSunday is the Gregorian Easter (the anonymous algorithm).
+func easterSunday(y int) time.Time {
+	a, b, c := y%19, y/100, y%100
+	d, e := b/4, b%4
+	f := (b + 8) / 25
+	g := (b - f + 1) / 3
+	h := (19*a + b - d - g + 15) % 30
+	i, k := c/4, c%4
+	l := (32 + 2*e + 2*i - h - k) % 7
+	m := (a + 11*h + 22*l) / 451
+	month := (h + l - 7*m + 114) / 31
+	dayOf := (h+l-7*m+114)%31 + 1
+	return time.Date(y, time.Month(month), dayOf, 0, 0, 0, 0, time.UTC)
 }

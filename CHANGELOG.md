@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-11-29
+
+### Added
+
+- `holidays`: Colombia's public holidays from 2024 to 2035 (Ley 51 de 1983), one row per date,
+  with the holiday's name, how its date is set (fixed, moved to the next Monday, or by Easter)
+  and its year. When two fall on the same Monday (30 June 2025, 1 July 2030) the row carries
+  both names. For counting business days, such as the three a buyer has to claim an invoice
+  (Decreto 1074 de 2015, art. 2.2.2.53.4). A test recomputes every year from the law.
+
 ## [2.2.0] - 2026-11-29
 
 ### Added
