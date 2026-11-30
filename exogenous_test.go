@@ -71,3 +71,38 @@ func TestExogenousThresholds(t *testing.T) {
 		}
 	}
 }
+
+// TestExogenousDocumentTypes checks the two tables of art. 1.3.10.1: 43 only in table 1, and
+// each format's table.
+func TestExogenousDocumentTypes(t *testing.T) {
+	if n := len(ExogenousDocumentTypesOf(1)); n != 11 {
+		t.Errorf("table 1: %d types, want 11", n)
+	}
+	two := ExogenousDocumentTypesOf(2)
+	if len(two) != 10 {
+		t.Errorf("table 2: %d types, want 10", len(two))
+	}
+	for _, e := range two {
+		if e.Code == "43" {
+			t.Error("type 43 in table 2")
+		}
+	}
+	if e, _ := Get(ExogenousDocumentTypes, "43"); e.Name != "Sin identificación del exterior o para uso definido por la DIAN" {
+		t.Errorf("type 43 = %q", e.Name)
+	}
+	for format, table := range map[string]int{"1001": 1, "1003": 2, "1007": 1, "1009": 1, "2276": 2} {
+		if e, _ := ExogenousFormat(format, 2026); e.DocumentTable != table {
+			t.Errorf("format %s: table %d, want %d", format, e.DocumentTable, table)
+		}
+	}
+}
+
+// TestIdentificationTypes checks the invoicing table against the technical annexes: 47 is the
+// PEP and 50 the NIT of another country.
+func TestIdentificationTypes(t *testing.T) {
+	for code, name := range map[string]string{"47": "PEP", "48": "PPT", "50": "NIT de otro país", "91": "NUIP"} {
+		if e, _ := Get(IdentificationTypes, code); e.Name != name {
+			t.Errorf("identification type %s = %q, want %q", code, e.Name, name)
+		}
+	}
+}

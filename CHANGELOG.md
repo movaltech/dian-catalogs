@@ -5,6 +5,24 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.1] - 2026-11-29
+
+### Added
+
+- `exogenous_document_types`: the third party's document types of the exógena (Resolución
+  000227 de 2025, art. 1.3.10.1), with `type` listing the tables a type belongs to: 43 (cuantías
+  menores and foreign third parties without a tax number) is only in table 1.
+- `exogenous_formats` says each format's table in the new `Entry` field `DocumentTable` (1001,
+  1005, 1006, 1007, 1008 and 1009 use table 1; 1003 and 2276 table 2), and
+  `ExogenousDocumentTypesOf(table)` returns its types.
+
+### Fixed
+
+- `identification_types`: 47 is the PEP (Permiso Especial de Permanencia) and 50 the NIT de
+  otro país, as the DIAN technical annexes' table reads (factura electrónica 1.9, documento
+  soporte, documento equivalente electrónico); 47 was named "NIT de otro país" and 50 "NIT de la
+  DIAN".
+
 ## [2.6.0] - 2026-11-29
 
 ### Added

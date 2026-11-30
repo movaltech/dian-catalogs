@@ -41,8 +41,8 @@
     },
     {
         "code": "47",
-        "name": "NIT de otro país",
-        "description": "NIT emitido por otro país"
+        "name": "PEP",
+        "description": "Permiso Especial de Permanencia (tabla de tipos de documento de identificación de los anexos técnicos de la DIAN: factura electrónica 1.9, documento soporte y documento equivalente electrónico)."
     },
     {
         "code": "48",
@@ -51,8 +51,8 @@
     },
     {
         "code": "50",
-        "name": "NIT de la DIAN",
-        "description": "Casos especiales asignados directamente por la DIAN"
+        "name": "NIT de otro país",
+        "description": "NIT emitido por otro país (tabla de tipos de documento de identificación de los anexos técnicos de la DIAN)."
     },
     {
         "code": "91",

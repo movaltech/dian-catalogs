@@ -7,7 +7,8 @@
         "version": 10,
         "valid_from": "2025-01-01",
         "source": "Resolución DIAN 000162 de 2023, anexo 18, modificado por la Resolución 000188 de 2024",
-        "valid_to": "2025-12-31"
+        "valid_to": "2025-12-31",
+        "document_table": 1
     },
     {
         "code": "1001-v11",
@@ -16,7 +17,8 @@
         "concept": "1001",
         "version": 11,
         "valid_from": "2026-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.18, modificado por la Resolución 000233 de 2025"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.18, modificado por la Resolución 000233 de 2025",
+        "document_table": 1
     },
     {
         "code": "1003-v7",
@@ -25,7 +27,8 @@
         "concept": "1003",
         "version": 7,
         "valid_from": "2025-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.19"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.19",
+        "document_table": 2
     },
     {
         "code": "1005-v8",
@@ -35,7 +38,8 @@
         "version": 8,
         "valid_from": "2025-01-01",
         "source": "Resolución DIAN 000162 de 2023, anexo 21",
-        "valid_to": "2025-12-31"
+        "valid_to": "2025-12-31",
+        "document_table": 1
     },
     {
         "code": "1005-v9",
@@ -44,7 +48,8 @@
         "concept": "1005",
         "version": 9,
         "valid_from": "2026-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.21, modificado por la Resolución 000033 de 2026"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.21, modificado por la Resolución 000033 de 2026",
+        "document_table": 1
     },
     {
         "code": "1006-v8",
@@ -53,7 +58,8 @@
         "concept": "1006",
         "version": 8,
         "valid_from": "2025-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.22"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.22",
+        "document_table": 1
     },
     {
         "code": "1007-v9",
@@ -62,7 +68,8 @@
         "concept": "1007",
         "version": 9,
         "valid_from": "2025-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.20"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.20",
+        "document_table": 1
     },
     {
         "code": "1008-v7",
@@ -71,7 +78,8 @@
         "concept": "1008",
         "version": 7,
         "valid_from": "2025-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.24"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.24",
+        "document_table": 1
     },
     {
         "code": "1009-v7",
@@ -80,7 +88,8 @@
         "concept": "1009",
         "version": 7,
         "valid_from": "2025-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.23"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.23",
+        "document_table": 1
     },
     {
         "code": "2276-v4",
@@ -90,7 +99,8 @@
         "version": 4,
         "valid_from": "2025-01-01",
         "source": "Resolución DIAN 000162 de 2023, anexo 45",
-        "valid_to": "2026-12-31"
+        "valid_to": "2026-12-31",
+        "document_table": 2
     },
     {
         "code": "2276-v5",
@@ -99,6 +109,7 @@
         "concept": "2276",
         "version": 5,
         "valid_from": "2027-01-01",
-        "source": "Resolución DIAN 000227 de 2025, anexo T3.45, modificado por la Resolución 000033 de 2026"
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.45, modificado por la Resolución 000033 de 2026",
+        "document_table": 2
     }
 ]

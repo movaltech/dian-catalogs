@@ -1,5 +1,5 @@
 {
-    "version": "2.6.0",
+    "version": "2.6.1",
     "updated": "2026-11-29",
     "catalogs": [
         {
@@ -295,6 +295,12 @@
             "file": "catalogs/exogenous_thresholds.json",
             "description": "Topes de la exógena en UVT del año gravable: obligados por ingresos brutos (2.400 UVT) y cuantías menores por formato (222222222)",
             "rows": 6
+        },
+        {
+            "id": "exogenous_document_types",
+            "file": "catalogs/exogenous_document_types.json",
+            "description": "Tipos de documento del tercero en la exógena (art. 1.3.10.1): type = las tablas donde aplica (\"1,2\", o \"1\" para el 43)",
+            "rows": 11
         }
     ]
 }
