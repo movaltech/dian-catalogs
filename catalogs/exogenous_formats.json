@@ -1,0 +1,104 @@
+[
+    {
+        "code": "1001-v10",
+        "name": "Pagos o abonos en cuenta y retenciones practicadas",
+        "description": "Formato 1001 versión 10, para el año gravable 2025.",
+        "concept": "1001",
+        "version": 10,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000162 de 2023, anexo 18, modificado por la Resolución 000188 de 2024",
+        "valid_to": "2025-12-31"
+    },
+    {
+        "code": "1001-v11",
+        "name": "Pagos o abonos en cuenta y retenciones practicadas",
+        "description": "Formato 1001 versión 11, para el año gravable 2026 y siguientes.",
+        "concept": "1001",
+        "version": 11,
+        "valid_from": "2026-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.18, modificado por la Resolución 000233 de 2025"
+    },
+    {
+        "code": "1003-v7",
+        "name": "Retenciones en la fuente que le practicaron",
+        "description": "Formato 1003 versión 7, para el año gravable 2025 y siguientes.",
+        "concept": "1003",
+        "version": 7,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.19"
+    },
+    {
+        "code": "1005-v8",
+        "name": "Impuesto a las ventas por pagar (descontable)",
+        "description": "Formato 1005 versión 8, para el año gravable 2025.",
+        "concept": "1005",
+        "version": 8,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000162 de 2023, anexo 21",
+        "valid_to": "2025-12-31"
+    },
+    {
+        "code": "1005-v9",
+        "name": "Impuesto a las ventas por pagar (descontable)",
+        "description": "Formato 1005 versión 9, para el año gravable 2026 y siguientes.",
+        "concept": "1005",
+        "version": 9,
+        "valid_from": "2026-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.21, modificado por la Resolución 000033 de 2026"
+    },
+    {
+        "code": "1006-v8",
+        "name": "Impuesto a las ventas por pagar (generado) e impuesto al consumo",
+        "description": "Formato 1006 versión 8, para el año gravable 2025 y siguientes.",
+        "concept": "1006",
+        "version": 8,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.22"
+    },
+    {
+        "code": "1007-v9",
+        "name": "Ingresos recibidos",
+        "description": "Formato 1007 versión 9, para el año gravable 2025 y siguientes.",
+        "concept": "1007",
+        "version": 9,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.20"
+    },
+    {
+        "code": "1008-v7",
+        "name": "Saldos de cuentas por cobrar al 31 de diciembre",
+        "description": "Formato 1008 versión 7, para el año gravable 2025 y siguientes.",
+        "concept": "1008",
+        "version": 7,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.24"
+    },
+    {
+        "code": "1009-v7",
+        "name": "Saldos de cuentas por pagar al 31 de diciembre",
+        "description": "Formato 1009 versión 7, para el año gravable 2025 y siguientes.",
+        "concept": "1009",
+        "version": 7,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.23"
+    },
+    {
+        "code": "2276-v4",
+        "name": "Información de rentas de trabajo y de pensiones",
+        "description": "Formato 2276 versión 4, para el año gravable 2025 a 2026.",
+        "concept": "2276",
+        "version": 4,
+        "valid_from": "2025-01-01",
+        "source": "Resolución DIAN 000162 de 2023, anexo 45",
+        "valid_to": "2026-12-31"
+    },
+    {
+        "code": "2276-v5",
+        "name": "Información de rentas de trabajo y de pensiones",
+        "description": "Formato 2276 versión 5, para el año gravable 2027 y siguientes.",
+        "concept": "2276",
+        "version": 5,
+        "valid_from": "2027-01-01",
+        "source": "Resolución DIAN 000227 de 2025, anexo T3.45, modificado por la Resolución 000033 de 2026"
+    }
+]

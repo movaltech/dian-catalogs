@@ -5,6 +5,23 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.0] - 2026-11-29
+
+### Added
+
+- The información exógena (Resolución única 000227 de 2025, Título 3, with the modifications of
+  the Resoluciones 000233 and 000237 de 2025 and 000033 de 2026):
+  - `exogenous_formats`: formats 1001, 1003, 1005, 1006, 1007, 1008, 1009 and 2276 by version
+    and the tax years each applies to (1001 v10 for 2025 and v11 from 2026, 1005 v8 and v9,
+    2276 v4 until 2026 and v5 from 2027), with the `Entry` field `Version` and
+    `ExogenousFormat(format, year)`.
+  - `exogenous_concepts`: the concepts of formats 1001 (85), 1003 (15), 1007 (20), 1008 (4) and
+    1009 (15) with their official text, `type` saying the format, and the tax years of the ones
+    a later resolution adds or removes (5101 from 2026, 5106 from 2027, 4020 and 4021 from 2025).
+  - `exogenous_thresholds`: who must report (2,400 UVT of gross income) and the cuantías menores
+    of each format (3 UVT in 1001, 12 UVT in 1008 and 1009, the unidentified buyer in 1006 and
+    1007), in `MinBaseUVT`.
+
 ## [2.5.0] - 2026-11-29
 
 ### Added

@@ -1,5 +1,5 @@
 {
-    "version": "2.5.0",
+    "version": "2.6.0",
     "updated": "2026-11-29",
     "catalogs": [
         {
@@ -277,6 +277,24 @@
             "file": "catalogs/social_security_entities.json",
             "description": "Administradoras de la seguridad social y parafiscales por código PILA (UGPP, 2024): fondos de pensiones (AFP), riesgos laborales (ARL), cajas de compensación (CCF) y EPS. type = AFP, ARL, CCF o EPS",
             "rows": 87
+        },
+        {
+            "id": "exogenous_formats",
+            "file": "catalogs/exogenous_formats.json",
+            "description": "Formatos de información exógena por versión y año gravable (Resolución 000227 de 2025, Título 3): 1001, 1003, 1005, 1006, 1007, 1008, 1009 y 2276. concept = formato, version, valid_from/valid_to = años gravables",
+            "rows": 11
+        },
+        {
+            "id": "exogenous_concepts",
+            "file": "catalogs/exogenous_concepts.json",
+            "description": "Conceptos de los formatos de exógena 1001, 1003, 1007, 1008 y 1009 (Resolución 000227 de 2025). type = formato; valid_from/valid_to cuando un concepto aplica desde o hasta un año gravable",
+            "rows": 139
+        },
+        {
+            "id": "exogenous_thresholds",
+            "file": "catalogs/exogenous_thresholds.json",
+            "description": "Topes de la exógena en UVT del año gravable: obligados por ingresos brutos (2.400 UVT) y cuantías menores por formato (222222222)",
+            "rows": 6
         }
     ]
 }
