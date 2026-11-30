@@ -9,6 +9,8 @@ import (
 	"encoding/json"
 	"fmt"
 	"sort"
+	"strconv"
+	"strings"
 )
 
 // Catalog IDs, as listed in index.json.
@@ -195,6 +197,12 @@ const (
 	// format ("minor_amounts-{format}", MinBaseUVT below which the third parties are reported
 	// together as 222222222; none for the formats whose rule is the unidentified buyer).
 	ExogenousThresholds = "exogenous_thresholds"
+
+	// ExogenousDocumentTypes are the third party's document types of the exógena (art.
+	// 1.3.10.1): Type lists the tables a type belongs to, "1,2", or "1" for 43 (cuantías menores
+	// and foreign third parties without a tax number), which only table 1 has. Each format says
+	// its table in ExogenousFormats' DocumentTable.
+	ExogenousDocumentTypes = "exogenous_document_types"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
@@ -271,6 +279,9 @@ type Entry struct {
 	CapUVT int `json:"cap_uvt,omitempty"`
 	// Version is set only by ExogenousFormats: the format's version.
 	Version int `json:"version,omitempty"`
+	// DocumentTable is set only by ExogenousFormats: the table of ExogenousDocumentTypes the
+	// format's third parties take their type from (1 or 2, art. 1.3.10.1).
+	DocumentTable int `json:"document_table,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
@@ -290,6 +301,20 @@ func ExogenousFormat(format string, year int) (Entry, bool) {
 		}
 	}
 	return Entry{}, false
+}
+
+// ExogenousDocumentTypesOf returns the document types a format's table (1 or 2, its
+// DocumentTable) accepts, sorted by code.
+func ExogenousDocumentTypesOf(table int) []Entry {
+	var out []Entry
+	for _, e := range All(ExogenousDocumentTypes) {
+		for _, t := range strings.Split(e.Type, ",") {
+			if t == strconv.Itoa(table) {
+				out = append(out, e)
+			}
+		}
+	}
+	return out
 }
 
 // WithholdingRatesOn returns the WithholdingRates rows in force on date ("YYYY-MM-DD"),

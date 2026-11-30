@@ -1,0 +1,79 @@
+[
+    {
+        "code": "11",
+        "name": "Registro civil de nacimiento",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "12",
+        "name": "Tarjeta de identidad",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "13",
+        "name": "Cédula de ciudadanía",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "21",
+        "name": "Tarjeta de extranjería",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "22",
+        "name": "Cédula de extranjería",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "31",
+        "name": "NIT",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "41",
+        "name": "Pasaporte",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "42",
+        "name": "Tipo de documento extranjero",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "43",
+        "name": "Sin identificación del exterior o para uso definido por la DIAN",
+        "description": "Tipo de documento del tercero de la exógena, solo en la tabla 1: para cuantías menores (222222222) y terceros del exterior sin identificación fiscal (444444001 a 444449999).",
+        "type": "1",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "47",
+        "name": "Permiso Especial de Permanencia",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    },
+    {
+        "code": "48",
+        "name": "Permiso por Protección Temporal",
+        "description": "Tipo de documento del tercero de la exógena, en las tablas 1 y 2.",
+        "type": "1,2",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.10.1"
+    }
+]

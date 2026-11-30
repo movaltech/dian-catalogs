@@ -64,6 +64,8 @@ modifications (000233 and 000237 de 2025, 000033 de 2026): `exogenous_formats` k
 code, with `type` saying its format (1001, 1003, 1007, 1008 or 1009) and `valid_from`/`valid_to`
 for the ones a later resolution adds or removes; `exogenous_thresholds` keeps the amounts in UVT
 of the tax year (who must report and the cuantías menores of each format).
+`exogenous_document_types` keys by the document type, and each format's `document_table` says
+which of the two tables of art. 1.3.10.1 it uses (in Go, `ExogenousDocumentTypesOf(1)`).
 
 Catalog values (codes, names, descriptions) are kept in the original Spanish used by
 DIAN's own technical documentation, since that's the authoritative source — this
