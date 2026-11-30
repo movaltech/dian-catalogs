@@ -1,0 +1,979 @@
+[
+    {
+        "code": "5055",
+        "name": "Viáticos",
+        "description": "Viáticos: El valor acumulado efectivamente pagado que no constituye ingreso para el trabajador.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5056",
+        "name": "Gastos de representación",
+        "description": "Gastos de representación: El valor acumulado efectivamente pagado que no constituye ingreso para el trabajador.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5002",
+        "name": "Honorarios",
+        "description": "Honorarios: El valor acumulado pagado o abonado en cuenta. No debe incluir valores de rentas de trabajo y de pensiones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5003",
+        "name": "Comisiones",
+        "description": "Comisiones: El valor acumulado pagado o abonado en cuenta. No debe incluir valores de rentas de trabajo y de pensiones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5004",
+        "name": "Servicios",
+        "description": "Servicios: El valor acumulado pagado o abonado en cuenta. No debe incluir valores de rentas de trabajo y de pensiones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5005",
+        "name": "Arrendamientos",
+        "description": "Arrendamientos: El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5006",
+        "name": "Intereses y rendimientos financieros causados",
+        "description": "Intereses y rendimientos financieros causados: El valor acumulado abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5063",
+        "name": "Intereses y rendimientos financieros efectivamente pagados",
+        "description": "Intereses y rendimientos financieros efectivamente pagados: El valor pagado.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5007",
+        "name": "Compra de activos movibles (E.T. art. 60)",
+        "description": "Compra de activos movibles (E.T. art. 60): El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5008",
+        "name": "Compra de activos fijos (E.T. art. 60)",
+        "description": "Compra de activos fijos (E.T. art. 60): El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5010",
+        "name": "Los pagos o abonos en cuenta por concepto de aportes parafiscales al SENA, a las Cajas de Compensación Familiar y al Instituto Colombiano de Bienestar Familiar",
+        "description": "Los pagos o abonos en cuenta por concepto de aportes parafiscales al SENA, a las Cajas de Compensación Familiar y al Instituto Colombiano de Bienestar Familiar.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5011",
+        "name": "Los pagos o abonos en cuenta efectuados a las empresas promotoras de salud EPS y los aportes al Sistema de Riesgos Laborales, incluidos los aportes del trabajador",
+        "description": "Los pagos o abonos en cuenta efectuados a las empresas promotoras de salud EPS y los aportes al Sistema de Riesgos Laborales, incluidos los aportes del trabajador.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5012",
+        "name": "Los pagos o abonos en cuenta por concepto de aportes obligatorios para pensiones efectuados a los Fondos de Pensiones, incluidos los aportes del trabajador",
+        "description": "Los pagos o abonos en cuenta por concepto de aportes obligatorios para pensiones efectuados a los Fondos de Pensiones, incluidos los aportes del trabajador.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5013",
+        "name": "Las donaciones en dinero efectuadas, a las entidades señaladas en los artículos 125, 125-4, 126-2 y 158-1 del Estatuto Tributario y la establecida en el artículo 16 de la Ley 814 de 2003, y demás que determine la ley",
+        "description": "Las donaciones en dinero efectuadas, a las entidades señaladas en los artículos 125, 125-4, 126-2 y 158-1 del Estatuto Tributario y la establecida en el artículo 16 de la Ley 814 de 2003, y demás que determine la ley.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5014",
+        "name": "Las donaciones en activos diferentes a dinero efectuadas a las entidades señaladas en los artículos 125, 125-4, 126-2 y 158-1 del Estatuto Tributario y la establecida en el artículo 16 de la Ley 814 de 2003, y demás que determine la ley",
+        "description": "Las donaciones en activos diferentes a dinero efectuadas a las entidades señaladas en los artículos 125, 125-4, 126-2 y 158-1 del Estatuto Tributario y la establecida en el artículo 16 de la Ley 814 de 2003, y demás que determine la ley. No incluir el valor de las donaciones reportadas en los conceptos 5093 y 5094.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5015",
+        "name": "El valor de los impuestos solicitados como deducción",
+        "description": "El valor de los impuestos solicitados como deducción.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5066",
+        "name": "El valor del impuesto nacional al consumo",
+        "description": "El valor del impuesto nacional al consumo.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5058",
+        "name": "El valor de los aportes, tasas y contribuciones solicitados como deducción",
+        "description": "El valor de los aportes, tasas y contribuciones solicitados como deducción.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5060",
+        "name": "Redención de inversiones en lo que corresponde al rembolso del capital por títulos de capitalización",
+        "description": "Redención de inversiones en lo que corresponde al rembolso del capital por títulos de capitalización.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5016",
+        "name": "Los demás costos y deducciones",
+        "description": "Los demás costos y deducciones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5020",
+        "name": "Compra de activos fijos reales productivos sobre los cuales solicitó deducción, E.T. art",
+        "description": "Compra de activos fijos reales productivos sobre los cuales solicitó deducción, E.T. art. 158-3. El valor acumulado pagado o abonado en cuenta. Este valor no debe incluirse en el concepto 5008.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5027",
+        "name": "El valor acumulado de los pagos o abonos en cuenta al exterior por servicios técnicos",
+        "description": "El valor acumulado de los pagos o abonos en cuenta al exterior por servicios técnicos.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5023",
+        "name": "El valor acumulado de los pagos o abonos en cuenta al exterior por asistencia técnica",
+        "description": "El valor acumulado de los pagos o abonos en cuenta al exterior por asistencia técnica.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5067",
+        "name": "El valor acumulado de los pagos o abonos en cuenta al exterior por consultoría",
+        "description": "El valor acumulado de los pagos o abonos en cuenta al exterior por consultoría.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5024",
+        "name": "El valor acumulado de los pagos o abonos en cuenta al exterior por marcas",
+        "description": "El valor acumulado de los pagos o abonos en cuenta al exterior por marcas.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5025",
+        "name": "El valor acumulado de los pagos o abonos en cuenta al exterior por patentes",
+        "description": "El valor acumulado de los pagos o abonos en cuenta al exterior por patentes.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5026",
+        "name": "El valor acumulado de los pagos o abonos en cuenta al exterior por regalías",
+        "description": "El valor acumulado de los pagos o abonos en cuenta al exterior por regalías.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5080",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por servicios audiovisuales digitales (entre otros, de música, videos, películas y juegos de cualquier tipo, así como la radiodifusión de cualquier tipo de evento)",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por servicios audiovisuales digitales (entre otros, de música, videos, películas y juegos de cualquier tipo, así como la radiodifusión de cualquier tipo de evento). E.T. art.437-2 num.8.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5081",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por servicios prestados a través de plataformas digitales",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por servicios prestados a través de plataformas digitales. E.T. art.437-2 num.8.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5082",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por suministro de servicios de publicidad online",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por suministro de servicios de publicidad online. E.T. art.437-2 num.8.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5083",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por suministro de enseñanza o entrenamiento a distancia",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por suministro de enseñanza o entrenamiento a distancia. E.T. art.437-2 num.8.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5084",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por suministro de derechos de uso o explotación de intangibles",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por suministro de derechos de uso o explotación de intangibles. E.T. art.437-2 num.8.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5085",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por Otros servicios electrónicos o digitales con destino a usuarios ubicados en Colombia",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por Otros servicios electrónicos o digitales con destino a usuarios ubicados en Colombia. E.T. art.437-2 num.8.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5028",
+        "name": "El valor acumulado de la devolución de pagos o abonos en cuenta y retenciones correspondientes a operaciones de años anteriores",
+        "description": "El valor acumulado de la devolución de pagos o abonos en cuenta y retenciones correspondientes a operaciones de años anteriores.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5029",
+        "name": "Gastos pagados por anticipado por Compras",
+        "description": "Gastos pagados por anticipado por Compras: El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5030",
+        "name": "Gastos pagados por anticipado por Honorarios",
+        "description": "Gastos pagados por anticipado por Honorarios: El valor acumulado pagado o abonado en cuenta. No debe incluir valores de rentas de trabajo y de pensiones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5031",
+        "name": "Gastos pagados por anticipado por Comisiones",
+        "description": "Gastos pagados por anticipado por Comisiones: El valor acumulado pagado o abonado en cuenta. No debe incluir valores de rentas de trabajo y de pensiones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5032",
+        "name": "Gastos pagados por anticipado por Servicios",
+        "description": "Gastos pagados por anticipado por Servicios: El valor acumulado pagado o abonado en cuenta. No debe incluir valores de rentas de trabajo y de pensiones.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5033",
+        "name": "Gastos pagados por anticipado por arrendamientos",
+        "description": "Gastos pagados por anticipado por arrendamientos: El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5034",
+        "name": "Gastos pagados por anticipado por intereses y rendimientos financieros",
+        "description": "Gastos pagados por anticipado por intereses y rendimientos financieros: El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5035",
+        "name": "Gastos pagados por anticipado por otros conceptos",
+        "description": "Gastos pagados por anticipado por otros conceptos: El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5019",
+        "name": "El monto de las amortizaciones realizadas",
+        "description": "El monto de las amortizaciones realizadas.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5044",
+        "name": "El pago por loterías, rifas, apuestas y similares",
+        "description": "El pago por loterías, rifas, apuestas y similares.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5046",
+        "name": "Enajenación de activos fijos de personas naturales ante oficinas de tránsito y otras entidades autorizadas",
+        "description": "Enajenación de activos fijos de personas naturales ante oficinas de tránsito y otras entidades autorizadas.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5045",
+        "name": "Retención sobre ingresos de tarjetas débito y crédito",
+        "description": "Retención sobre ingresos de tarjetas débito y crédito.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5059",
+        "name": "El pago o abono en cuenta realizado a cada uno de los cooperados, del valor del Fondo para revalorización de aportes",
+        "description": "El pago o abono en cuenta realizado a cada uno de los cooperados, del valor del Fondo para revalorización de aportes. Desde el año gravable 2027 (Resolución 000033 de 2026): a cada uno de los asociados de cooperativas o fondos de empleados.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5061",
+        "name": "Las utilidades pagadas o abonadas en cuenta, cuando el beneficiario es diferente al fideicomitente, se informarán en el Formato 1014",
+        "description": "Las utilidades pagadas o abonadas en cuenta, cuando el beneficiario es diferente al fideicomitente, se informarán en el Formato 1014.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5068",
+        "name": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2016 y anteriores, Parágrafo 2 artículo 49 E.T",
+        "description": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2016 y anteriores, Parágrafo 2 artículo 49 E.T.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5069",
+        "name": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2016 y anteriores, numeral 3 del artículo 49 E.T",
+        "description": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2016 y anteriores, numeral 3 del artículo 49 E.T.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5070",
+        "name": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2017 y siguientes, Parágrafo 2 artículo 49 E.T. No incluir las retenciones en la fuente del concepto 5086",
+        "description": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2017 y siguientes, Parágrafo 2 artículo 49 E.T. No incluir las retenciones en la fuente del concepto 5086.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5071",
+        "name": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2017 y siguientes, numeral 3 del artículo 49 E.T. No incluir las retenciones en la fuente del concepto 5086",
+        "description": "Participaciones o dividendos pagados o abonados en cuenta en calidad de exigibles correspondientes a 2017 y siguientes, numeral 3 del artículo 49 E.T. No incluir las retenciones en la fuente del concepto 5086.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5100",
+        "name": "Valor del pago o abono en cuenta por prima en colocación de acciones y otros conceptos patrimoniales, sin incluir los reembolsos de aportes",
+        "description": "Valor del pago o abono en cuenta por prima en colocación de acciones y otros conceptos patrimoniales, sin incluir los reembolsos de aportes.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5086",
+        "name": "Valor retención en la fuente trasladada a terceros por participaciones o dividendos recibidos de sociedades nacionales E.T. art",
+        "description": "Valor retención en la fuente trasladada a terceros por participaciones o dividendos recibidos de sociedades nacionales E.T. art. 242-1 par.1.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5073",
+        "name": "Desembolsos por depósitos judiciales",
+        "description": "Desembolsos por depósitos judiciales. Se debe identificar al beneficiario.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5074",
+        "name": "Desembolsos por reintegros de depósitos judiciales",
+        "description": "Desembolsos por reintegros de depósitos judiciales. Se debe identificar al beneficiario.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5075",
+        "name": "Regalías y explotación de la propiedad intelectual",
+        "description": "Regalías y explotación de la propiedad intelectual: El valor acumulado pagado o abonado en cuenta.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5076",
+        "name": "Valor de utilidades distribuidas provenientes de diferimiento de ingresos",
+        "description": "Valor de utilidades distribuidas provenientes de diferimiento de ingresos. E.T. art. 23-1, inc.4.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5079",
+        "name": "Intereses por deuda a vinculados en subcapitalización",
+        "description": "Intereses por deuda a vinculados en subcapitalización. E.T. art.118-1 El valor abonado en cuenta. Este valor no debe incluirse en el concepto 5006.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5087",
+        "name": "Valor de los puntos premio redimidos en el período que afectan el gasto directamente, procedentes de programas de fidelización",
+        "description": "Valor de los puntos premio redimidos en el período que afectan el gasto directamente, procedentes de programas de fidelización.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5088",
+        "name": "Costos o gastos por diferencia en cambio",
+        "description": "Costos o gastos por diferencia en cambio. Se debe reportar con el NIT del informante.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5089",
+        "name": "Valor compra de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa",
+        "description": "Valor compra de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5090",
+        "name": "Valor donación de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa",
+        "description": "Valor donación de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5091",
+        "name": "Valor cesión de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa",
+        "description": "Valor cesión de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5092",
+        "name": "Valor del pago que constituye ingreso en especie para el beneficiario (Art",
+        "description": "Valor del pago que constituye ingreso en especie para el beneficiario (Art. 29-1 E.T.).",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5093",
+        "name": "Donaciones de bebidas ultraprocesadas y azucaradas a los bancos de alimentos por los responsables del impuesto a estos bienes",
+        "description": "Donaciones de bebidas ultraprocesadas y azucaradas a los bancos de alimentos por los responsables del impuesto a estos bienes. E.T. art. 513-1, par. 5, adicionado por el art. 54 L. 2277/2022.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5094",
+        "name": "Donaciones de productos comestibles ultraprocesados industrialmente y/o con alto contenido de azúcares añadidos, sodio o grasas saturadas a los bancos de alimentos por los responsables del impuesto a estos bienes",
+        "description": "Donaciones de productos comestibles ultraprocesados industrialmente y/o con alto contenido de azúcares añadidos, sodio o grasas saturadas a los bancos de alimentos por los responsables del impuesto a estos bienes. E.T. art. 513-6, par. 4, adicionado por el art. 54 L. 2277/2022.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5095",
+        "name": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de hidrocarburos por entes diferentes a los organismos descentralizados",
+        "description": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de hidrocarburos por entes diferentes a los organismos descentralizados. E.T., art. 115, par. 1.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5096",
+        "name": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de gas por entes diferentes a los organismos descentralizados",
+        "description": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de gas por entes diferentes a los organismos descentralizados. E.T., art. 115, par. 1.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5097",
+        "name": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de carbón por entes diferentes a los organismos descentralizados",
+        "description": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de carbón por entes diferentes a los organismos descentralizados. E.T., art. 115, par. 1.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5098",
+        "name": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de otros minerales y piedras preciosas por entes diferentes a los organismos descentralizados",
+        "description": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de otros minerales y piedras preciosas por entes diferentes a los organismos descentralizados. E.T., art. 115, par. 1.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5099",
+        "name": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de sal y materiales de construcción por entes diferentes a los organismos descentralizados",
+        "description": "Pago por concepto de regalías pagadas a la Nación u otros entes territoriales por la explotación de sal y materiales de construcción por entes diferentes a los organismos descentralizados. E.T., art. 115, par. 1.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5104",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por los bienes enajenados a usuarios colombianos conforme al inciso 1 del artículo 20-3 E.T., en concordancia con el numeral 17 art",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por los bienes enajenados a usuarios colombianos conforme al inciso 1 del artículo 20-3 E.T., en concordancia con el numeral 17 art. 24 ibídem.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5105",
+        "name": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por los servicios prestados a usuarios colombianos conforme al inciso 2 del artículo 20-3 E.T",
+        "description": "El valor acumulado de los pagos o abonos efectuados a proveedores del exterior por los servicios prestados a usuarios colombianos conforme al inciso 2 del artículo 20-3 E.T.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5101",
+        "name": "El valor del Gravamen a los Movimientos Financieros (GMF)",
+        "description": "El valor del Gravamen a los Movimientos Financieros (GMF). Este valor no debe incluirse en el concepto 5015. Concepto general desde el año gravable 2026 (Resolución 000033 de 2026); antes solo lo reportaban los fondos de pensiones obligatorias.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1",
+        "valid_from": "2026-01-01"
+    },
+    {
+        "code": "5106",
+        "name": "Pagos a personas naturales por la ejecución directa de labores de carácter científico, tecnológico o de innovación, de conformidad con el inciso 2 del artículo 57-2 del E.T",
+        "description": "Pagos a personas naturales por la ejecución directa de labores de carácter científico, tecnológico o de innovación, de conformidad con el inciso 2 del artículo 57-2 del E.T.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "5053",
+        "name": "Retenciones practicadas a título de timbre",
+        "description": "Retenciones practicadas a título de timbre.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5054",
+        "name": "La devolución de retenciones a título de impuesto de timbre, correspondientes a operaciones de años anteriores",
+        "description": "La devolución de retenciones a título de impuesto de timbre, correspondientes a operaciones de años anteriores.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5018",
+        "name": "El importe de las primas de reaseguros pagados o abonados en cuenta",
+        "description": "El importe de las primas de reaseguros pagados o abonados en cuenta. Solo compañías de seguros.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5047",
+        "name": "El importe de los siniestros por lucro cesante pagados o abonados en cuenta",
+        "description": "El importe de los siniestros por lucro cesante pagados o abonados en cuenta. Solo compañías de seguros.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5048",
+        "name": "El importe de los siniestros por daño emergente pagados o abonados en cuenta",
+        "description": "El importe de los siniestros por daño emergente pagados o abonados en cuenta. Solo compañías de seguros.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5072",
+        "name": "El importe de los siniestros por seguros de vida pagados o abonados en cuenta",
+        "description": "El importe de los siniestros por seguros de vida pagados o abonados en cuenta. Solo compañías de seguros.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5064",
+        "name": "Devoluciones de saldos de aportes pensionales pagados",
+        "description": "Devoluciones de saldos de aportes pensionales pagados. Solo fondos de pensiones obligatorias.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5065",
+        "name": "Excedentes pensionales de libre disponibilidad componente de capital pagados",
+        "description": "Excedentes pensionales de libre disponibilidad componente de capital pagados. Solo fondos de pensiones obligatorias.",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5102",
+        "name": "Valor de los pagos por apoyos económicos no reembolsables o condonados para financiar educación con recursos públicos art",
+        "description": "Valor de los pagos por apoyos económicos no reembolsables o condonados para financiar educación con recursos públicos art. 46 E.T. Lo reportan las entidades que administran recursos públicos para financiar educación (numeral 5 del artículo).",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "5103",
+        "name": "Pagos y abonos en cuenta realizados a través de contratos de colaboración empresarial como partícipe",
+        "description": "Pagos y abonos en cuenta realizados a través de contratos de colaboración empresarial como partícipe. Lo reportan los partícipes en contratos de colaboración empresarial, con los valores de IVA y retenciones en cero (numeral 6 del artículo).",
+        "type": "1001",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.2.1"
+    },
+    {
+        "code": "1301",
+        "name": "Retención por salarios prestaciones y demás pagos laborales",
+        "description": "Retención por salarios prestaciones y demás pagos laborales.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1302",
+        "name": "Retención por ventas",
+        "description": "Retención por ventas.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1303",
+        "name": "Retención por servicios",
+        "description": "Retención por servicios.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1304",
+        "name": "Retención por honorarios",
+        "description": "Retención por honorarios.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1305",
+        "name": "Retención por comisiones",
+        "description": "Retención por comisiones.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1306",
+        "name": "Retención por intereses y rendimientos financieros",
+        "description": "Retención por intereses y rendimientos financieros.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1307",
+        "name": "Retención por arrendamientos",
+        "description": "Retención por arrendamientos.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1308",
+        "name": "Retención por otros conceptos",
+        "description": "Retención por otros conceptos.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1309",
+        "name": "Retención en la fuente en el impuesto sobre las ventas",
+        "description": "Retención en la fuente en el impuesto sobre las ventas.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1310",
+        "name": "Retención por dividendos y participaciones",
+        "description": "Retención por dividendos y participaciones. Sin incluir el valor reportado en el concepto 1320.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1311",
+        "name": "Retención por enajenación de activos fijos de personas naturales ante oficinas de tránsito y otras entidades autorizadas",
+        "description": "Retención por enajenación de activos fijos de personas naturales ante oficinas de tránsito y otras entidades autorizadas.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1312",
+        "name": "Retención por ingresos de tarjetas débito y crédito",
+        "description": "Retención por ingresos de tarjetas débito y crédito.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1313",
+        "name": "Retención por loterías, rifas, apuestas y similares",
+        "description": "Retención por loterías, rifas, apuestas y similares.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1314",
+        "name": "Retención por impuesto de timbre",
+        "description": "Retención por impuesto de timbre.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "1320",
+        "name": "Retención por dividendos y participaciones recibidas por sociedades nacionales",
+        "description": "Retención por dividendos y participaciones recibidas por sociedades nacionales. E.T. art. 242-1. Este valor no debe incluirse en el concepto 1310.",
+        "type": "1003",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.3.1"
+    },
+    {
+        "code": "4001",
+        "name": "Ingresos brutos de actividades ordinarias",
+        "description": "Ingresos brutos de actividades ordinarias.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4002",
+        "name": "Otros ingresos brutos",
+        "description": "Otros ingresos brutos.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4003",
+        "name": "Ingresos por intereses y rendimientos financieros",
+        "description": "Ingresos por intereses y rendimientos financieros.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4004",
+        "name": "Ingresos por intereses correspondientes a créditos hipotecarios",
+        "description": "Ingresos por intereses correspondientes a créditos hipotecarios.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4005",
+        "name": "Ingresos a través de consorcio o uniones temporales",
+        "description": "Ingresos a través de consorcio o uniones temporales.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4006",
+        "name": "Ingresos a través de mandato o administración delegada",
+        "description": "Ingresos a través de mandato o administración delegada.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4007",
+        "name": "Ingresos a través de exploración y explotación de hidrocarburos, gases y minerales",
+        "description": "Ingresos a través de exploración y explotación de hidrocarburos, gases y minerales.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4008",
+        "name": "Ingresos a través de fiducia",
+        "description": "Ingresos a través de fiducia.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4009",
+        "name": "Ingresos a través de terceros (Beneficiario)",
+        "description": "Ingresos a través de terceros (Beneficiario).",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4011",
+        "name": "Ingresos a través de joint venture",
+        "description": "Ingresos a través de joint venture.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4012",
+        "name": "Ingresos a través de cuentas en participación",
+        "description": "Ingresos a través de cuentas en participación.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4013",
+        "name": "Ingresos a través de convenios de cooperación con entidades públicas",
+        "description": "Ingresos a través de convenios de cooperación con entidades públicas.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4014",
+        "name": "Ingresos por ventas con puntos premio redimidos en el período, procedentes de programas de fidelización",
+        "description": "Ingresos por ventas con puntos premio redimidos en el período, procedentes de programas de fidelización.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4015",
+        "name": "Ingresos por puntos premio vencidos o no reclamados en el periodo, procedentes de programas de fidelización",
+        "description": "Ingresos por puntos premio vencidos o no reclamados en el periodo, procedentes de programas de fidelización. E.T. art. 28 num. 8. Se debe reportar con el NIT del informante.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4016",
+        "name": "Ingresos por ventas con puntos premio redimidos en el período, incluidos en el concepto 4015 que corresponden en años anteriores, en virtud de la aplicación del art",
+        "description": "Ingresos por ventas con puntos premio redimidos en el período, incluidos en el concepto 4015 que corresponden en años anteriores, en virtud de la aplicación del art. 28 num. 8 E.T. Se debe reportar con el NIT del informante.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4017",
+        "name": "Ingresos por recuperaciones de costos y deducciones que constituyen renta líquida",
+        "description": "Ingresos por recuperaciones de costos y deducciones que constituyen renta líquida. E.T arts. 195 a 198. Las transacciones donde no se identifique un tercero informado se deben reportar con el NIT del informante.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4018",
+        "name": "Ingresos por diferencia en cambio",
+        "description": "Ingresos por diferencia en cambio. Se debe reportar con el NIT del informante.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4019",
+        "name": "Ingresos brutos constitutivos de ganancia ocasional",
+        "description": "Ingresos brutos constitutivos de ganancia ocasional.",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1"
+    },
+    {
+        "code": "4020",
+        "name": "Ingresos brutos por ventas de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa que constituyen renta (Incluye los títulos recibidos por cesión o donación)",
+        "description": "Ingresos brutos por ventas de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa que constituyen renta (Incluye los títulos recibidos por cesión o donación).",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1",
+        "valid_from": "2025-01-01"
+    },
+    {
+        "code": "4021",
+        "name": "Ingresos brutos por ventas de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa que constituyen ganancia ocasional (Incluye los títulos recibidos por cesión o donación)",
+        "description": "Ingresos brutos por ventas de acciones, cuotas o partes de interés social o aportes de sociedades que no cotizan en bolsa que constituyen ganancia ocasional (Incluye los títulos recibidos por cesión o donación).",
+        "type": "1007",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.4.1",
+        "valid_from": "2025-01-01"
+    },
+    {
+        "code": "2201",
+        "name": "El valor del saldo de los pasivos con proveedores",
+        "description": "El valor del saldo de los pasivos con proveedores.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2202",
+        "name": "El valor del saldo de los pasivos con compañías vinculadas accionistas y socios",
+        "description": "El valor del saldo de los pasivos con compañías vinculadas accionistas y socios.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2203",
+        "name": "El valor del saldo de las obligaciones financieras",
+        "description": "El valor del saldo de las obligaciones financieras.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2204",
+        "name": "El valor del saldo de los pasivos por impuestos, gravámenes y tasas",
+        "description": "El valor del saldo de los pasivos por impuestos, gravámenes y tasas.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2214",
+        "name": "El valor del saldo de los pasivos por aportes parafiscales, salud, pensión y cesantías",
+        "description": "El valor del saldo de los pasivos por aportes parafiscales, salud, pensión y cesantías.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2215",
+        "name": "El valor del saldo de los pasivos laborales consolidados en cabeza del trabajador, sin incluir cesantías",
+        "description": "El valor del saldo de los pasivos laborales consolidados en cabeza del trabajador, sin incluir cesantías.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2207",
+        "name": "El valor del saldo del pasivo determinado por el cálculo actuarial, con el NIT del informante",
+        "description": "El valor del saldo del pasivo determinado por el cálculo actuarial, con el NIT del informante.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2209",
+        "name": "El valor de los pasivos exclusivos de las compañías de seguros",
+        "description": "El valor de los pasivos exclusivos de las compañías de seguros.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2208",
+        "name": "El valor de los pasivos respaldados en documento de fecha cierta",
+        "description": "El valor de los pasivos respaldados en documento de fecha cierta.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2211",
+        "name": "El valor de los pasivos por depósitos judiciales",
+        "description": "El valor de los pasivos por depósitos judiciales. Se debe identificar al beneficiario.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2212",
+        "name": "El valor del pasivo por ingresos diferidos por puntos premio otorgados en programas de fidelización",
+        "description": "El valor del pasivo por ingresos diferidos por puntos premio otorgados en programas de fidelización.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2213",
+        "name": "El valor del pasivo por ingresos diferidos contemplados en el E.T. art",
+        "description": "El valor del pasivo por ingresos diferidos contemplados en el E.T. art. 23-1.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2206",
+        "name": "El valor del saldo de los demás pasivos",
+        "description": "El valor del saldo de los demás pasivos. Las entidades financieras deberán informar adicionalmente el saldo de los pasivos por los siguientes conceptos:.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2216",
+        "name": "El valor de saldo de los pasivos de entidades financieras donde no sea posible identificar al acreedor nacional",
+        "description": "El valor de saldo de los pasivos de entidades financieras donde no sea posible identificar al acreedor nacional. Se debe reportar con el NIT de la entidad informante.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "2217",
+        "name": "El valor de saldo de los pasivos de entidades financieras donde no sea posible identificar al acreedor del exterior",
+        "description": "El valor de saldo de los pasivos de entidades financieras donde no sea posible identificar al acreedor del exterior. Se debe reportar con el NIT de la entidad informante.",
+        "type": "1009",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.6.1"
+    },
+    {
+        "code": "1315",
+        "name": "El valor total del saldo de las cuentas por cobrar a clientes",
+        "description": "El valor total del saldo de las cuentas por cobrar a clientes.",
+        "type": "1008",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.7.1"
+    },
+    {
+        "code": "1316",
+        "name": "El valor total del saldo de las cuentas por cobrar a accionistas, socios, comuneros, cooperados y compañías vinculadas",
+        "description": "El valor total del saldo de las cuentas por cobrar a accionistas, socios, comuneros, cooperados y compañías vinculadas.",
+        "type": "1008",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.7.1"
+    },
+    {
+        "code": "1317",
+        "name": "El valor total de otras cuentas por cobrar",
+        "description": "El valor total de otras cuentas por cobrar.",
+        "type": "1008",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.7.1"
+    },
+    {
+        "code": "1318",
+        "name": "El valor total del saldo fiscal del deterioro de cartera, identificándolo con el NIT del deudor",
+        "description": "El valor total del saldo fiscal del deterioro de cartera, identificándolo con el NIT del deudor.",
+        "type": "1008",
+        "source": "Resolución DIAN 000227 de 2025, art. 1.3.5.7.1"
+    }
+]

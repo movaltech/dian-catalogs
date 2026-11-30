@@ -177,6 +177,24 @@ const (
 	// severance), "ARL" (occupational risks), "CCF" (family funds) or "EPS" (health). A contract
 	// names its EPS, pension fund, ARL and family fund with them.
 	SocialSecurityEntities = "social_security_entities"
+
+	// ExogenousFormats are the formats of the información exógena (Resolución 000227 de 2025,
+	// Título 3) by version, keyed by "{format}-v{version}" ("1001-v11"): Concept is the format,
+	// Version its version, and ValidFrom/ValidTo the tax years it applies to (1 January to 31
+	// December). ExogenousFormat picks the one of a tax year.
+	ExogenousFormats = "exogenous_formats"
+
+	// ExogenousConcepts are the concepts of formats 1001, 1003, 1007, 1008 and 1009 by their
+	// code (they do not repeat across formats): Type is the format, Name and Description the
+	// official text, and ValidFrom/ValidTo the tax years a concept added or removed by a later
+	// resolution applies to.
+	ExogenousConcepts = "exogenous_concepts"
+
+	// ExogenousThresholds are the exógena's amounts in UVT of the tax year: who must report
+	// ("obligation-gross_income", MinBaseUVT of gross income) and the cuantías menores of each
+	// format ("minor_amounts-{format}", MinBaseUVT below which the third parties are reported
+	// together as 222222222; none for the formats whose rule is the unidentified buyer).
+	ExogenousThresholds = "exogenous_thresholds"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
@@ -202,9 +220,10 @@ type Entry struct {
 	// income tax rate (IncomeTaxRates), or an occupational-risk (ARL)
 	// contribution rate (ARLRates).
 	RateBp int `json:"rate_bp,omitempty"`
-	// MinBaseUVT is set only by WithholdingConcepts: the minimum
+	// MinBaseUVT is set by WithholdingConcepts: the minimum
 	// transaction base, in UVT, below which the withholding does not
-	// apply. 0 means no minimum.
+	// apply. 0 means no minimum. ExogenousThresholds use it for their
+	// amount in UVT.
 	MinBaseUVT int `json:"min_base_uvt,omitempty"`
 	// AccountPayable/AccountReceivable are set only by
 	// WithholdingConcepts: the PUC (Colombian chart of accounts, kept in
@@ -250,6 +269,8 @@ type Entry struct {
 	Hours int `json:"hours,omitempty"`
 	// CapUVT is set only by PayrollWithholdingLimits: the annual limit, in UVT.
 	CapUVT int `json:"cap_uvt,omitempty"`
+	// Version is set only by ExogenousFormats: the format's version.
+	Version int `json:"version,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
@@ -257,6 +278,18 @@ type Entry struct {
 // either date is always in force.
 func (e Entry) InForce(date string) bool {
 	return (e.ValidFrom == "" || e.ValidFrom <= date) && (e.ValidTo == "" || date <= e.ValidTo)
+}
+
+// ExogenousFormat returns the version of an exógena format (its code, "1001") that applies to
+// a tax year, and false when the catalog has none for that year.
+func ExogenousFormat(format string, year int) (Entry, bool) {
+	date := fmt.Sprintf("%04d-07-01", year)
+	for _, e := range On(ExogenousFormats, date) {
+		if e.Concept == format {
+			return e, true
+		}
+	}
+	return Entry{}, false
 }
 
 // WithholdingRatesOn returns the WithholdingRates rows in force on date ("YYYY-MM-DD"),
