@@ -1,206 +1,1177 @@
 [
     {
         "code": "CO",
-        "name": "Colombia"
+        "name": "Colombia",
+        "exogenous_code": "169"
     },
     {
-        "code": "US",
-        "name": "Estados Unidos"
+        "code": "AF",
+        "name": "Afganistán",
+        "exogenous_code": "013"
     },
     {
-        "code": "MX",
-        "name": "México"
-    },
-    {
-        "code": "AR",
-        "name": "Argentina"
-    },
-    {
-        "code": "BR",
-        "name": "Brasil"
-    },
-    {
-        "code": "CL",
-        "name": "Chile"
-    },
-    {
-        "code": "PE",
-        "name": "Perú"
-    },
-    {
-        "code": "EC",
-        "name": "Ecuador"
-    },
-    {
-        "code": "VE",
-        "name": "Venezuela"
-    },
-    {
-        "code": "ES",
-        "name": "España"
-    },
-    {
-        "code": "FR",
-        "name": "Francia"
+        "code": "AL",
+        "name": "Albania",
+        "exogenous_code": "017"
     },
     {
         "code": "DE",
-        "name": "Alemania"
+        "name": "Alemania",
+        "exogenous_code": "023"
     },
     {
-        "code": "IT",
-        "name": "Italia"
+        "code": "AD",
+        "name": "Andorra",
+        "exogenous_code": "037"
     },
     {
-        "code": "GB",
-        "name": "Reino Unido"
+        "code": "AO",
+        "name": "Angola",
+        "exogenous_code": "040"
     },
     {
-        "code": "CA",
-        "name": "Canadá"
+        "code": "AI",
+        "name": "Anguila",
+        "exogenous_code": "041"
     },
     {
-        "code": "CN",
-        "name": "China"
+        "code": "AG",
+        "name": "Antigua y Barbuda",
+        "exogenous_code": "043"
     },
     {
-        "code": "JP",
-        "name": "Japón"
+        "code": "SA",
+        "name": "Arabia Saudita",
+        "exogenous_code": "053"
     },
     {
-        "code": "PA",
-        "name": "Panamá"
+        "code": "DZ",
+        "name": "Argelia",
+        "exogenous_code": "059"
     },
     {
-        "code": "CR",
-        "name": "Costa Rica"
+        "code": "AR",
+        "name": "Argentina",
+        "exogenous_code": "063"
     },
     {
-        "code": "UY",
-        "name": "Uruguay"
+        "code": "AM",
+        "name": "Armenia",
+        "exogenous_code": "026"
     },
     {
-        "code": "PY",
-        "name": "Paraguay"
-    },
-    {
-        "code": "BO",
-        "name": "Bolivia"
-    },
-    {
-        "code": "GT",
-        "name": "Guatemala"
-    },
-    {
-        "code": "HN",
-        "name": "Honduras"
-    },
-    {
-        "code": "SV",
-        "name": "El Salvador"
-    },
-    {
-        "code": "NI",
-        "name": "Nicaragua"
-    },
-    {
-        "code": "DO",
-        "name": "República Dominicana"
-    },
-    {
-        "code": "CU",
-        "name": "Cuba"
-    },
-    {
-        "code": "PR",
-        "name": "Puerto Rico"
-    },
-    {
-        "code": "IN",
-        "name": "India"
-    },
-    {
-        "code": "RU",
-        "name": "Rusia"
+        "code": "AW",
+        "name": "Aruba",
+        "exogenous_code": "027"
     },
     {
         "code": "AU",
-        "name": "Australia"
-    },
-    {
-        "code": "NL",
-        "name": "Países Bajos"
-    },
-    {
-        "code": "BE",
-        "name": "Bélgica"
-    },
-    {
-        "code": "CH",
-        "name": "Suiza"
-    },
-    {
-        "code": "SE",
-        "name": "Suecia"
-    },
-    {
-        "code": "PT",
-        "name": "Portugal"
-    },
-    {
-        "code": "KR",
-        "name": "Corea del Sur"
-    },
-    {
-        "code": "ZA",
-        "name": "Sudáfrica"
-    },
-    {
-        "code": "EG",
-        "name": "Egipto"
-    },
-    {
-        "code": "AE",
-        "name": "Emiratos Árabes Unidos"
-    },
-    {
-        "code": "IL",
-        "name": "Israel"
-    },
-    {
-        "code": "TR",
-        "name": "Turquía"
-    },
-    {
-        "code": "NZ",
-        "name": "Nueva Zelanda"
-    },
-    {
-        "code": "SG",
-        "name": "Singapur"
-    },
-    {
-        "code": "NO",
-        "name": "Noruega"
-    },
-    {
-        "code": "DK",
-        "name": "Dinamarca"
-    },
-    {
-        "code": "FI",
-        "name": "Finlandia"
-    },
-    {
-        "code": "IE",
-        "name": "Irlanda"
+        "name": "Australia",
+        "exogenous_code": "069"
     },
     {
         "code": "AT",
-        "name": "Austria"
+        "name": "Austria",
+        "exogenous_code": "072"
+    },
+    {
+        "code": "AZ",
+        "name": "Azerbaiyán",
+        "exogenous_code": "074"
+    },
+    {
+        "code": "BS",
+        "name": "Bahamas",
+        "exogenous_code": "077"
+    },
+    {
+        "code": "BD",
+        "name": "Bangladés",
+        "exogenous_code": "081"
+    },
+    {
+        "code": "BB",
+        "name": "Barbados",
+        "exogenous_code": "083"
+    },
+    {
+        "code": "BH",
+        "name": "Baréin",
+        "exogenous_code": "080"
+    },
+    {
+        "code": "BE",
+        "name": "Bélgica",
+        "exogenous_code": "087"
+    },
+    {
+        "code": "BZ",
+        "name": "Belice",
+        "exogenous_code": "088"
+    },
+    {
+        "code": "BJ",
+        "name": "Benín",
+        "exogenous_code": "229"
+    },
+    {
+        "code": "BM",
+        "name": "Bermudas",
+        "exogenous_code": "090"
+    },
+    {
+        "code": "BY",
+        "name": "Bielorrusia",
+        "exogenous_code": "091"
+    },
+    {
+        "code": "MM",
+        "name": "Birmania (Myanmar)",
+        "exogenous_code": "093"
+    },
+    {
+        "code": "BO",
+        "name": "Bolivia",
+        "exogenous_code": "097"
+    },
+    {
+        "code": "BA",
+        "name": "Bosnia y Herzegovina",
+        "exogenous_code": "029"
+    },
+    {
+        "code": "BW",
+        "name": "Botsuana",
+        "exogenous_code": "101"
+    },
+    {
+        "code": "BR",
+        "name": "Brasil",
+        "exogenous_code": "105"
+    },
+    {
+        "code": "BN",
+        "name": "Brunéi",
+        "exogenous_code": "108"
+    },
+    {
+        "code": "BG",
+        "name": "Bulgaria",
+        "exogenous_code": "111"
+    },
+    {
+        "code": "BF",
+        "name": "Burkina Faso",
+        "exogenous_code": "031"
+    },
+    {
+        "code": "BI",
+        "name": "Burundi",
+        "exogenous_code": "115"
+    },
+    {
+        "code": "BT",
+        "name": "Bután",
+        "exogenous_code": "119"
+    },
+    {
+        "code": "CV",
+        "name": "Cabo Verde",
+        "exogenous_code": "127"
+    },
+    {
+        "code": "KH",
+        "name": "Camboya",
+        "exogenous_code": "141"
+    },
+    {
+        "code": "CM",
+        "name": "Camerún",
+        "exogenous_code": "145"
+    },
+    {
+        "code": "CA",
+        "name": "Canadá",
+        "exogenous_code": "149"
+    },
+    {
+        "code": "QA",
+        "name": "Catar",
+        "exogenous_code": "618"
+    },
+    {
+        "code": "TD",
+        "name": "Chad",
+        "exogenous_code": "203"
+    },
+    {
+        "code": "CL",
+        "name": "Chile",
+        "exogenous_code": "211"
+    },
+    {
+        "code": "CN",
+        "name": "China",
+        "exogenous_code": "215"
+    },
+    {
+        "code": "CY",
+        "name": "Chipre",
+        "exogenous_code": "221"
+    },
+    {
+        "code": "VA",
+        "name": "Ciudad del Vaticano",
+        "exogenous_code": "159"
+    },
+    {
+        "code": "KM",
+        "name": "Comoras",
+        "exogenous_code": "173"
+    },
+    {
+        "code": "CG",
+        "name": "Congo",
+        "exogenous_code": "177"
+    },
+    {
+        "code": "KP",
+        "name": "Corea del Norte",
+        "exogenous_code": "187"
+    },
+    {
+        "code": "KR",
+        "name": "Corea del Sur",
+        "exogenous_code": "190"
+    },
+    {
+        "code": "CI",
+        "name": "Costa de Marfil",
+        "exogenous_code": "193"
+    },
+    {
+        "code": "CR",
+        "name": "Costa Rica",
+        "exogenous_code": "196"
+    },
+    {
+        "code": "HR",
+        "name": "Croacia",
+        "exogenous_code": "198"
+    },
+    {
+        "code": "CU",
+        "name": "Cuba",
+        "exogenous_code": "199"
+    },
+    {
+        "code": "CW",
+        "name": "Curazao",
+        "exogenous_code": "789"
+    },
+    {
+        "code": "DK",
+        "name": "Dinamarca",
+        "exogenous_code": "232"
+    },
+    {
+        "code": "DM",
+        "name": "Dominica",
+        "exogenous_code": "235"
+    },
+    {
+        "code": "EC",
+        "name": "Ecuador",
+        "exogenous_code": "239"
+    },
+    {
+        "code": "EG",
+        "name": "Egipto",
+        "exogenous_code": "240"
+    },
+    {
+        "code": "SV",
+        "name": "El Salvador",
+        "exogenous_code": "242"
+    },
+    {
+        "code": "AE",
+        "name": "Emiratos Árabes Unidos",
+        "exogenous_code": "244"
+    },
+    {
+        "code": "ER",
+        "name": "Eritrea",
+        "exogenous_code": "243"
+    },
+    {
+        "code": "SK",
+        "name": "Eslovaquia",
+        "exogenous_code": "246"
+    },
+    {
+        "code": "SI",
+        "name": "Eslovenia",
+        "exogenous_code": "247"
+    },
+    {
+        "code": "ES",
+        "name": "España",
+        "exogenous_code": "245"
+    },
+    {
+        "code": "US",
+        "name": "Estados Unidos",
+        "exogenous_code": "249"
+    },
+    {
+        "code": "EE",
+        "name": "Estonia",
+        "exogenous_code": "251"
+    },
+    {
+        "code": "SZ",
+        "name": "Esuatini",
+        "exogenous_code": "773"
+    },
+    {
+        "code": "ET",
+        "name": "Etiopía",
+        "exogenous_code": "253"
+    },
+    {
+        "code": "PH",
+        "name": "Filipinas",
+        "exogenous_code": "267"
+    },
+    {
+        "code": "FI",
+        "name": "Finlandia",
+        "exogenous_code": "271"
+    },
+    {
+        "code": "FJ",
+        "name": "Fiyi",
+        "exogenous_code": "870"
+    },
+    {
+        "code": "FR",
+        "name": "Francia",
+        "exogenous_code": "275"
+    },
+    {
+        "code": "GA",
+        "name": "Gabón",
+        "exogenous_code": "281"
+    },
+    {
+        "code": "GM",
+        "name": "Gambia",
+        "exogenous_code": "285"
+    },
+    {
+        "code": "GE",
+        "name": "Georgia",
+        "exogenous_code": "287"
+    },
+    {
+        "code": "GH",
+        "name": "Ghana",
+        "exogenous_code": "289"
+    },
+    {
+        "code": "GI",
+        "name": "Gibraltar",
+        "exogenous_code": "293"
+    },
+    {
+        "code": "GD",
+        "name": "Granada",
+        "exogenous_code": "297"
+    },
+    {
+        "code": "GR",
+        "name": "Grecia",
+        "exogenous_code": "301"
+    },
+    {
+        "code": "GL",
+        "name": "Groenlandia",
+        "exogenous_code": "305"
+    },
+    {
+        "code": "GP",
+        "name": "Guadalupe",
+        "exogenous_code": "309"
+    },
+    {
+        "code": "GU",
+        "name": "Guam",
+        "exogenous_code": "313"
+    },
+    {
+        "code": "GT",
+        "name": "Guatemala",
+        "exogenous_code": "317"
+    },
+    {
+        "code": "GF",
+        "name": "Guayana Francesa",
+        "exogenous_code": "325"
+    },
+    {
+        "code": "GN",
+        "name": "Guinea",
+        "exogenous_code": "329"
+    },
+    {
+        "code": "GQ",
+        "name": "Guinea Ecuatorial",
+        "exogenous_code": "331"
+    },
+    {
+        "code": "GW",
+        "name": "Guinea-Bisáu",
+        "exogenous_code": "334"
+    },
+    {
+        "code": "GY",
+        "name": "Guyana",
+        "exogenous_code": "337"
+    },
+    {
+        "code": "HT",
+        "name": "Haití",
+        "exogenous_code": "341"
+    },
+    {
+        "code": "HN",
+        "name": "Honduras",
+        "exogenous_code": "345"
+    },
+    {
+        "code": "HK",
+        "name": "Hong Kong",
+        "exogenous_code": "351"
+    },
+    {
+        "code": "HU",
+        "name": "Hungría",
+        "exogenous_code": "355"
+    },
+    {
+        "code": "IN",
+        "name": "India",
+        "exogenous_code": "361"
+    },
+    {
+        "code": "ID",
+        "name": "Indonesia",
+        "exogenous_code": "365"
+    },
+    {
+        "code": "IQ",
+        "name": "Irak",
+        "exogenous_code": "369"
+    },
+    {
+        "code": "IR",
+        "name": "Irán",
+        "exogenous_code": "372"
+    },
+    {
+        "code": "IE",
+        "name": "Irlanda",
+        "exogenous_code": "375"
+    },
+    {
+        "code": "IM",
+        "name": "Isla de Man",
+        "exogenous_code": "033"
+    },
+    {
+        "code": "CX",
+        "name": "Isla de Navidad",
+        "exogenous_code": "511"
+    },
+    {
+        "code": "NF",
+        "name": "Isla Norfolk",
+        "exogenous_code": "535"
+    },
+    {
+        "code": "IS",
+        "name": "Islandia",
+        "exogenous_code": "379"
+    },
+    {
+        "code": "KY",
+        "name": "Islas Caimán",
+        "exogenous_code": "137"
+    },
+    {
+        "code": "CC",
+        "name": "Islas Cocos (Keeling)",
+        "exogenous_code": "165"
+    },
+    {
+        "code": "CK",
+        "name": "Islas Cook",
+        "exogenous_code": "183"
+    },
+    {
+        "code": "FO",
+        "name": "Islas Feroe",
+        "exogenous_code": "259"
+    },
+    {
+        "code": "MP",
+        "name": "Islas Marianas del Norte",
+        "exogenous_code": "469"
+    },
+    {
+        "code": "MH",
+        "name": "Islas Marshall",
+        "exogenous_code": "472"
+    },
+    {
+        "code": "PN",
+        "name": "Islas Pitcairn",
+        "exogenous_code": "593"
+    },
+    {
+        "code": "SB",
+        "name": "Islas Salomón",
+        "exogenous_code": "677"
+    },
+    {
+        "code": "TC",
+        "name": "Islas Turcas y Caicos",
+        "exogenous_code": "823"
+    },
+    {
+        "code": "UM",
+        "name": "Islas Ultramarinas Menores de Estados Unidos",
+        "exogenous_code": "566"
+    },
+    {
+        "code": "VG",
+        "name": "Islas Vírgenes Británicas",
+        "exogenous_code": "863"
+    },
+    {
+        "code": "VI",
+        "name": "Islas Vírgenes de los Estados Unidos",
+        "exogenous_code": "866"
+    },
+    {
+        "code": "IL",
+        "name": "Israel",
+        "exogenous_code": "383"
+    },
+    {
+        "code": "IT",
+        "name": "Italia",
+        "exogenous_code": "386"
+    },
+    {
+        "code": "JM",
+        "name": "Jamaica",
+        "exogenous_code": "391"
+    },
+    {
+        "code": "JP",
+        "name": "Japón",
+        "exogenous_code": "399"
+    },
+    {
+        "code": "JO",
+        "name": "Jordania",
+        "exogenous_code": "403"
+    },
+    {
+        "code": "KZ",
+        "name": "Kazajistán",
+        "exogenous_code": "406"
+    },
+    {
+        "code": "KE",
+        "name": "Kenia",
+        "exogenous_code": "410"
+    },
+    {
+        "code": "KG",
+        "name": "Kirguistán",
+        "exogenous_code": "412"
+    },
+    {
+        "code": "KI",
+        "name": "Kiribati",
+        "exogenous_code": "411"
+    },
+    {
+        "code": "KW",
+        "name": "Kuwait",
+        "exogenous_code": "413"
+    },
+    {
+        "code": "LA",
+        "name": "Laos",
+        "exogenous_code": "420"
+    },
+    {
+        "code": "LS",
+        "name": "Lesoto",
+        "exogenous_code": "426"
+    },
+    {
+        "code": "LV",
+        "name": "Letonia",
+        "exogenous_code": "429"
+    },
+    {
+        "code": "LB",
+        "name": "Líbano",
+        "exogenous_code": "431"
+    },
+    {
+        "code": "LR",
+        "name": "Liberia",
+        "exogenous_code": "434"
+    },
+    {
+        "code": "LY",
+        "name": "Libia",
+        "exogenous_code": "438"
+    },
+    {
+        "code": "LI",
+        "name": "Liechtenstein",
+        "exogenous_code": "440"
+    },
+    {
+        "code": "LT",
+        "name": "Lituania",
+        "exogenous_code": "443"
+    },
+    {
+        "code": "LU",
+        "name": "Luxemburgo",
+        "exogenous_code": "445"
+    },
+    {
+        "code": "MO",
+        "name": "Macao",
+        "exogenous_code": "447"
+    },
+    {
+        "code": "MK",
+        "name": "Macedonia del Norte",
+        "exogenous_code": "448"
+    },
+    {
+        "code": "MG",
+        "name": "Madagascar",
+        "exogenous_code": "450"
+    },
+    {
+        "code": "MY",
+        "name": "Malasia",
+        "exogenous_code": "455"
+    },
+    {
+        "code": "MW",
+        "name": "Malaui",
+        "exogenous_code": "458"
+    },
+    {
+        "code": "MV",
+        "name": "Maldivas",
+        "exogenous_code": "461"
+    },
+    {
+        "code": "ML",
+        "name": "Malí",
+        "exogenous_code": "464"
+    },
+    {
+        "code": "MT",
+        "name": "Malta",
+        "exogenous_code": "467"
+    },
+    {
+        "code": "MA",
+        "name": "Marruecos",
+        "exogenous_code": "474"
+    },
+    {
+        "code": "MQ",
+        "name": "Martinica",
+        "exogenous_code": "477"
+    },
+    {
+        "code": "MU",
+        "name": "Mauricio",
+        "exogenous_code": "485"
+    },
+    {
+        "code": "MR",
+        "name": "Mauritania",
+        "exogenous_code": "488"
+    },
+    {
+        "code": "MX",
+        "name": "México",
+        "exogenous_code": "493"
+    },
+    {
+        "code": "FM",
+        "name": "Micronesia",
+        "exogenous_code": "494"
+    },
+    {
+        "code": "MD",
+        "name": "Moldavia",
+        "exogenous_code": "496"
+    },
+    {
+        "code": "MC",
+        "name": "Mónaco",
+        "exogenous_code": "498"
+    },
+    {
+        "code": "MN",
+        "name": "Mongolia",
+        "exogenous_code": "497"
+    },
+    {
+        "code": "ME",
+        "name": "Montenegro",
+        "exogenous_code": "502"
+    },
+    {
+        "code": "MS",
+        "name": "Montserrat",
+        "exogenous_code": "501"
+    },
+    {
+        "code": "MZ",
+        "name": "Mozambique",
+        "exogenous_code": "505"
+    },
+    {
+        "code": "NA",
+        "name": "Namibia",
+        "exogenous_code": "507"
+    },
+    {
+        "code": "NR",
+        "name": "Nauru",
+        "exogenous_code": "508"
+    },
+    {
+        "code": "NP",
+        "name": "Nepal",
+        "exogenous_code": "517"
+    },
+    {
+        "code": "NI",
+        "name": "Nicaragua",
+        "exogenous_code": "521"
+    },
+    {
+        "code": "NE",
+        "name": "Níger",
+        "exogenous_code": "525"
+    },
+    {
+        "code": "NG",
+        "name": "Nigeria",
+        "exogenous_code": "528"
+    },
+    {
+        "code": "NU",
+        "name": "Niue",
+        "exogenous_code": "531"
+    },
+    {
+        "code": "NO",
+        "name": "Noruega",
+        "exogenous_code": "538"
+    },
+    {
+        "code": "NC",
+        "name": "Nueva Caledonia",
+        "exogenous_code": "542"
+    },
+    {
+        "code": "NZ",
+        "name": "Nueva Zelanda",
+        "exogenous_code": "548"
+    },
+    {
+        "code": "OM",
+        "name": "Omán",
+        "exogenous_code": "556"
+    },
+    {
+        "code": "NL",
+        "name": "Países Bajos",
+        "exogenous_code": "573"
+    },
+    {
+        "code": "PK",
+        "name": "Pakistán",
+        "exogenous_code": "576"
+    },
+    {
+        "code": "PW",
+        "name": "Palaos",
+        "exogenous_code": "578"
+    },
+    {
+        "code": "PS",
+        "name": "Palestina",
+        "exogenous_code": "579"
+    },
+    {
+        "code": "PA",
+        "name": "Panamá",
+        "exogenous_code": "580"
+    },
+    {
+        "code": "PG",
+        "name": "Papúa Nueva Guinea",
+        "exogenous_code": "545"
+    },
+    {
+        "code": "PY",
+        "name": "Paraguay",
+        "exogenous_code": "586"
+    },
+    {
+        "code": "PE",
+        "name": "Perú",
+        "exogenous_code": "589"
+    },
+    {
+        "code": "PF",
+        "name": "Polinesia Francesa",
+        "exogenous_code": "599"
     },
     {
         "code": "PL",
-        "name": "Polonia"
+        "name": "Polonia",
+        "exogenous_code": "603"
+    },
+    {
+        "code": "PT",
+        "name": "Portugal",
+        "exogenous_code": "607"
+    },
+    {
+        "code": "PR",
+        "name": "Puerto Rico",
+        "exogenous_code": "611"
+    },
+    {
+        "code": "GB",
+        "name": "Reino Unido",
+        "exogenous_code": "628"
+    },
+    {
+        "code": "CF",
+        "name": "República Centroafricana",
+        "exogenous_code": "640"
+    },
+    {
+        "code": "CZ",
+        "name": "República Checa",
+        "exogenous_code": "644"
+    },
+    {
+        "code": "CD",
+        "name": "República Democrática del Congo",
+        "exogenous_code": "888"
+    },
+    {
+        "code": "DO",
+        "name": "República Dominicana",
+        "exogenous_code": "647"
+    },
+    {
+        "code": "RE",
+        "name": "Reunión",
+        "exogenous_code": "660"
+    },
+    {
+        "code": "RW",
+        "name": "Ruanda",
+        "exogenous_code": "675"
+    },
+    {
+        "code": "RO",
+        "name": "Rumania",
+        "exogenous_code": "670"
+    },
+    {
+        "code": "RU",
+        "name": "Rusia",
+        "exogenous_code": "676"
+    },
+    {
+        "code": "EH",
+        "name": "Sahara Occidental",
+        "exogenous_code": "685"
+    },
+    {
+        "code": "WS",
+        "name": "Samoa",
+        "exogenous_code": "687"
+    },
+    {
+        "code": "AS",
+        "name": "Samoa Americana",
+        "exogenous_code": "690"
+    },
+    {
+        "code": "KN",
+        "name": "San Cristóbal y Nieves",
+        "exogenous_code": "695"
+    },
+    {
+        "code": "SM",
+        "name": "San Marino",
+        "exogenous_code": "697"
+    },
+    {
+        "code": "MF",
+        "name": "San Martín (Francia)",
+        "exogenous_code": "663"
+    },
+    {
+        "code": "SX",
+        "name": "San Martín (Países Bajos)",
+        "exogenous_code": "534"
+    },
+    {
+        "code": "PM",
+        "name": "San Pedro y Miquelón",
+        "exogenous_code": "700"
+    },
+    {
+        "code": "VC",
+        "name": "San Vicente y las Granadinas",
+        "exogenous_code": "705"
+    },
+    {
+        "code": "SH",
+        "name": "Santa Elena",
+        "exogenous_code": "710"
+    },
+    {
+        "code": "LC",
+        "name": "Santa Lucía",
+        "exogenous_code": "715"
+    },
+    {
+        "code": "ST",
+        "name": "Santo Tomé y Príncipe",
+        "exogenous_code": "720"
+    },
+    {
+        "code": "SN",
+        "name": "Senegal",
+        "exogenous_code": "728"
+    },
+    {
+        "code": "RS",
+        "name": "Serbia",
+        "exogenous_code": "032"
+    },
+    {
+        "code": "SC",
+        "name": "Seychelles",
+        "exogenous_code": "731"
+    },
+    {
+        "code": "SL",
+        "name": "Sierra Leona",
+        "exogenous_code": "735"
+    },
+    {
+        "code": "SG",
+        "name": "Singapur",
+        "exogenous_code": "741"
+    },
+    {
+        "code": "SY",
+        "name": "Siria",
+        "exogenous_code": "744"
+    },
+    {
+        "code": "SO",
+        "name": "Somalia",
+        "exogenous_code": "748"
+    },
+    {
+        "code": "LK",
+        "name": "Sri Lanka",
+        "exogenous_code": "750"
+    },
+    {
+        "code": "ZA",
+        "name": "Sudáfrica",
+        "exogenous_code": "756"
+    },
+    {
+        "code": "SD",
+        "name": "Sudán",
+        "exogenous_code": "759"
+    },
+    {
+        "code": "SE",
+        "name": "Suecia",
+        "exogenous_code": "764"
+    },
+    {
+        "code": "CH",
+        "name": "Suiza",
+        "exogenous_code": "767"
+    },
+    {
+        "code": "SR",
+        "name": "Surinam",
+        "exogenous_code": "770"
+    },
+    {
+        "code": "TH",
+        "name": "Tailandia",
+        "exogenous_code": "776"
+    },
+    {
+        "code": "TW",
+        "name": "Taiwán",
+        "exogenous_code": "218"
+    },
+    {
+        "code": "TZ",
+        "name": "Tanzania",
+        "exogenous_code": "780"
+    },
+    {
+        "code": "TJ",
+        "name": "Tayikistán",
+        "exogenous_code": "774"
+    },
+    {
+        "code": "IO",
+        "name": "Territorio Británico del Océano Índico",
+        "exogenous_code": "787"
+    },
+    {
+        "code": "TL",
+        "name": "Timor Oriental",
+        "exogenous_code": "788"
+    },
+    {
+        "code": "TG",
+        "name": "Togo",
+        "exogenous_code": "800"
+    },
+    {
+        "code": "TK",
+        "name": "Tokelau",
+        "exogenous_code": "805"
+    },
+    {
+        "code": "TO",
+        "name": "Tonga",
+        "exogenous_code": "810"
+    },
+    {
+        "code": "TT",
+        "name": "Trinidad y Tobago",
+        "exogenous_code": "815"
+    },
+    {
+        "code": "TN",
+        "name": "Túnez",
+        "exogenous_code": "820"
+    },
+    {
+        "code": "TM",
+        "name": "Turkmenistán",
+        "exogenous_code": "825"
+    },
+    {
+        "code": "TR",
+        "name": "Turquía",
+        "exogenous_code": "827"
+    },
+    {
+        "code": "TV",
+        "name": "Tuvalu",
+        "exogenous_code": "828"
+    },
+    {
+        "code": "UA",
+        "name": "Ucrania",
+        "exogenous_code": "830"
+    },
+    {
+        "code": "UG",
+        "name": "Uganda",
+        "exogenous_code": "833"
+    },
+    {
+        "code": "UY",
+        "name": "Uruguay",
+        "exogenous_code": "845"
+    },
+    {
+        "code": "UZ",
+        "name": "Uzbekistán",
+        "exogenous_code": "847"
+    },
+    {
+        "code": "VU",
+        "name": "Vanuatu",
+        "exogenous_code": "551"
+    },
+    {
+        "code": "VE",
+        "name": "Venezuela",
+        "exogenous_code": "850"
+    },
+    {
+        "code": "VN",
+        "name": "Vietnam",
+        "exogenous_code": "855"
+    },
+    {
+        "code": "WF",
+        "name": "Wallis y Futuna",
+        "exogenous_code": "875"
+    },
+    {
+        "code": "YE",
+        "name": "Yemen",
+        "exogenous_code": "880"
+    },
+    {
+        "code": "DJ",
+        "name": "Yibuti",
+        "exogenous_code": "783"
+    },
+    {
+        "code": "ZM",
+        "name": "Zambia",
+        "exogenous_code": "890"
+    },
+    {
+        "code": "ZW",
+        "name": "Zimbabue",
+        "exogenous_code": "665"
     }
 ]

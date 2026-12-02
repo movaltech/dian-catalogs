@@ -106,3 +106,21 @@ func TestIdentificationTypes(t *testing.T) {
 		}
 	}
 }
+
+// TestExogenousCountries checks the exógena's code of the countries, which is not their ISO code:
+// every country of Countries has one.
+func TestExogenousCountries(t *testing.T) {
+	for iso, want := range map[string]string{"CO": "169", "US": "249", "es": "245", "NL": "573", "KR": "190"} {
+		if code, ok := ExogenousCountryOf(iso); !ok || code != want {
+			t.Errorf("%s = %q (%v), want %s", iso, code, ok, want)
+		}
+	}
+	for _, c := range All(Countries) {
+		if _, ok := ExogenousCountryOf(c.Code); !ok {
+			t.Errorf("%s has no exógena code", c.Code)
+		}
+	}
+	if e, ok := Get(ExogenousInformantEntities, "1"); !ok || e.Name != "Informante General" || len(All(ExogenousInformantEntities)) != 8 {
+		t.Errorf("informant entities = %+v", All(ExogenousInformantEntities))
+	}
+}
