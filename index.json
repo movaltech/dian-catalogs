@@ -1,6 +1,6 @@
 {
-    "version": "2.7.0",
-    "updated": "2026-12-01",
+    "version": "2.8.0",
+    "updated": "2026-12-02",
     "catalogs": [
         {
             "id": "countries",
@@ -247,6 +247,12 @@
             "file": "catalogs/working_time.json",
             "description": "Jornada máxima semanal (Ley 2101 de 2021) e inicio y fin del trabajo nocturno (Ley 2466 de 2025), por período de vigencia",
             "rows": 8
+        },
+        {
+            "id": "labor_indemnity",
+            "file": "catalogs/labor_indemnity.json",
+            "description": "Días de salario de la indemnización por despido sin justa causa (CST art. 64, Ley 789 de 2002)",
+            "rows": 6
         },
         {
             "id": "payroll_withholding_table",

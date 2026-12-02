@@ -39,6 +39,8 @@ func TestPeriodsInForce(t *testing.T) {
 	concepts := map[string][]string{
 		OvertimeRates: {"1", "2", "3", "4", "5", "6", "7"},
 		WorkingTime:   {"weekly_hours", "night_start", "night_end"},
+		LaborIndemnity: {"threshold_smmlv", "indefinite_low_first_year", "indefinite_low_each_year",
+			"indefinite_high_first_year", "indefinite_high_each_year", "work_minimum_days"},
 	}
 	for id, want := range concepts {
 		for y := 2023; y <= 2028; y++ {
