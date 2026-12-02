@@ -36,8 +36,8 @@ func TestIndexMatchesEmbeddedFiles(t *testing.T) {
 
 func TestCatalogIDsMatchesIndex(t *testing.T) {
 	ids := CatalogIDs()
-	if len(ids) != 50 {
-		t.Fatalf("expected 50 catalogs, got %d: %v", len(ids), ids)
+	if len(ids) != 51 {
+		t.Fatalf("expected 51 catalogs, got %d: %v", len(ids), ids)
 	}
 }
 

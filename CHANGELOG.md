@@ -5,6 +5,22 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.7.0] - 2026-12-01
+
+### Added
+
+- `countries` grows from 51 to 235 countries, the ones of the DIAN's table of the exógena
+  (Prevalidador Tributario Informantes AG2025, table D_2_107) that have an ISO 3166-1 code, and
+  says each one's code in the exógena, the DIAN's numeric one (169 Colombia), in the new `Entry`
+  field `ExogenousCode`; `ExogenousCountryOf(iso)` returns it. The key stays the ISO code the
+  invoice uses, and the 51 countries keep their names. Left out, without an ISO code: the
+  Antillas Holandesas, Yugoslavia, the Panama Canal Zone and the Neutral Zone (gone), the
+  Channel Islands, Canton and Enderbury, Johnston, Midway and the British Antarctic Territory
+  (parts of another country), the European Community and "no declarados", and two repeated
+  entries (001 Niue, 286 Gaza y Jericó).
+- `exogenous_informant_entities`: the 8 kinds of informant of format 2276 ("1" Informante
+  general), from the same prevalidador (table DEntidadInfor).
+
 ## [2.6.1] - 2026-11-29
 
 ### Added

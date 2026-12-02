@@ -1,0 +1,50 @@
+[
+    {
+        "code": "1",
+        "name": "Informante General",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "2",
+        "name": "Fiduciarias",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "3",
+        "name": "Mandatario y/o Administrador Delegado",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "4",
+        "name": "Consorcio y/o Unión Temporal",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "5",
+        "name": "Exploración y Explotación hidrocarburos, gases y minerales",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "6",
+        "name": "Joint Venture",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "7",
+        "name": "Gestor en Cuentas en Participación",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    },
+    {
+        "code": "8",
+        "name": "Convenios de cooperación con entidades públicas",
+        "description": "Entidad informante del formato 2276.",
+        "source": "Prevalidador Tributario Informantes AG2025 v3.3.0-26 de la DIAN, tabla DEntidadInfor (formato 2276)"
+    }
+]

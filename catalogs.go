@@ -203,6 +203,10 @@ const (
 	// and foreign third parties without a tax number), which only table 1 has. Each format says
 	// its table in ExogenousFormats' DocumentTable.
 	ExogenousDocumentTypes = "exogenous_document_types"
+
+	// ExogenousInformantEntities are the kinds of informant of format 2276 ("1" Informante
+	// general), as the DIAN's prevalidador lists them.
+	ExogenousInformantEntities = "exogenous_informant_entities"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
@@ -282,6 +286,9 @@ type Entry struct {
 	// DocumentTable is set only by ExogenousFormats: the table of ExogenousDocumentTypes the
 	// format's third parties take their type from (1 or 2, art. 1.3.10.1).
 	DocumentTable int `json:"document_table,omitempty"`
+	// ExogenousCode is set only by Countries: the country's numeric code in the DIAN's table of
+	// the exógena (Colombia 169), which is not the ISO code the invoice uses.
+	ExogenousCode string `json:"exogenous_code,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
@@ -301,6 +308,16 @@ func ExogenousFormat(format string, year int) (Entry, bool) {
 		}
 	}
 	return Entry{}, false
+}
+
+// ExogenousCountryOf returns the exógena's code of a country of Countries by its ISO 3166-1
+// alpha-2 code ("CO" gives "169"), and false for a country without one.
+func ExogenousCountryOf(iso string) (string, bool) {
+	e, ok := Get(Countries, strings.ToUpper(iso))
+	if !ok || e.ExogenousCode == "" {
+		return "", false
+	}
+	return e.ExogenousCode, true
 }
 
 // ExogenousDocumentTypesOf returns the document types a format's table (1 or 2, its

@@ -66,6 +66,10 @@ for the ones a later resolution adds or removes; `exogenous_thresholds` keeps th
 of the tax year (who must report and the cuantías menores of each format).
 `exogenous_document_types` keys by the document type, and each format's `document_table` says
 which of the two tables of art. 1.3.10.1 it uses (in Go, `ExogenousDocumentTypesOf(1)`).
+The 235 countries of `countries` (keyed by its ISO code, as the invoice asks) each have their
+`exogenous_code`, the DIAN's numeric code in the exógena (169 Colombia; in Go,
+`ExogenousCountryOf("CO")`), taken with `exogenous_informant_entities` (format 2276) from the
+DIAN's prevalidador.
 
 Catalog values (codes, names, descriptions) are kept in the original Spanish used by
 DIAN's own technical documentation, since that's the authoritative source — this
