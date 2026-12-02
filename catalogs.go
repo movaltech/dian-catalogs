@@ -152,6 +152,16 @@ const (
 	// work starts and ends, Ley 2466 de 2025), each with Hours.
 	WorkingTime = "working_time"
 
+	// LaborIndemnity holds the days of salary of the indemnity for a contract ended without just
+	// cause (CST art. 64, as Ley 789 de 2002 left it), one row per Concept: "threshold_smmlv"
+	// (FromSMMLV, the salary that splits the indefinite contracts' two tables),
+	// "indefinite_low_first_year" and "indefinite_low_each_year" (Days under it),
+	// "indefinite_high_first_year" and "indefinite_high_each_year" (Days from it) and
+	// "work_minimum_days" (the least a work contract pays). The fixed term pays the time left and
+	// needs no row. Workers with ten years of service on 27 December 2002 keep the earlier
+	// regime, which is not here.
+	LaborIndemnity = "labor_indemnity"
+
 	// PayrollWithholdingTable is the monthly withholding table on labor income of art. 383 of
 	// the Estatuto Tributario (procedure 1): for a taxable income above FromUVT and up to ToUVT
 	// (0 when open), the withholding is RateBp of the excess over FromUVT plus PlusUVT, in UVT.
@@ -279,6 +289,8 @@ type Entry struct {
 	// Hours is set only by WorkingTime: the weekly hours, or the hour of the day (0-23) night
 	// work starts or ends.
 	Hours int `json:"hours,omitempty"`
+	// Days is set only by LaborIndemnity: the days of salary of a concept.
+	Days int `json:"days,omitempty"`
 	// CapUVT is set only by PayrollWithholdingLimits: the annual limit, in UVT.
 	CapUVT int `json:"cap_uvt,omitempty"`
 	// Version is set only by ExogenousFormats: the format's version.

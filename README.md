@@ -52,6 +52,8 @@ The payroll catalogs follow the electronic payroll annex V1.0 (tables 5.5.1 to 5
 July and Ley 2101 de 2021 shortens the week (in Go, `On(OvertimeRates, date)`);
 `payroll_withholding_table` (art. 383 ET, in UVT), `solidarity_fund_rates` (in minimum wages)
 and `payroll_contribution_rates` (`"{concept}-{payee}"`) carry the rates over the base.
+`labor_indemnity` keys by concept: the days of salary of the indemnity of CST art. 64 for a
+contract ended without just cause (`days`), and the minimum wages that split its two tables.
 `overtime_types` keeps the annex's Porcentaje, which DIAN requires in the XML (rule NIE077),
 while `overtime_rates` is what is paid. `payroll_withholding_limits` keys by `exempt_income` and
 `total_relief`, the limits of the withholding's reliefs.

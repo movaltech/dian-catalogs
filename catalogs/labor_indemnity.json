@@ -1,0 +1,56 @@
+[
+    {
+        "code": "threshold_smmlv",
+        "name": "Salario que separa las dos tablas del contrato a término indefinido",
+        "description": "Con un salario menor que este número de salarios mínimos se aplica la tabla baja; desde él, la alta.",
+        "concept": "threshold_smmlv",
+        "from_smmlv": 10,
+        "source": "CST art. 64, modificado por la Ley 789 de 2002, art. 28",
+        "valid_from": "2002-12-27"
+    },
+    {
+        "code": "indefinite_low_first_year",
+        "name": "Indefinido, salario menor de 10 SMMLV: primer año",
+        "description": "Días de salario por el primer año de servicio, aunque sea menor de un año.",
+        "concept": "indefinite_low_first_year",
+        "days": 30,
+        "source": "CST art. 64, modificado por la Ley 789 de 2002, art. 28",
+        "valid_from": "2002-12-27"
+    },
+    {
+        "code": "indefinite_low_each_year",
+        "name": "Indefinido, salario menor de 10 SMMLV: cada año siguiente",
+        "description": "Días de salario por cada año de servicio después del primero, y proporcionalmente por fracción.",
+        "concept": "indefinite_low_each_year",
+        "days": 20,
+        "source": "CST art. 64, modificado por la Ley 789 de 2002, art. 28",
+        "valid_from": "2002-12-27"
+    },
+    {
+        "code": "indefinite_high_first_year",
+        "name": "Indefinido, salario de 10 SMMLV o más: primer año",
+        "description": "Días de salario por el primer año de servicio, aunque sea menor de un año.",
+        "concept": "indefinite_high_first_year",
+        "days": 20,
+        "source": "CST art. 64, modificado por la Ley 789 de 2002, art. 28",
+        "valid_from": "2002-12-27"
+    },
+    {
+        "code": "indefinite_high_each_year",
+        "name": "Indefinido, salario de 10 SMMLV o más: cada año siguiente",
+        "description": "Días de salario por cada año de servicio después del primero, y proporcionalmente por fracción.",
+        "concept": "indefinite_high_each_year",
+        "days": 15,
+        "source": "CST art. 64, modificado por la Ley 789 de 2002, art. 28",
+        "valid_from": "2002-12-27"
+    },
+    {
+        "code": "work_minimum_days",
+        "name": "Contrato por obra o labor: mínimo",
+        "description": "La indemnización paga el tiempo que faltaba para terminar la obra, y nunca menos de estos días de salario.",
+        "concept": "work_minimum_days",
+        "days": 15,
+        "source": "CST art. 64, modificado por la Ley 789 de 2002, art. 28",
+        "valid_from": "2002-12-27"
+    }
+]
