@@ -1,0 +1,27 @@
+[
+    {
+        "code": "A",
+        "name": "Aportante con 200 o más cotizantes",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.1, campo 7 del archivo tipo 1"
+    },
+    {
+        "code": "B",
+        "name": "Aportante con menos de 200 cotizantes",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.1, campo 7 del archivo tipo 1"
+    },
+    {
+        "code": "C",
+        "name": "Aportante Mipyme que se acoge a Ley 590 de 2000",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.1, campo 7 del archivo tipo 1"
+    },
+    {
+        "code": "D",
+        "name": "Aportante beneficiario de la Ley de Formalización y Generación de Empleo",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.1, campo 7 del archivo tipo 1"
+    },
+    {
+        "code": "I",
+        "name": "Independiente",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.1, campo 7 del archivo tipo 1"
+    }
+]

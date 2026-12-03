@@ -162,6 +162,23 @@ const (
 	// regime, which is not here.
 	LaborIndemnity = "labor_indemnity"
 
+	// LaborRiskActivities is the Tabla de Clasificación de Actividades Económicas of the Sistema
+	// General de Riesgos Laborales (Decreto 768 de 2022): the 7-digit code of a work centre's
+	// activity, whose first digit is its risk class (RiskClass "I" to "V"), its next four the CIIU
+	// it belongs to (Concept, the CIIU Rev. 4 A.C. the decree took) and its last two the
+	// subactivity. Taken from the decree's scanned text and checked (see the changelog).
+	LaborRiskActivities = "labor_risk_activities"
+
+	// PilaContributorTypes, PilaContributorSubtypes, PilaContributorClasses and PilaContributorKinds
+	// are the PILA's tables of Anexo Técnico 2 of Resolución 2388 de 2016 del Ministerio de Salud
+	// (version 30, 24 July 2026): the tipo de cotizante (record 2, field 5, two digits: "01"
+	// dependiente), its subtipo (field 6, "00" none), the clase de aportante (A, B, C, D, I) and the
+	// tipo de aportante ("1" empleador).
+	PilaContributorTypes    = "pila_contributor_types"
+	PilaContributorSubtypes = "pila_contributor_subtypes"
+	PilaContributorClasses  = "pila_contributor_classes"
+	PilaContributorKinds    = "pila_contributor_kinds"
+
 	// PayrollWithholdingTable is the monthly withholding table on labor income of art. 383 of
 	// the Estatuto Tributario (procedure 1): for a taxable income above FromUVT and up to ToUVT
 	// (0 when open), the withholding is RateBp of the excess over FromUVT plus PlusUVT, in UVT.

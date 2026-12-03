@@ -5,6 +5,24 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.10.0] - 2026-12-02
+
+### Added
+
+- `labor_risk_activities`: the 1,104 activities of the Tabla de Clasificación de Actividades
+  Económicas of the Sistema General de Riesgos Laborales (Decreto 768 de 2022), each with its
+  7-digit code, its risk class (`risk_class`, I to V) and its CIIU (`concept`). Taken from the
+  decree's scanned text and checked by the table's order and by each CIIU's subactivities going
+  01, 02, 03…: a stray copy of row 2016101 at the table's head is left out; the rows read "7121"
+  are CIIU 7721 (alquiler de equipo recreativo y deportivo); the class 5 rows the scan read as "S"
+  are kept; and rows 2012102, 2014502, 2016201, 3279002 and 5052003, broken in the scan, are
+  restored. The descriptions come from a clean transcription of the decree's table, which gave the
+  same 1,104 codes. Fifteen codes use the CIIU the decree took before
+  DANE split them (1030, 3210, 6514, 7110, 8890), not those of `ciiu_codes`.
+- The PILA's tables of Anexo Técnico 2 of Resolución 2388 de 2016 (version 30, 24 July 2026):
+  `pila_contributor_types` (tipo de cotizante, 51), `pila_contributor_subtypes` (11),
+  `pila_contributor_classes` (A, B, C, D, I) and `pila_contributor_kinds` (tipo de aportante, 17).
+
 ## [2.9.0] - 2026-12-02
 
 ### Added
