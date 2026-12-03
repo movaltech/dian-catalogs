@@ -308,6 +308,9 @@ func TestWithholdingRatesOn(t *testing.T) {
 	if e, ok := Get(WithholdingRates, "honorarios-natural-over-3300"); !ok || e.RateBp != 1100 || e.AnnualOverUVT != 3300 {
 		t.Errorf("honorarios above 3300 UVT = %+v", e)
 	}
+	if e, ok := Get(WithholdingRates, "indemnizacion_laboral-natural"); !ok || e.RateBp != 2000 || e.MinBaseUVT != 204 {
+		t.Errorf("labor indemnity = %+v, want 20%% from 204 UVT", e)
+	}
 	// Every row has its rate, its payee and a valid period.
 	for _, e := range All(WithholdingRates) {
 		if e.RateBp <= 0 || e.Concept == "" || e.Payee == "" || e.Source == "" {

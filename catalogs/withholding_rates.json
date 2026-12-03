@@ -456,6 +456,17 @@
         "valid_from": "2026-07-01"
     },
     {
+        "code": "indemnizacion_laboral-natural",
+        "name": "Indemnizaciones laborales (persona natural)",
+        "description": "Retención por indemnizaciones derivadas de una relación laboral: 20% del pago, solo cuando el trabajador devenga más de 204 UVT al mes. En este concepto las 204 UVT de min_base_uvt son el ingreso laboral mensual del trabajador, no la base del pago; por debajo de él no se retiene. Lo aplica la nómina en la liquidación final, no las compras ni los pagos.",
+        "type": "RETEFUENTE",
+        "concept": "indemnizacion_laboral",
+        "payee": "natural",
+        "rate_bp": 2000,
+        "min_base_uvt": 204,
+        "source": "Estatuto Tributario art. 401-3, adicionado por la Ley 1111 de 2006"
+    },
+    {
         "code": "rendimientos_financieros-any",
         "name": "Rendimientos financieros",
         "description": "Retención por rendimientos financieros: 7%, sin base mínima.",
