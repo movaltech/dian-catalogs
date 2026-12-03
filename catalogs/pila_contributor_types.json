@@ -1,0 +1,257 @@
+[
+    {
+        "code": "01",
+        "name": "Dependiente",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "02",
+        "name": "Servicio doméstico",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "03",
+        "name": "Independiente",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "04",
+        "name": "Madre sustituta",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "12",
+        "name": "Aprendices en etapa lectiva",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "16",
+        "name": "Independiente agremiado o asociado",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "18",
+        "name": "Funcionarios públicos sin tope máximo en el IBC",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "19",
+        "name": "Aprendices etapa lectiva Ley 2466 de 2025",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "20",
+        "name": "Estudiantes (Régimen especial- Ley 789/2002)",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "21",
+        "name": "Estudiantes de posgrado en salud y residentes",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "22",
+        "name": "Profesor de establecimiento particular",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "23",
+        "name": "Estudiantes aporte solo riesgos laborales",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "30",
+        "name": "Dependiente entidades o universidades públicas de los regímenes Especial y de Excepción",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "31",
+        "name": "Cooperados de Cooperativas o precooperativas de trabajo asociado",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "32",
+        "name": "Cotizante miembro de la carrera diplomática o consular de un país extranjero o funcionario de organismo multilateral no sometido a la legislación colombiana",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "33",
+        "name": "Beneficiario del Fondo de Solidaridad Pensional",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "34",
+        "name": "Concejal o edil de Junta Administradora Local del Distrito Capital de Bogotá amparado por póliza de salud",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "35",
+        "name": "Concejal municipal o distrital",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "36",
+        "name": "Edil de Junta Administradora Local beneficiario del Fondo de Solidaridad Pensional",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "40",
+        "name": "Beneficiario UPC Adicional",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "42",
+        "name": "Cotizante independiente pago solo salud",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "43",
+        "name": "Cotizante a pensiones con pago por tercero",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "44",
+        "name": "Cotizante dependiente de empleo de emergencia con duración mayor o igual a un mes",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "45",
+        "name": "Cotizante dependiente de empleo de emergencia con duración menor a un mes",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "47",
+        "name": "Trabajador dependiente de entidad beneficiaria del Sistema General de Participaciones – Aportes Patronales",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "51",
+        "name": "Trabajador de tiempo parcial",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "52",
+        "name": "Beneficiario del mecanismo de protección al cesante",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "53",
+        "name": "Afiliado participe",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "54",
+        "name": "Prepensionado de entidad en liquidación",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "55",
+        "name": "Afiliado participe- dependiente",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "56",
+        "name": "Prepensionado con aporte voluntario a salud",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "57",
+        "name": "Independiente voluntario al Sistema de Riesgos Laborales",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "58",
+        "name": "Estudiantes de prácticas laborales en el sector público",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "59",
+        "name": "Independiente con contrato de prestación de servicios superior a 1 mes",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "60",
+        "name": "Edil Junta Administradora Local no beneficiario del Fondo de Solidaridad Pensional",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "61",
+        "name": "Beneficiario programa de reincorporación",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "62",
+        "name": "Personal del Magisterio",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "63",
+        "name": "Beneficiario de Prestación humanitaria",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "64",
+        "name": "Trabajador penitenciario o servicio de utilidad pública",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "65",
+        "name": "Dependiente vinculado al Piso de Protección Social",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "66",
+        "name": "Independiente vinculado al Piso de Protección Social",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "67",
+        "name": "Voluntario en Primera Respuesta aporte solo al Sistema de Riesgos Laborales",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "68",
+        "name": "Dependiente Veterano de la Fuerza Pública",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "69",
+        "name": "Contribuyente solidario",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "70",
+        "name": "Promotor del Servicio Social para la Paz",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "71",
+        "name": "Ley de Segundas Oportunidades",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "72",
+        "name": "Mujeres con aporte a pensión por pago por tercero",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "73",
+        "name": "Interno de Medicina",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "74",
+        "name": "Reciclador de Oficio",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "75",
+        "name": "Dependiente con permanencia en el Régimen Subsidiado",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    },
+    {
+        "code": "76",
+        "name": "Trabajador de tiempo parcial Independiente",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 5"
+    }
+]

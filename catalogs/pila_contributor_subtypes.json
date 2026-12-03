@@ -1,0 +1,57 @@
+[
+    {
+        "code": "00",
+        "name": "Cuando no aplique ningún subtipo de cotizante",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "01",
+        "name": "Dependiente pensionado por vejez, jubilación o invalidez activo",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "02",
+        "name": "Independiente pensionado por vejez, jubilación o invalidez activo",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "03",
+        "name": "Cotizante no obligado a cotización a pensiones por edad",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "04",
+        "name": "Cotizante con requisitos cumplidos para pensión mínima o para indemnización sustitutiva o devolución de saldos",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "05",
+        "name": "Cotizante a quien se le ha reconocido indemnización sustitutiva o devolución de saldos",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "06",
+        "name": "Cotizante perteneciente a un régimen exceptuado de pensiones o a entidades autorizadas para recibir aportes exclusivamente de un grupo de sus propios trabajadores",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "09",
+        "name": "Cotizante pensionado con mesada igual o superior a 25 SMLMV",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "10",
+        "name": "Residente en el exterior afiliado voluntario al Sistema General de Pensiones y/o afiliado facultativo al sistema de Subsidio Familiar",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "11",
+        "name": "Conductores del servicio público de transporte terrestre automotor individual de pasajeros en vehículos taxi",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    },
+    {
+        "code": "12",
+        "name": "Conductores del servicio público de transporte terrestre automotor individual de pasajeros en vehículos taxi. No obligado a cotizar a pensión",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), registro tipo 2, campo 6"
+    }
+]

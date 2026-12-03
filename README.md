@@ -52,6 +52,10 @@ The payroll catalogs follow the electronic payroll annex V1.0 (tables 5.5.1 to 5
 July and Ley 2101 de 2021 shortens the week (in Go, `On(OvertimeRates, date)`);
 `payroll_withholding_table` (art. 383 ET, in UVT), `solidarity_fund_rates` (in minimum wages)
 and `payroll_contribution_rates` (`"{concept}-{payee}"`) carry the rates over the base.
+`labor_risk_activities` keys by the 7-digit code of Decreto 768 de 2022 (risk class, CIIU and
+subactivity) and says the risk class (`risk_class`) and the CIIU (`concept`) of each. The PILA's
+tables of Anexo Técnico 2 of Resolución 2388 de 2016 are `pila_contributor_types`,
+`pila_contributor_subtypes`, `pila_contributor_classes` and `pila_contributor_kinds`.
 `labor_indemnity` keys by concept: the days of salary of the indemnity of CST art. 64 for a
 contract ended without just cause (`days`), and the minimum wages that split its two tables.
 `overtime_types` keeps the annex's Porcentaje, which DIAN requires in the XML (rule NIE077),

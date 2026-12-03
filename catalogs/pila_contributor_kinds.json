@@ -1,0 +1,87 @@
+[
+    {
+        "code": "1",
+        "name": "Empleador",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "2",
+        "name": "Independiente",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "3",
+        "name": "Entidades o universidades públicas de los regímenes especial y de excepción",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "4",
+        "name": "Agremiaciones, asociaciones o congregaciones religiosas",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "5",
+        "name": "Cooperativas y Precooperativas de Trabajo Asociado",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "6",
+        "name": "Misiones diplomáticas, consulares o de organismos multilaterales no sometidos a la legislación colombiana",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "7",
+        "name": "Organizaciones Administradoras del Programa de Hogares de Bienestar",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "8",
+        "name": "Pagador de aportes de los concejales municipales o distritales o de los ediles de las juntas administradoras locales",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "9",
+        "name": "Pagador de aportes contrato sindical",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "10",
+        "name": "Pagador programa de reincorporación",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "11",
+        "name": "Pagador aportes parafiscales del Magisterio",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "12",
+        "name": "Pagador prestación humanitaria",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "13",
+        "name": "Pagador Subsistema Nacional de Voluntarios en Primera Respuesta",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "14",
+        "name": "Trabajador pago aporte faltante pensión",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "15",
+        "name": "Contratante",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "16",
+        "name": "Pagador Promotor del Servicio Social para la Paz",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    },
+    {
+        "code": "17",
+        "name": "Pagador Recicladores de Oficio",
+        "source": "Resolución 2388 de 2016 del Ministerio de Salud y Protección Social, Anexo Técnico 2 (versión 30, 24 de julio de 2026), numeral 1.2.4, campo 30 del archivo tipo 1"
+    }
+]

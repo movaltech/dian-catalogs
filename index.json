@@ -1,5 +1,5 @@
 {
-    "version": "2.9.0",
+    "version": "2.10.0",
     "updated": "2026-12-02",
     "catalogs": [
         {
@@ -253,6 +253,36 @@
             "file": "catalogs/labor_indemnity.json",
             "description": "Días de salario de la indemnización por despido sin justa causa (CST art. 64, Ley 789 de 2002)",
             "rows": 6
+        },
+        {
+            "id": "labor_risk_activities",
+            "file": "catalogs/labor_risk_activities.json",
+            "description": "Tabla de clasificación de actividades económicas del Sistema General de Riesgos Laborales (Decreto 768 de 2022): código de 7 dígitos, clase de riesgo y CIIU",
+            "rows": 1104
+        },
+        {
+            "id": "pila_contributor_types",
+            "file": "catalogs/pila_contributor_types.json",
+            "description": "Tipos de cotizante de la PILA (Anexo Técnico 2 de la Resolución 2388 de 2016, registro tipo 2, campo 5)",
+            "rows": 51
+        },
+        {
+            "id": "pila_contributor_subtypes",
+            "file": "catalogs/pila_contributor_subtypes.json",
+            "description": "Subtipos de cotizante de la PILA (Anexo Técnico 2, registro tipo 2, campo 6)",
+            "rows": 11
+        },
+        {
+            "id": "pila_contributor_classes",
+            "file": "catalogs/pila_contributor_classes.json",
+            "description": "Clases de aportante de la PILA (Anexo Técnico 2, numeral 1.2.1)",
+            "rows": 5
+        },
+        {
+            "id": "pila_contributor_kinds",
+            "file": "catalogs/pila_contributor_kinds.json",
+            "description": "Tipos de aportante de la PILA (Anexo Técnico 2, numeral 1.2.4)",
+            "rows": 17
         },
         {
             "id": "payroll_withholding_table",

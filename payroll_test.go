@@ -158,3 +158,39 @@ func TestSocialSecurityEntities(t *testing.T) {
 		}
 	}
 }
+
+// TestLaborRiskActivities checks the table of Decreto 768 de 2022: each code is the risk class,
+// the CIIU and a two-digit subactivity.
+func TestLaborRiskActivities(t *testing.T) {
+	rows := All(LaborRiskActivities)
+	if len(rows) != 1104 {
+		t.Errorf("%d activities, want 1104", len(rows))
+	}
+	roman := map[byte]string{'1': "I", '2': "II", '3': "III", '4': "IV", '5': "V"}
+	for _, e := range rows {
+		if len(e.Code) != 7 || roman[e.Code[0]] != e.RiskClass || e.Concept != e.Code[1:5] || e.Name == "" {
+			t.Errorf("activity %+v", e)
+		}
+	}
+	if e, ok := Get(LaborRiskActivities, "2016201"); !ok || e.Concept != "0162" {
+		t.Errorf("2016201 = %+v", e)
+	}
+	// Each CIIU's subactivities go 01, 02, 03… in each class.
+	subs := map[string]int{}
+	for _, e := range rows {
+		subs[e.Code[:5]]++
+	}
+	for _, e := range rows {
+		if n := subs[e.Code[:5]]; e.Code[5:] > fmt.Sprintf("%02d", n) {
+			t.Errorf("%s: subactivity past the %d of its CIIU", e.Code, n)
+		}
+	}
+	if e, ok := Get(LaborRiskActivities, "3772101"); !ok || e.Concept != "7721" {
+		t.Errorf("3772101 = %+v", e)
+	}
+	for id, code := range map[string]string{PilaContributorTypes: "01", PilaContributorSubtypes: "00", PilaContributorClasses: "B", PilaContributorKinds: "1"} {
+		if _, ok := Get(id, code); !ok {
+			t.Errorf("%s lacks %s", id, code)
+		}
+	}
+}
