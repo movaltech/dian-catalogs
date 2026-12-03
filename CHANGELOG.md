@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.9.0] - 2026-12-02
+
+### Added
+
+- `withholding_rates`: `indemnizacion_laboral-natural`, the withholding on a labor indemnity
+  (Estatuto Tributario art. 401-3): 20% when the worker earns more than 204 UVT a month. For this
+  concept `min_base_uvt` is the worker's monthly labor income, not the payment's base; the
+  payroll's final settlement applies it, not purchases nor payments.
+
 ## [2.8.0] - 2026-12-02
 
 ### Added

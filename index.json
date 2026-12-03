@@ -1,5 +1,5 @@
 {
-    "version": "2.8.0",
+    "version": "2.9.0",
     "updated": "2026-12-02",
     "catalogs": [
         {
@@ -162,7 +162,7 @@
             "id": "withholding_rates",
             "file": "catalogs/withholding_rates.json",
             "description": "Tarifas de retención en la fuente (renta) y ReteIVA por concepto, beneficiario del pago y vigencia",
-            "rows": 60
+            "rows": 61
         },
         {
             "id": "event_types",
