@@ -63,6 +63,8 @@ while `overtime_rates` is what is paid. `payroll_withholding_limits` keys by `ex
 `total_relief`, the limits of the withholding's reliefs.
 `social_security_entities` keys by PILA code (`"EPS037"`, `"14-23"`), with `type` AFP,
 ARL, CCF or EPS.
+`banks` keys by the CENIT compensation code of the Banco de la República (Bancolombia `"1007"`),
+with `type` the kind of entity and `valid_from` when it starts to operate in CENIT.
 The exógena catalogs follow the Resolución única 000227 de 2025 (Título 3) and its
 modifications (000233 and 000237 de 2025, 000033 de 2026): `exogenous_formats` keys by
 `"{format}-v{version}"` with the tax years each version applies to (in Go,

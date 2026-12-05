@@ -1,6 +1,6 @@
 {
-    "version": "2.10.0",
-    "updated": "2026-12-02",
+    "version": "2.11.0",
+    "updated": "2026-12-04",
     "catalogs": [
         {
             "id": "countries",
@@ -343,6 +343,12 @@
             "file": "catalogs/exogenous_informant_entities.json",
             "description": "Entidad informante del formato 2276 (1 Informante general)",
             "rows": 8
+        },
+        {
+            "id": "banks",
+            "file": "catalogs/banks.json",
+            "description": "Bancos y entidades financieras donde una persona o empresa tiene cuenta, por su código de compensación CENIT (ACH) del Banco de la República: type = bank, financial_cooperative, financial_corporation, financing_company o sedpe; valid_from cuando empieza a operar en CENIT",
+            "rows": 41
         }
     ]
 }

@@ -1,0 +1,256 @@
+[
+    {
+        "code": "1001",
+        "name": "Banco de Bogotá",
+        "description": "Banco, código de compensación CENIT 1001 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1002",
+        "name": "Banco Popular",
+        "description": "Banco, código de compensación CENIT 1002 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1006",
+        "name": "Banco Itaú",
+        "description": "Banco, código de compensación CENIT 1006 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1007",
+        "name": "Bancolombia",
+        "description": "Banco, código de compensación CENIT 1007 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1009",
+        "name": "Banco Citibank",
+        "description": "Banco, código de compensación CENIT 1009 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1012",
+        "name": "Banco GNB Sudameris",
+        "description": "Banco, código de compensación CENIT 1012 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1013",
+        "name": "Banco BBVA",
+        "description": "Banco, código de compensación CENIT 1013 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Dinero Móvil.",
+        "type": "bank"
+    },
+    {
+        "code": "1019",
+        "name": "Davibank",
+        "description": "Banco, código de compensación CENIT 1019 (Banco de la República, tabla del 3 de diciembre de 2026). Antes Scotiabank Colpatria.",
+        "type": "bank"
+    },
+    {
+        "code": "1023",
+        "name": "Banco de Occidente",
+        "description": "Banco, código de compensación CENIT 1023 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1026",
+        "name": "Tuya",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1026 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Cuenta digital Tuya Pay.",
+        "type": "financing_company",
+        "valid_from": "2026-08-12"
+    },
+    {
+        "code": "1032",
+        "name": "Banco Caja Social",
+        "description": "Banco, código de compensación CENIT 1032 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1040",
+        "name": "Banco Agrario de Colombia",
+        "description": "Banco, código de compensación CENIT 1040 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1042",
+        "name": "BNP Paribas",
+        "description": "Corporación financiera, código de compensación CENIT 1042 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financial_corporation"
+    },
+    {
+        "code": "1047",
+        "name": "Banco Mundo Mujer",
+        "description": "Banco, código de compensación CENIT 1047 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1051",
+        "name": "Banco Davivienda",
+        "description": "Banco, código de compensación CENIT 1051 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Daviplata.",
+        "type": "bank"
+    },
+    {
+        "code": "1052",
+        "name": "Banco AV Villas",
+        "description": "Banco, código de compensación CENIT 1052 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Depósitos digitales.",
+        "type": "bank"
+    },
+    {
+        "code": "1058",
+        "name": "Ban100",
+        "description": "Banco, código de compensación CENIT 1058 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1059",
+        "name": "Bancamía",
+        "description": "Banco, código de compensación CENIT 1059 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1060",
+        "name": "Banco Pichincha",
+        "description": "Banco, código de compensación CENIT 1060 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1061",
+        "name": "Banco Bancoomeva",
+        "description": "Banco, código de compensación CENIT 1061 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1062",
+        "name": "Banco Falabella",
+        "description": "Banco, código de compensación CENIT 1062 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1063",
+        "name": "Banco Finandina",
+        "description": "Banco, código de compensación CENIT 1063 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1065",
+        "name": "Banco Santander de Negocios",
+        "description": "Banco, código de compensación CENIT 1065 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1066",
+        "name": "Banco Coopcentral",
+        "description": "Banco, código de compensación CENIT 1066 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Letmi.",
+        "type": "bank"
+    },
+    {
+        "code": "1067",
+        "name": "Mibanco",
+        "description": "Banco, código de compensación CENIT 1067 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1069",
+        "name": "Banco Serfinanza",
+        "description": "Banco, código de compensación CENIT 1069 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: CLICuenta.",
+        "type": "bank"
+    },
+    {
+        "code": "1070",
+        "name": "Lulo Bank",
+        "description": "Banco, código de compensación CENIT 1070 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank",
+        "valid_from": "2025-05-22"
+    },
+    {
+        "code": "1071",
+        "name": "Banco JP Morgan",
+        "description": "Banco, código de compensación CENIT 1071 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "bank"
+    },
+    {
+        "code": "1108",
+        "name": "Iris",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1108 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financing_company"
+    },
+    {
+        "code": "1121",
+        "name": "Financiera Juriscoop",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1121 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financing_company"
+    },
+    {
+        "code": "1283",
+        "name": "Cooperativa Financiera de Antioquia",
+        "description": "Cooperativa financiera, código de compensación CENIT 1283 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: CFA Express.",
+        "type": "financial_cooperative"
+    },
+    {
+        "code": "1286",
+        "name": "JFK Cooperativa Financiera",
+        "description": "Cooperativa financiera, código de compensación CENIT 1286 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financial_cooperative"
+    },
+    {
+        "code": "1289",
+        "name": "Cotrafa",
+        "description": "Cooperativa financiera, código de compensación CENIT 1289 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financial_cooperative"
+    },
+    {
+        "code": "1292",
+        "name": "Confiar Cooperativa Financiera",
+        "description": "Cooperativa financiera, código de compensación CENIT 1292 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financial_cooperative"
+    },
+    {
+        "code": "1370",
+        "name": "Coltefinanciera",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1370 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financing_company"
+    },
+    {
+        "code": "1507",
+        "name": "Nequi",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1507 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Nequi.",
+        "type": "financing_company",
+        "valid_from": "2026-09-01"
+    },
+    {
+        "code": "1801",
+        "name": "MOVii",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1801 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: MOVii.",
+        "type": "financing_company",
+        "valid_from": "2026-05-04"
+    },
+    {
+        "code": "1809",
+        "name": "Nu Colombia",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1809 (Banco de la República, tabla del 3 de diciembre de 2026).",
+        "type": "financing_company",
+        "valid_from": "2027-01-06"
+    },
+    {
+        "code": "1811",
+        "name": "RappiPay",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1811 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: RappiPay.",
+        "type": "financing_company",
+        "valid_from": "2026-02-07"
+    },
+    {
+        "code": "1816",
+        "name": "Crezcamos",
+        "description": "Compañía de financiamiento, código de compensación CENIT 1816 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: MOSI.",
+        "type": "financing_company",
+        "valid_from": "2025-09-01"
+    },
+    {
+        "code": "1899",
+        "name": "Dale",
+        "description": "Sociedad especializada en depósitos y pagos electrónicos (SEDPE), código de compensación CENIT 1899 (Banco de la República, tabla del 3 de diciembre de 2026). Depósito electrónico o de bajo monto: Dale.",
+        "type": "sedpe",
+        "valid_from": "2025-07-03"
+    }
+]
