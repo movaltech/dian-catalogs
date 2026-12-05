@@ -36,8 +36,8 @@ func TestIndexMatchesEmbeddedFiles(t *testing.T) {
 
 func TestCatalogIDsMatchesIndex(t *testing.T) {
 	ids := CatalogIDs()
-	if len(ids) != 57 {
-		t.Fatalf("expected 57 catalogs, got %d: %v", len(ids), ids)
+	if len(ids) != 58 {
+		t.Fatalf("expected 58 catalogs, got %d: %v", len(ids), ids)
 	}
 }
 
@@ -411,4 +411,29 @@ func easterSunday(y int) time.Time {
 	month := (h + l - 7*m + 114) / 31
 	dayOf := (h+l-7*m+114)%31 + 1
 	return time.Date(y, time.Month(month), dayOf, 0, 0, 0, 0, time.UTC)
+}
+
+func TestBanks(t *testing.T) {
+	kinds := map[string]int{}
+	for _, e := range All(Banks) {
+		if len(e.Code) != 4 || e.Name == "" || e.Description == "" {
+			t.Errorf("bank %+v", e)
+		}
+		kinds[e.Type]++
+	}
+	want := map[string]int{"bank": 26, "financial_cooperative": 4, "financial_corporation": 1, "financing_company": 9, "sedpe": 1}
+	for k, n := range want {
+		if kinds[k] != n {
+			t.Errorf("%d of type %s, want %d", kinds[k], k, n)
+		}
+	}
+	if e, ok := Get(Banks, "1007"); !ok || e.Name != "Bancolombia" {
+		t.Errorf("1007 = %+v", e)
+	}
+	if IsValid(Banks, "1000") {
+		t.Error("the Banco de la República holds no accounts of people or companies")
+	}
+	if len(On(Banks, "2026-12-04")) != 40 || len(On(Banks, "2027-01-06")) != 41 {
+		t.Error("Nu Colombia starts on 6 January 2027")
+	}
 }

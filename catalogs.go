@@ -234,6 +234,15 @@ const (
 	// ExogenousInformantEntities are the kinds of informant of format 2276 ("1" Informante
 	// general), as the DIAN's prevalidador lists them.
 	ExogenousInformantEntities = "exogenous_informant_entities"
+
+	// Banks are the banks and financial entities where a person or a company holds an account,
+	// keyed by their compensation code in CENIT, the Banco de la República's ACH (Bancolombia
+	// "1007"), the code a bank transfer or a payroll payment file names. Type says the kind of
+	// entity: "bank", "financial_cooperative", "financial_corporation", "financing_company" or
+	// "sedpe"; ValidFrom, when it starts to operate in CENIT (pick the banks of a date with On).
+	// The description names its electronic deposit, if any (Daviplata is Davivienda's). The
+	// Banco de la República itself, the State's entities and the PILA operators are left out.
+	Banks = "banks"
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
@@ -283,8 +292,8 @@ type Entry struct {
 	// bag (PlasticBagTax) for Year.
 	ValueCents int64 `json:"value_cents,omitempty"`
 	// Type is set by WithholdingConcepts and WithholdingRates: "RETEFUENTE", "RETEIVA", or
-	// "RETEICA" (only WithholdingConcepts); and by SocialSecurityEntities: "AFP", "ARL", "CCF"
-	// or "EPS".
+	// "RETEICA" (only WithholdingConcepts); by SocialSecurityEntities: "AFP", "ARL", "CCF"
+	// or "EPS"; and by Banks, the kind of entity.
 	Type string `json:"type,omitempty"`
 
 	// Concept, Payee, AnnualOverUVT, ValidFrom, ValidTo and Source are set only by

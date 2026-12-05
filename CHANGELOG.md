@@ -5,6 +5,20 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.11.0] - 2026-12-04
+
+### Added
+
+- `banks`: the 41 banks and financial entities where a person or a company holds an account, keyed
+  by their compensation code in CENIT (the Banco de la República's ACH), from its table of 3
+  December 2026: 26 banks, 4 financial cooperatives, 1 financial corporation, 9 financing
+  companies and 1 SEDPE. `type` says the kind (`bank`, `financial_cooperative`,
+  `financial_corporation`, `financing_company`, `sedpe`), `valid_from` the date the ones that
+  joined from 2025 start to operate (Nu Colombia, 6 January 2027), and the description names the
+  entity's electronic deposit (Daviplata, Nequi, Dale…). Left out: the Banco de la República, the
+  State's entities (DGCPTN, Fogafín, Deceval) and the PILA operators. Scotiabank Colpatria is
+  Davibank (1019).
+
 ## [2.10.0] - 2026-12-02
 
 ### Added
