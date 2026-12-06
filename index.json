@@ -30,7 +30,7 @@
             "id": "dian_document_types",
             "file": "catalogs/dian_document_types.json",
             "description": "Tipos de documento electrónico DIAN (factura, nota crédito, nota débito, documento equivalente, etc.)",
-            "rows": 8
+            "rows": 17
         },
         {
             "id": "dian_tax_types",
