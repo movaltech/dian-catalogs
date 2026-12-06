@@ -62,7 +62,8 @@ contract ended without just cause (`days`), and the minimum wages that split its
 while `overtime_rates` is what is paid. `payroll_withholding_limits` keys by `exempt_income` and
 `total_relief`, the limits of the withholding's reliefs.
 `social_security_entities` keys by PILA code (`"EPS037"`, `"14-23"`), with `type` AFP,
-ARL, CCF or EPS.
+ARL, CCF or EPS; each family fund carries `department_codes`, the departments it operates in
+(in Go, `FamilyFundsIn("76")`).
 `banks` keys by the CENIT compensation code of the Banco de la República (Bancolombia `"1007"`),
 with `type` the kind of entity and `valid_from` when it starts to operate in CENIT.
 The exógena catalogs follow the Resolución única 000227 de 2025 (Título 3) and its

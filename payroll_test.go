@@ -2,6 +2,7 @@ package catalogs
 
 import (
 	"fmt"
+	"strings"
 	"testing"
 )
 
@@ -155,6 +156,36 @@ func TestSocialSecurityEntities(t *testing.T) {
 	for code, name := range map[string]string{"25-14": "AFP COLPENSIONES", "14-23": "ARL POSITIVA", "CCF24": "CCF COMPENSAR", "EPS037": "NUEVA EPS SA."} {
 		if e, _ := Get(SocialSecurityEntities, code); e.Name != name {
 			t.Errorf("%s = %q, want %q", code, e.Name, name)
+		}
+	}
+	// Every family fund operates in at least one department of the catalog, and only they have
+	// departments (the UGPP's list of 14 January 2026).
+	for _, e := range All(SocialSecurityEntities) {
+		if (e.Type == "CCF") != (len(e.DepartmentCodes) > 0) {
+			t.Errorf("%s (%s) departments = %v", e.Code, e.Type, e.DepartmentCodes)
+		}
+		for _, d := range e.DepartmentCodes {
+			if !IsValid(Departments, d) {
+				t.Errorf("%s: department %q is not in departments", e.Code, d)
+			}
+		}
+	}
+	codes := func(rows []Entry) string {
+		var out []string
+		for _, e := range rows {
+			out = append(out, e.Code)
+		}
+		return strings.Join(out, ",")
+	}
+	for dept, want := range map[string]string{
+		"76": "CCF56,CCF57",                   // Valle del Cauca: Comfenalco Valle and Comfandi
+		"11": "CCF21,CCF22,CCF24,CCF26,CCF68", // Bogotá: Cafam, Colsubsidio, Compensar, Comfacundi, Comcaja
+		"25": "CCF21,CCF22,CCF24,CCF26,CCF68",
+		"68": "CCF38,CCF39,CCF40", // Santander: Cafaba, Cajasan, Comfenalco Santander
+		"94": "",                  // Guainía has no fund of its own
+	} {
+		if got := codes(FamilyFundsIn(dept)); got != want {
+			t.Errorf("family funds in %s = %q, want %q", dept, got, want)
 		}
 	}
 }

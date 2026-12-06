@@ -110,254 +110,296 @@
     {
         "code": "CCF03",
         "name": "CCF COMFENALCO ANTIOQUIA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF03 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF03 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Antioquia (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["05"]
     },
     {
         "code": "CCF04",
         "name": "CCF COMFAMA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF04 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF04 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Antioquia (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["05"]
     },
     {
         "code": "CCF05",
         "name": "CCF CAJACOPI",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF05 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF05 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Atlántico (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["08"]
     },
     {
         "code": "CCF06",
         "name": "CCF COMBARRANQUILLA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF06 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF06 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Atlántico (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["08"]
     },
     {
         "code": "CCF07",
         "name": "CCF COMFAMILIAR ATLANTICO",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF07 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF07 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Atlántico (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["08"]
     },
     {
         "code": "CCF08",
         "name": "CCF COMFENALCO CARTAGENA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF08 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF08 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bolívar (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["13"]
     },
     {
         "code": "CCF09",
         "name": "CCF CARTAGENA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF09 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF09 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bolívar (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["13"]
     },
     {
         "code": "CCF10",
         "name": "CCF COMFABOY",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF10 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF10 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Boyacá (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["15"]
     },
     {
         "code": "CCF11",
         "name": "CCF CALDAS",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF11 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF11 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Caldas (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["17"]
     },
     {
         "code": "CCF13",
         "name": "CCF COMFACA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF13 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF13 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Caquetá (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["18"]
     },
     {
         "code": "CCF14",
         "name": "CCF COMFACAUCA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF14 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF14 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Cauca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["19"]
     },
     {
         "code": "CCF15",
         "name": "CCF COMFACESAR",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF15 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF15 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Cesar (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["20"]
     },
     {
         "code": "CCF16",
         "name": "CCF COMFACOR",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF16 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF16 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Córdoba (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["23"]
     },
     {
         "code": "CCF21",
         "name": "CCF CAFAM",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF21 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF21 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bogotá D.C. y Cundinamarca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["11", "25"]
     },
     {
         "code": "CCF22",
         "name": "CCF COLSUBSIDIO",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF22 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF22 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bogotá D.C. y Cundinamarca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["11", "25"]
     },
     {
         "code": "CCF24",
         "name": "CCF COMPENSAR",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF24 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF24 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bogotá D.C. y Cundinamarca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["11", "25"]
     },
     {
         "code": "CCF26",
         "name": "CCF COMFACUNDI",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF26 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF26 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bogotá D.C. y Cundinamarca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["11", "25"]
     },
     {
         "code": "CCF29",
         "name": "CCF CHOCO",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF29 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF29 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Chocó (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["27"]
     },
     {
         "code": "CCF30",
         "name": "CCF GUAJIRA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF30 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF30 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en La Guajira (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["44"]
     },
     {
         "code": "CCF32",
         "name": "CCF COMFAMILIAR HUILA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF32 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF32 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Huila (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["41"]
     },
     {
         "code": "CCF33",
         "name": "CCF CAJAMAG",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF33 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF33 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Magdalena (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["47"]
     },
     {
         "code": "CCF34",
         "name": "CCF COFREM",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF34 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF34 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Meta (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["50"]
     },
     {
         "code": "CCF35",
         "name": "CCF NARIÑO",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF35 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF35 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Nariño (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["52"]
     },
     {
         "code": "CCF36",
         "name": "CCF COMFAORIENTE",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF36 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF36 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Norte de Santander (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["54"]
     },
     {
         "code": "CCF37",
         "name": "CCF COMFANORTE",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF37 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF37 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Norte de Santander (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["54"]
     },
     {
         "code": "CCF38",
         "name": "CCF CAFABA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF38 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF38 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Santander (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["68"]
     },
     {
         "code": "CCF39",
         "name": "CCF CAJASAN",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF39 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF39 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Santander (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["68"]
     },
     {
         "code": "CCF40",
         "name": "CCF COMFENALCO SANTANDER",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF40 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF40 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Santander (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["68"]
     },
     {
         "code": "CCF41",
         "name": "CCF SUCRE",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF41 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF41 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Sucre (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["70"]
     },
     {
         "code": "CCF43",
         "name": "CCF COMFENALCO QUINDIO",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF43 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF43 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Quindío (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["63"]
     },
     {
         "code": "CCF44",
         "name": "CCF COMFAMILIAR RISARALDA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF44 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF44 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Risaralda (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["66"]
     },
     {
         "code": "CCF46",
         "name": "CCF CAFASUR",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF46 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF46 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Tolima (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["73"]
     },
     {
         "code": "CCF48",
         "name": "CCF COMFATOLIMA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF48 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF48 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Tolima (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["73"]
     },
     {
         "code": "CCF50",
         "name": "CCF COMFENALCO TOLIMA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF50 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF50 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Tolima (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["73"]
     },
     {
         "code": "CCF56",
         "name": "CCF COMFENALCO VALLE",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF56 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF56 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Valle del Cauca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["76"]
     },
     {
         "code": "CCF57",
         "name": "CCF COMFANDI",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF57 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF57 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Valle del Cauca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["76"]
     },
     {
         "code": "CCF63",
         "name": "CCF COMFAMILIAR PUTUMAYO",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF63 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF63 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Putumayo (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["86"]
     },
     {
         "code": "CCF64",
         "name": "CCF CAJASAI",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF64 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF64 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en San Andrés y Providencia (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["88"]
     },
     {
         "code": "CCF65",
         "name": "CCF CAFAMAZ",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF65 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF65 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Amazonas (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["91"]
     },
     {
         "code": "CCF67",
         "name": "CCF COMFIAR",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF67 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF67 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Arauca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["81"]
     },
     {
         "code": "CCF68",
         "name": "CCF COMCAJA",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF68 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF68 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Bogotá D.C. y Cundinamarca (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["11", "25"]
     },
     {
         "code": "CCF69",
         "name": "CCF COMFACASANARE",
-        "description": "Caja de compensación familiar (CCF), código PILA CCF69 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "CCF"
+        "description": "Caja de compensación familiar (CCF), código PILA CCF69 (listado de códigos PILA de administradoras de la UGPP, 2024). Opera en Casanare (listado de cajas de compensación de la UGPP, 14 de enero de 2026).",
+        "type": "CCF",
+        "department_codes": ["85"]
     },
     {
         "code": "EPS001",
