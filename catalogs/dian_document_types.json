@@ -15,6 +15,51 @@
         "description": "Tiquete de máquina registradora POS emitido como documento equivalente electrónico."
     },
     {
+        "code": "25",
+        "name": "Boleta de ingreso a cine",
+        "description": "Boleta de ingreso a cine emitida como documento equivalente electrónico."
+    },
+    {
+        "code": "27",
+        "name": "Boleta de ingreso a espectáculos públicos",
+        "description": "Boleta de ingreso a espectáculos públicos emitida como documento equivalente electrónico."
+    },
+    {
+        "code": "30",
+        "name": "Documento en juegos localizados y no localizados",
+        "description": "Relación diaria de control de ventas de juegos localizados y no localizados, emitida como documento equivalente electrónico."
+    },
+    {
+        "code": "35",
+        "name": "Tiquete de transporte de pasajeros terrestre",
+        "description": "Tiquete de transporte de pasajeros terrestre emitido como documento equivalente electrónico."
+    },
+    {
+        "code": "40",
+        "name": "Documento expedido para el cobro de peajes",
+        "description": "Documento expedido para el cobro de peajes, emitido como documento equivalente electrónico."
+    },
+    {
+        "code": "45",
+        "name": "Extracto expedido por sociedades financieras y fondos",
+        "description": "Extracto expedido por sociedades financieras y fondos, emitido como documento equivalente electrónico."
+    },
+    {
+        "code": "50",
+        "name": "Tiquete de billete de transporte aéreo de pasajeros",
+        "description": "Tiquete de billete de transporte aéreo de pasajeros emitido como documento equivalente electrónico."
+    },
+    {
+        "code": "55",
+        "name": "Documento de operación de bolsa de valores, agropecuaria y de otros commodities",
+        "description": "Documento de operación de bolsa de valores, agropecuaria y de otros commodities, emitido como documento equivalente electrónico."
+    },
+    {
+        "code": "60",
+        "name": "Documento expedido para los servicios públicos y domiciliarios",
+        "description": "Documento expedido para los servicios públicos y domiciliarios, emitido como documento equivalente electrónico."
+    },
+    {
         "code": "91",
         "name": "Nota Crédito",
         "description": "Nota crédito que referencia una factura electrónica"
@@ -27,12 +72,12 @@
     {
         "code": "93",
         "name": "Nota de Ajuste al Documento Equivalente Electrónico (Débito)",
-        "description": "Ajuste débito al Documento Equivalente Electrónico (código 20)."
+        "description": "Ajuste débito a un documento equivalente electrónico."
     },
     {
         "code": "94",
         "name": "Nota de Ajuste al Documento Equivalente Electrónico (Crédito)",
-        "description": "Ajuste crédito al Documento Equivalente Electrónico (código 20)."
+        "description": "Ajuste crédito a un documento equivalente electrónico."
     },
     {
         "code": "95",

@@ -5,6 +5,21 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.13.0] - 2026-12-06
+
+### Added
+
+- `dian_document_types`: the nine electronic equivalent documents besides the POS ticket, from the
+  Documento Equivalente Electrónico annex V1.0 (Resolución 000165 de 2023, table 16.3): cinema
+  tickets (25), public show tickets (27), games of chance (30), land passenger transport tickets
+  (35), tolls (40), statements of financial companies and funds (45), air passenger tickets (50),
+  stock and commodity exchange operations (55) and public utilities (60).
+
+### Changed
+
+- `dian_document_types`: the adjustment notes 93 and 94 apply to any electronic equivalent
+  document, not only the POS ticket (annex table 16.3).
+
 ## [2.12.0] - 2026-12-06
 
 ### Added
