@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.12.0] - 2026-12-06
+
+### Added
+
+- `social_security_entities`: each family fund (`type` CCF) has `department_codes`, the
+  departments it operates in, from the UGPP's list of family funds of 14 January 2026 (the
+  Supersubsidio's report 2-2026-00387): an employer affiliates to a fund of the city where the
+  salaries are earned (Ley 21 de 1982, art. 15). The four funds of Bogotá (Cafam, Colsubsidio,
+  Compensar, Comfacundi) and Comcaja serve Bogotá D.C. and Cundinamarca. The list has the same 42
+  funds as the catalog: 30 operating normally and 12 under the Supersubsidio's special measures
+  (Comfacesar is listed in both). Guainía, Guaviare, Vaupés and Vichada have no fund of their own.
+- `FamilyFundsIn(departmentCode)`: the family funds that operate in a department.
+
 ## [2.11.0] - 2026-12-04
 
 ### Added

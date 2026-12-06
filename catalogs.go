@@ -8,6 +8,7 @@ import (
 	"embed"
 	"encoding/json"
 	"fmt"
+	"slices"
 	"sort"
 	"strconv"
 	"strings"
@@ -204,7 +205,10 @@ const (
 	// SocialSecurityEntities are the administrators of social security and the family funds by
 	// their PILA code (the UGPP's list of 2024): Type is "AFP" (pension funds, which also keep
 	// severance), "ARL" (occupational risks), "CCF" (family funds) or "EPS" (health). A contract
-	// names its EPS, pension fund, ARL and family fund with them.
+	// names its EPS, pension fund, ARL and family fund with them. A family fund's
+	// DepartmentCodes are the departments it operates in (the UGPP's list of family funds of 14
+	// January 2026): an employer affiliates to one of the city where the salaries are earned
+	// (Ley 21 de 1982, art. 15); FamilyFundsIn lists those of a department.
 	SocialSecurityEntities = "social_security_entities"
 
 	// ExogenousFormats are the formats of the información exógena (Resolución 000227 de 2025,
@@ -246,7 +250,8 @@ const (
 )
 
 // Entry is a single row of a catalog. Not every catalog populates every field: DepartmentCode
-// is only set for Municipalities (relating each one back to a Departments entry), Symbol only
+// is only set for Municipalities (relating each one back to a Departments entry),
+// DepartmentCodes only for the family funds of SocialSecurityEntities, Symbol only
 // for Currencies, AgencyID only for ItemStandards (the DIAN table 13.3.5 agency each standard
 // belongs to, e.g. "10" for UNSPSC), and the accounting/labor fields below only for
 // WithholdingConcepts/UVT/IncomeTaxRates/ARLRates/SMMLV -- a field left empty for a given
@@ -256,8 +261,11 @@ type Entry struct {
 	Name           string `json:"name"`
 	Description    string `json:"description"`
 	DepartmentCode string `json:"department_code,omitempty"`
-	Symbol         string `json:"symbol,omitempty"`
-	AgencyID       string `json:"agency_id,omitempty"`
+	// DepartmentCodes are the Departments a family fund (SocialSecurityEntities, type "CCF")
+	// operates in; Bogotá's funds also serve Cundinamarca.
+	DepartmentCodes []string `json:"department_codes,omitempty"`
+	Symbol          string   `json:"symbol,omitempty"`
+	AgencyID        string   `json:"agency_id,omitempty"`
 
 	// Year is set by UVT, IncomeTaxRates, ARLRates, SMMLV and PlasticBagTax -- the same
 	// value already encoded in Code, kept as its own typed field so a
@@ -461,6 +469,19 @@ func IsValid(catalogID, code string) bool {
 func IsValidMunicipality(code, departmentCode string) bool {
 	entry, ok := Get(Municipalities, code)
 	return ok && entry.DepartmentCode == departmentCode
+}
+
+// FamilyFundsIn returns the family funds (SocialSecurityEntities of type "CCF") that operate in
+// a department, by its code ("76"), sorted by code; none for a department without its own fund,
+// whose employers go to the nearest one.
+func FamilyFundsIn(departmentCode string) []Entry {
+	var out []Entry
+	for _, e := range All(SocialSecurityEntities) {
+		if e.Type == "CCF" && slices.Contains(e.DepartmentCodes, departmentCode) {
+			out = append(out, e)
+		}
+	}
+	return out
 }
 
 // All returns every entry in the given catalog, sorted by code. A nil slice means the catalog
