@@ -5,6 +5,23 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.14.0] - 2026-12-10
+
+### Added
+
+- `tax_form_lines`: the numbered casillas of the DIAN's forms, versioned by `valid_from`:
+  - **350** (declaración mensual de retenciones en la fuente), from the DIAN's form of 2026
+    (prescribed by Resolución 000031 de 2024) and its instructions: casillas 29 to 138, each with
+    its type (`base`, `withholding`, `deduction`, `penalty`, `total`), its section (`renta`,
+    `exterior`, `autorretencion`, `iva`, `timbre`, `total`), the payee of its column (`JURIDICA`
+    or `NATURAL`) and, for the totals 130, 134, 136 and 138, the `formula` the instructions give.
+    The second sheet (casillas 141 to 155, each payment abroad) is not listed: its totals are
+    casillas 55 to 58 and 109 to 112.
+  - **220** (certificado de ingresos y retenciones por rentas de trabajo y de pensiones,
+    Resolución 000022 de 2024): casillas 36 to 60, with `sources`, the columns of format 2276
+    each one adds, and casilla 52's formula.
+- `TaxForm(form, date)`: the casillas of a form in force on a date, sorted.
+
 ## [2.13.0] - 2026-12-06
 
 ### Added

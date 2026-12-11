@@ -217,6 +217,16 @@ const (
 	// December). ExogenousFormat picks the one of a tax year.
 	ExogenousFormats = "exogenous_formats"
 
+	// TaxFormLines are the numbered lines (casillas) of the DIAN's forms whose amounts the
+	// platform computes: Concept is the form ("350" the monthly withholding return, "220" the
+	// certificate of labor income and withholdings), Line its casilla, Type what it holds
+	// ("base", "withholding", "deduction", "penalty", "total"; the 220's "income" and
+	// "contribution"), Section and Payee ("JURIDICA" or "NATURAL") where it sits, Formula the
+	// casillas a total adds or subtracts ("+131+132-133"), and Sources the columns of format 2276
+	// a casilla of the 220 adds up. It keys by "{form}-{line}-{valid_from}": a new version of a
+	// form is a new set of rows (in Go, TaxForm("350", "2026-07-01")).
+	TaxFormLines = "tax_form_lines"
+
 	// ExogenousConcepts are the concepts of formats 1001, 1003, 1007, 1008 and 1009 by their
 	// code (they do not repeat across formats): Type is the format, Name and Description the
 	// official text, and ValidFrom/ValidTo the tax years a concept added or removed by a later
@@ -335,6 +345,12 @@ type Entry struct {
 	// ExogenousCode is set only by Countries: the country's numeric code in the DIAN's table of
 	// the exógena (Colombia 169), which is not the ISO code the invoice uses.
 	ExogenousCode string `json:"exogenous_code,omitempty"`
+
+	// Line, Section, Formula and Sources are set only by TaxFormLines (see its doc comment).
+	Line    int      `json:"line,omitempty"`
+	Section string   `json:"section,omitempty"`
+	Formula string   `json:"formula,omitempty"`
+	Sources []string `json:"sources,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
@@ -377,6 +393,19 @@ func ExogenousDocumentTypesOf(table int) []Entry {
 			}
 		}
 	}
+	return out
+}
+
+// TaxForm returns the lines of a DIAN form (its number, "350") in force on date ("YYYY-MM-DD"),
+// sorted by casilla.
+func TaxForm(form, date string) []Entry {
+	var out []Entry
+	for _, e := range On(TaxFormLines, date) {
+		if e.Concept == form {
+			out = append(out, e)
+		}
+	}
+	sort.Slice(out, func(i, j int) bool { return out[i].Line < out[j].Line })
 	return out
 }
 
