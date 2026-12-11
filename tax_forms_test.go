@@ -90,3 +90,61 @@ func TestTaxForm220(t *testing.T) {
 		t.Errorf("casilla 60 = %v, 39 = %v", lines[24].Sources, lines[3].Sources)
 	}
 }
+
+// TestTaxForm300 checks the VAT return: casillas 27 to 93 once each, the types of the casillas
+// that take accounts, and every total with its formula, before it on the form and nonnegative.
+func TestTaxForm300(t *testing.T) {
+	lines := TaxForm("300", "2026-05-01")
+	if len(lines) != 67 {
+		t.Fatalf("form 300 has %d casillas, want 67", len(lines))
+	}
+	byLine := map[int]Entry{}
+	for i, e := range lines {
+		if e.Line != 27+i {
+			t.Fatalf("casilla %d where %d was expected", e.Line, 27+i)
+		}
+		if e.Name == "" || e.Type == "" || e.Section == "" || e.Source == "" || e.Payee != "" {
+			t.Errorf("casilla %d lacks its name, type, section or source, or has a payee", e.Line)
+		}
+		byLine[e.Line] = e
+	}
+	for line, typ := range map[int]string{
+		27: "base", 28: "base", 35: "credit", 40: "credit", 42: "base_debit", 51: "base_debit",
+		54: "debit", 56: "base", 59: "credit", 66: "credit", 72: "debit", 75: "debit", 79: "debit",
+		80: "manual", 84: "manual", 85: "debit", 87: "penalty", 92: "manual",
+	} {
+		if byLine[line].Type != typ {
+			t.Errorf("casilla %d is %q, want %q", line, byLine[line].Type, typ)
+		}
+	}
+	term := regexp.MustCompile(`([+-])(\d+)`)
+	for _, e := range lines {
+		if e.Type != "total" {
+			if e.Formula != "" || e.Nonnegative {
+				t.Errorf("casilla %d is no total but has a formula or is nonnegative", e.Line)
+			}
+			continue
+		}
+		if !e.Nonnegative {
+			t.Errorf("total %d is not nonnegative", e.Line)
+		}
+		for _, m := range term.FindAllStringSubmatch(e.Formula, -1) {
+			n, _ := strconv.Atoi(m[2])
+			if _, ok := byLine[n]; !ok || n >= e.Line {
+				t.Errorf("total %d uses casilla %d", e.Line, n)
+			}
+		}
+	}
+	for line, formula := range map[int]string{
+		41: "+27+28+29+30+31+32+33+34+35+36+37+38+39+40", 43: "+41-42", 57: "+55-56",
+		67: "+58+59+60+61+62+63+64+65+66", 81: "+77+78+79-80", 82: "+67-81", 83: "+81-67",
+		86: "+82-84-85", 88: "+82+87-84-85", 89: "+83+84+85-87", 93: "+89-90",
+	} {
+		if byLine[line].Formula != formula {
+			t.Errorf("total %d = %q, want %q", line, byLine[line].Formula, formula)
+		}
+	}
+	if len(TaxForm("300", "2025-12-31")) != 0 {
+		t.Error("the form applies to 2025, which used the temporary version of Decreto 175")
+	}
+}

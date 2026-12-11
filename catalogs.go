@@ -218,13 +218,15 @@ const (
 	ExogenousFormats = "exogenous_formats"
 
 	// TaxFormLines are the numbered lines (casillas) of the DIAN's forms whose amounts the
-	// platform computes: Concept is the form ("350" the monthly withholding return, "220" the
-	// certificate of labor income and withholdings), Line its casilla, Type what it holds
-	// ("base", "withholding", "deduction", "penalty", "total"; the 220's "income" and
-	// "contribution"), Section and Payee ("JURIDICA" or "NATURAL") where it sits, Formula the
-	// casillas a total adds or subtracts ("+131+132-133"), and Sources the columns of format 2276
-	// a casilla of the 220 adds up. It keys by "{form}-{line}-{valid_from}": a new version of a
-	// form is a new set of rows (in Go, TaxForm("350", "2026-07-01")).
+	// platform computes: Concept is the form ("350" the monthly withholding return, "300" the
+	// VAT return, "220" the certificate of labor income and withholdings), Line its casilla, Type
+	// what it holds ("base", "withholding", "deduction", "penalty", "total"; the 300's "credit",
+	// "debit", "base_debit" and "manual"; the 220's "income" and "contribution"), Section and
+	// Payee ("JURIDICA" or "NATURAL") where it sits, Formula the casillas a total adds or
+	// subtracts ("+131+132-133"), Nonnegative a total the instructions write as zero when it
+	// comes out below zero, and Sources the columns of format 2276 a casilla of the 220 adds up.
+	// It keys by "{form}-{line}-{valid_from}": a new version of a form is a new set of rows (in
+	// Go, TaxForm("350", "2026-07-01")).
 	TaxFormLines = "tax_form_lines"
 
 	// ExogenousConcepts are the concepts of formats 1001, 1003, 1007, 1008 and 1009 by their
@@ -346,11 +348,13 @@ type Entry struct {
 	// the exógena (Colombia 169), which is not the ISO code the invoice uses.
 	ExogenousCode string `json:"exogenous_code,omitempty"`
 
-	// Line, Section, Formula and Sources are set only by TaxFormLines (see its doc comment).
-	Line    int      `json:"line,omitempty"`
-	Section string   `json:"section,omitempty"`
-	Formula string   `json:"formula,omitempty"`
-	Sources []string `json:"sources,omitempty"`
+	// Line, Section, Formula, Nonnegative and Sources are set only by TaxFormLines (see its doc
+	// comment).
+	Line        int      `json:"line,omitempty"`
+	Section     string   `json:"section,omitempty"`
+	Formula     string   `json:"formula,omitempty"`
+	Nonnegative bool     `json:"nonnegative,omitempty"`
+	Sources     []string `json:"sources,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
