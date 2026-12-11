@@ -1,6 +1,6 @@
 {
-    "version": "2.12.0",
-    "updated": "2026-12-04",
+    "version": "2.14.0",
+    "updated": "2026-12-10",
     "catalogs": [
         {
             "id": "countries",
@@ -349,6 +349,12 @@
             "file": "catalogs/banks.json",
             "description": "Bancos y entidades financieras donde una persona o empresa tiene cuenta, por su código de compensación CENIT (ACH) del Banco de la República: type = bank, financial_cooperative, financial_corporation, financing_company o sedpe; valid_from cuando empieza a operar en CENIT",
             "rows": 41
+        },
+        {
+            "id": "tax_form_lines",
+            "file": "catalogs/tax_form_lines.json",
+            "description": "Casillas de los formularios de la DIAN: 350 (declaración mensual de retención en la fuente, 2026) y 220 (certificado de ingresos y retenciones por rentas de trabajo y de pensiones), con su tipo, sección, fórmula de los totales y vigencia",
+            "rows": 135
         }
     ]
 }
