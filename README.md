@@ -67,10 +67,14 @@ ARL, CCF or EPS; each family fund carries `department_codes`, the departments it
 `banks` keys by the CENIT compensation code of the Banco de la República (Bancolombia `"1007"`),
 with `type` the kind of entity and `valid_from` when it starts to operate in CENIT.
 `tax_form_lines` keys by `"{form}-{line}-{valid_from}"`: the casillas of the DIAN's forms
-whose amounts a system computes, the 350 (monthly withholding return, form of 2026) and the 220
-(certificate of labor income and withholdings), with each casilla's type, section, payee, the
-`formula` of a total (`"+131+132-133"`) and, for the 220, the `sources` columns of format 2276
-it adds (in Go, `TaxForm("350", "2026-07-01")`).
+whose amounts a system computes, the 350 (monthly withholding return, form of 2026), the 300 (VAT
+return, form of Resolución 000019 de 2020, from 2026) and the 220 (certificate of labor income and
+withholdings), with each casilla's type, section, payee, the `formula` of a total
+(`"+131+132-133"`), `nonnegative` on a total the instructions write as zero when it comes out
+below zero and, for the 220, the `sources` columns of format 2276 it adds (in Go,
+`TaxForm("350", "2026-07-01")`). The type says what a casilla holds; the 300's are `base` and
+`base_debit` (the base the credit or debit lines were computed on), `credit`, `debit`, `manual`
+(typed by the person), `penalty` and `total`.
 The exógena catalogs follow the Resolución única 000227 de 2025 (Título 3) and its
 modifications (000233 and 000237 de 2025, 000033 de 2026): `exogenous_formats` keys by
 `"{format}-v{version}"` with the tax years each version applies to (in Go,

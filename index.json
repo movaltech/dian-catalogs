@@ -353,8 +353,8 @@
         {
             "id": "tax_form_lines",
             "file": "catalogs/tax_form_lines.json",
-            "description": "Casillas de los formularios de la DIAN: 350 (declaración mensual de retención en la fuente, 2026) y 220 (certificado de ingresos y retenciones por rentas de trabajo y de pensiones), con su tipo, sección, fórmula de los totales y vigencia",
-            "rows": 135
+            "description": "Casillas de los formularios de la DIAN: 350 (declaración mensual de retención en la fuente, 2026), 300 (declaración del impuesto sobre las ventas, 2026) y 220 (certificado de ingresos y retenciones por rentas de trabajo y de pensiones), con su tipo, sección, fórmula de los totales y vigencia",
+            "rows": 202
         }
     ]
 }

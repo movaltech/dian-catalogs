@@ -5,6 +5,20 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.15.0] - 2026-12-11
+
+### Added
+
+- `tax_form_lines`: the **300** (declaración del impuesto sobre las ventas, IVA), from the DIAN's
+  form prescribed by Resolución 000019 de 2020 and its instructions, in force from 2026: casillas
+  27 to 93 with their section (`ingresos`, `importaciones`, `compras`, `generado`, `descontable`,
+  `liquidacion`, `control`), their type (`base` and `base_debit`, the base the credit or debit
+  lines were computed on; `credit`, `debit`, `manual`, `penalty`, `total`) and each total's
+  `formula`. The anticipos of the Régimen Simple (casillas 1 to 6 and 100) are not listed. The
+  temporary version of 2025 (Decreto 175 de 2025, casillas 104 to 107) is not covered.
+- `Entry.Nonnegative` (`nonnegative`): a total the instructions write as zero when it comes out
+  below zero; every total of the 300 has it ("si el resultado es negativo escriba cero").
+
 ## [2.14.0] - 2026-12-10
 
 ### Added
