@@ -2,111 +2,133 @@
     {
         "code": "01",
         "name": "IVA",
+        "short": "IVA",
         "description": "Impuesto sobre la Ventas"
     },
     {
         "code": "02",
         "name": "IC",
+        "short": "IC",
         "description": "Impuesto al Consumo Departamental Nominal"
     },
     {
         "code": "03",
         "name": "ICA",
+        "short": "ICA",
         "description": "Impuesto de Industria, Comercio y Aviso"
     },
     {
         "code": "04",
         "name": "INC",
+        "short": "INC",
         "description": "Impuesto Nacional al Consumo"
     },
     {
         "code": "05",
         "name": "ReteIVA",
+        "short": "ReteIVA",
         "description": "Retención sobre el IVA"
     },
     {
         "code": "06",
         "name": "ReteRenta",
+        "short": "ReteFuente",
         "description": "Retención sobre Renta"
     },
     {
         "code": "07",
         "name": "ReteICA",
+        "short": "ReteICA",
         "description": "Retención sobre el ICA"
     },
     {
         "code": "08",
         "name": "IC Porcentual",
+        "short": "IC Porcentual",
         "description": "Impuesto al Consumo Departamental Porcentual"
     },
     {
         "code": "20",
         "name": "FtoHorticultura",
+        "short": "FtoHorticultura",
         "description": "Cuota de Fomento Hortofrutícola"
     },
     {
         "code": "21",
         "name": "Timbre",
+        "short": "Timbre",
         "description": "Impuesto de Timbre"
     },
     {
         "code": "22",
         "name": "INC Bolsas",
+        "short": "INC Bolsas",
         "description": "Impuesto Nacional al Consumo de Bolsa Plástica"
     },
     {
         "code": "23",
         "name": "INCarbono",
+        "short": "INCarbono",
         "description": "Impuesto Nacional del Carbono"
     },
     {
         "code": "24",
         "name": "INCombustibles",
+        "short": "INCombustibles",
         "description": "Impuesto Nacional a los Combustibles"
     },
     {
         "code": "25",
         "name": "Sobretasa Combustibles",
+        "short": "Sobretasa Combustibles",
         "description": "Sobretasa a los combustibles"
     },
     {
         "code": "26",
         "name": "Sordicom",
+        "short": "Sordicom",
         "description": "Contribución minoristas (Combustibles)"
     },
     {
         "code": "30",
         "name": "IC Datos",
+        "short": "IC Datos",
         "description": "Impuesto al Consumo de Datos"
     },
     {
         "code": "32",
         "name": "ICL",
+        "short": "ICL",
         "description": "Impuesto al Consumo de Licores"
     },
     {
         "code": "33",
         "name": "INPP",
+        "short": "INPP",
         "description": "Impuesto nacional productos plásticos"
     },
     {
         "code": "34",
         "name": "IBUA",
+        "short": "IBUA",
         "description": "Impuesto a las bebidas ultraprocesadas azucaradas"
     },
     {
         "code": "35",
         "name": "ICUI",
+        "short": "ICUI",
         "description": "Impuesto a los productos comestibles ultra procesados industrialmente y/o con alto contenido de azúcares añadidos, sodio o grasas saturadas"
     },
     {
         "code": "36",
         "name": "ADV",
+        "short": "ADV",
         "description": "AD VALOREM"
     },
     {
         "code": "ZZ",
         "name": "No aplica",
+        "short": "No aplica",
         "description": "No aplica impuesto. La tabla 16.5.2 lo nombra \"Nombre de la figura tributaria\" (otros tributos, tasas y contribuciones); el régimen tributario de las partes (cac:PartyTaxScheme) lo informa como \"No aplica\", y así lo acepta la DIAN."
     }
 ]

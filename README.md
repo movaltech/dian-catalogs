@@ -29,7 +29,9 @@ lives at `catalogs/<name>.json` as an array of objects, most commonly shaped as
 ```
 
 `municipalities.json` additionally carries `department_code`, relating each entry
-back to `departments.json`. The chart of accounts (PUC) is not here: it lives with
+back to `departments.json`. `dian_tax_types.json`, `identification_types.json` and
+`dian_document_types.json` carry `short`, the abbreviation people know each code by
+("ReteFuente", "CC", "Nota crédito"), for labels; `name` stays the annex's. The chart of accounts (PUC) is not here: it lives with
 the accounting engine, in `github.com/movaltech/accounting`. A few catalogs
 key by something other than a plain DIAN code: `uvt`, `income_tax_rates`, `smmlv` and
 `plastic_bag_tax` key by year (e.g. `"2025"`); `arl_rates` keys by `"{year}-{risk_class}"`
