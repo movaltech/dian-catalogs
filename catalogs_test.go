@@ -187,6 +187,28 @@ func TestTaxTypeNamesMatchDianTable(t *testing.T) {
 	}
 }
 
+// Every row of the tables people read by abbreviation has one, and the annex's name stays.
+func TestShortNames(t *testing.T) {
+	for _, id := range []string{DianTaxTypes, IdentificationTypes, DianDocumentTypes} {
+		for _, e := range All(id) {
+			if e.Short == "" {
+				t.Errorf("%s %s has no short name", id, e.Code)
+			}
+		}
+	}
+	for _, c := range []struct{ catalog, code, name, short string }{
+		{DianTaxTypes, "06", "ReteRenta", "ReteFuente"},
+		{DianTaxTypes, "01", "IVA", "IVA"},
+		{IdentificationTypes, "13", "Cédula de Ciudadanía", "CC"},
+		{IdentificationTypes, "31", "NIT", "NIT"},
+		{DianDocumentTypes, "91", "Nota Crédito", "Nota crédito"},
+	} {
+		if e, ok := Get(c.catalog, c.code); !ok || e.Name != c.name || e.Short != c.short {
+			t.Errorf("%s %s = %q / %q (%v), want %q / %q", c.catalog, c.code, e.Name, e.Short, ok, c.name, c.short)
+		}
+	}
+}
+
 func TestIsValidMunicipality(t *testing.T) {
 	if !IsValidMunicipality("05001", "05") {
 		t.Fatal("expected Medellín (05001) to belong to Antioquia (05)")

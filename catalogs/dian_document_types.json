@@ -2,86 +2,103 @@
     {
         "code": "01",
         "name": "Factura electrónica de Venta",
+        "short": "Factura",
         "description": "Factura electrónica de venta nacional"
     },
     {
         "code": "05",
         "name": "Documento Soporte",
+        "short": "Documento soporte",
         "description": "Documento soporte en adquisiciones efectuadas a no obligados a facturar"
     },
     {
         "code": "20",
         "name": "Documento Equivalente Electrónico",
+        "short": "Tiquete POS",
         "description": "Tiquete de máquina registradora POS emitido como documento equivalente electrónico."
     },
     {
         "code": "25",
         "name": "Boleta de ingreso a cine",
+        "short": "Boleta de cine",
         "description": "Boleta de ingreso a cine emitida como documento equivalente electrónico."
     },
     {
         "code": "27",
         "name": "Boleta de ingreso a espectáculos públicos",
+        "short": "Boleta de espectáculo",
         "description": "Boleta de ingreso a espectáculos públicos emitida como documento equivalente electrónico."
     },
     {
         "code": "30",
         "name": "Documento en juegos localizados y no localizados",
+        "short": "Juegos de suerte y azar",
         "description": "Relación diaria de control de ventas de juegos localizados y no localizados, emitida como documento equivalente electrónico."
     },
     {
         "code": "35",
         "name": "Tiquete de transporte de pasajeros terrestre",
+        "short": "Tiquete terrestre",
         "description": "Tiquete de transporte de pasajeros terrestre emitido como documento equivalente electrónico."
     },
     {
         "code": "40",
         "name": "Documento expedido para el cobro de peajes",
+        "short": "Peaje",
         "description": "Documento expedido para el cobro de peajes, emitido como documento equivalente electrónico."
     },
     {
         "code": "45",
         "name": "Extracto expedido por sociedades financieras y fondos",
+        "short": "Extracto financiero",
         "description": "Extracto expedido por sociedades financieras y fondos, emitido como documento equivalente electrónico."
     },
     {
         "code": "50",
         "name": "Tiquete de billete de transporte aéreo de pasajeros",
+        "short": "Tiquete aéreo",
         "description": "Tiquete de billete de transporte aéreo de pasajeros emitido como documento equivalente electrónico."
     },
     {
         "code": "55",
         "name": "Documento de operación de bolsa de valores, agropecuaria y de otros commodities",
+        "short": "Operación de bolsa",
         "description": "Documento de operación de bolsa de valores, agropecuaria y de otros commodities, emitido como documento equivalente electrónico."
     },
     {
         "code": "60",
         "name": "Documento expedido para los servicios públicos y domiciliarios",
+        "short": "Servicios públicos",
         "description": "Documento expedido para los servicios públicos y domiciliarios, emitido como documento equivalente electrónico."
     },
     {
         "code": "91",
         "name": "Nota Crédito",
+        "short": "Nota crédito",
         "description": "Nota crédito que referencia una factura electrónica"
     },
     {
         "code": "92",
         "name": "Nota Débito",
+        "short": "Nota débito",
         "description": "Nota débito que referencia una factura electrónica"
     },
     {
         "code": "93",
         "name": "Nota de Ajuste al Documento Equivalente Electrónico (Débito)",
+        "short": "Nota débito POS",
         "description": "Ajuste débito a un documento equivalente electrónico."
     },
     {
         "code": "94",
         "name": "Nota de Ajuste al Documento Equivalente Electrónico (Crédito)",
+        "short": "Nota crédito POS",
         "description": "Ajuste crédito a un documento equivalente electrónico."
     },
     {
         "code": "95",
         "name": "Nota de Ajuste",
+        "short": "Nota de ajuste",
         "description": "Nota de ajuste al documento soporte"
     }
 ]

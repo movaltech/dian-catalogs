@@ -2,61 +2,73 @@
     {
         "code": "11",
         "name": "Registro Civil",
+        "short": "RC",
         "description": "Documento de identidad para menores sin Tarjeta de Identidad"
     },
     {
         "code": "12",
         "name": "Tarjeta de Identidad",
+        "short": "TI",
         "description": "Documento de identidad para menores de edad"
     },
     {
         "code": "13",
         "name": "Cédula de Ciudadanía",
+        "short": "CC",
         "description": "Documento de identidad para personas naturales colombianas"
     },
     {
         "code": "21",
         "name": "Tarjeta de Extranjería",
+        "short": "TE",
         "description": "Documento de identidad para extranjeros residentes (temporal)"
     },
     {
         "code": "22",
         "name": "Cédula de Extranjería",
+        "short": "CE",
         "description": "Documento de identidad para extranjeros residentes"
     },
     {
         "code": "31",
         "name": "NIT",
+        "short": "NIT",
         "description": "Número de Identificación Tributaria - documento de identificación tributaria para empresas"
     },
     {
         "code": "41",
         "name": "Pasaporte",
+        "short": "Pasaporte",
         "description": "Documento de identidad internacional"
     },
     {
         "code": "42",
         "name": "Documento de Identificación Extranjero",
+        "short": "DIE",
         "description": "Para extranjeros sin los documentos anteriores"
     },
     {
         "code": "47",
         "name": "PEP",
+        "short": "PEP",
         "description": "Permiso Especial de Permanencia (tabla de tipos de documento de identificación de los anexos técnicos de la DIAN: factura electrónica 1.9, documento soporte y documento equivalente electrónico)."
     },
     {
         "code": "48",
         "name": "PPT",
+        "short": "PPT",
         "description": "Permiso por Protección Temporal — documento de identificación para personas en movilidad humana desde Venezuela. Introducido por la Resolución DIAN 000165 de 2023, vigente con el Anexo Técnico 1.9 desde 2024-05-01."
     },
     {
         "code": "50",
         "name": "NIT de otro país",
+        "short": "NIT extranjero",
         "description": "NIT emitido por otro país (tabla de tipos de documento de identificación de los anexos técnicos de la DIAN)."
     },
     {
         "code": "91",
         "name": "NUIP",
+        "short": "NUIP",
         "description": "Número Único de Identificación Personal"
     }
 ]

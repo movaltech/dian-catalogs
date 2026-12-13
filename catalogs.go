@@ -269,8 +269,13 @@ const (
 // WithholdingConcepts/UVT/IncomeTaxRates/ARLRates/SMMLV -- a field left empty for a given
 // catalog simply isn't part of its shape, the same way Description is empty for Countries.
 type Entry struct {
-	Code           string `json:"code"`
-	Name           string `json:"name"`
+	Code string `json:"code"`
+	Name string `json:"name"`
+	// Short is the abbreviation people know a code by, for labels, totals and PDFs: "CC" for a
+	// cédula, "ReteFuente" for tax 06 (whose Name, as the annex writes it, is "ReteRenta"). It is
+	// set by DianTaxTypes, IdentificationTypes and DianDocumentTypes on every row; Name stays the
+	// annex's, the one an XML carries.
+	Short          string `json:"short,omitempty"`
 	Description    string `json:"description"`
 	DepartmentCode string `json:"department_code,omitempty"`
 	// DepartmentCodes are the Departments a family fund (SocialSecurityEntities, type "CCF")

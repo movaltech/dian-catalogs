@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.16.0] - 2026-12-13
+
+### Added
+
+- `Entry.Short` (`short`): the abbreviation people know a code by, for labels, totals and PDFs,
+  on every row of `dian_tax_types` ("ReteFuente" for 06, whose annex name stays "ReteRenta";
+  "IVA", "INC", "INC Bolsas"…), `identification_types` ("CC", "CE", "TI", "NIT", "PEP", "PPT"…)
+  and `dian_document_types` ("Factura", "Documento soporte", "Tiquete POS", "Nota crédito"…).
+  `name` stays the annex's, the one an XML carries.
+
 ## [2.15.0] - 2026-12-11
 
 ### Added
