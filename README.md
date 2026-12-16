@@ -65,7 +65,10 @@ while `overtime_rates` is what is paid. `payroll_withholding_limits` keys by `ex
 `total_relief`, the limits of the withholding's reliefs.
 `social_security_entities` keys by PILA code (`"EPS037"`, `"14-23"`), with `type` AFP,
 ARL, CCF or EPS; each family fund carries `department_codes`, the departments it operates in
-(in Go, `FamilyFundsIn("76")`).
+(in Go, `FamilyFundsIn("76")`). The Fondo Nacional del Ahorro, which has no PILA code, keys by
+its NIT (`"899999284"`) with `type` FCE. Every fund that keeps severance carries
+`severance_name`, the name the PILA operators' severance upload file gives it (`"PORVENIR"`,
+`"FNA"`; in Go, `SeveranceFunds()`).
 `banks` keys by the CENIT compensation code of the Banco de la República (Bancolombia `"1007"`),
 with `type` the kind of entity and `valid_from` when it starts to operate in CENIT.
 `tax_form_lines` keys by `"{form}-{line}-{valid_from}"`: the casillas of the DIAN's forms

@@ -2,6 +2,7 @@ package catalogs
 
 import (
 	"fmt"
+	"maps"
 	"strings"
 	"testing"
 )
@@ -150,7 +151,7 @@ func TestSocialSecurityEntities(t *testing.T) {
 	for _, e := range All(SocialSecurityEntities) {
 		count[e.Type]++
 	}
-	if count["AFP"] != 8 || count["ARL"] != 10 || count["CCF"] != 42 || count["EPS"] != 27 {
+	if count["AFP"] != 8 || count["ARL"] != 10 || count["CCF"] != 42 || count["EPS"] != 27 || count["FCE"] != 1 {
 		t.Errorf("entities by type = %v", count)
 	}
 	for code, name := range map[string]string{"25-14": "AFP COLPENSIONES", "14-23": "ARL POSITIVA", "CCF24": "CCF COMPENSAR", "EPS037": "NUEVA EPS SA."} {
@@ -176,6 +177,16 @@ func TestSocialSecurityEntities(t *testing.T) {
 			out = append(out, e.Code)
 		}
 		return strings.Join(out, ",")
+	}
+	// The funds that keep severance, by the name the operators' upload file gives them; the
+	// pension funds of the State (Colpensiones, Caxdac, Fonprecon) keep none.
+	severance := map[string]string{}
+	for _, e := range SeveranceFunds() {
+		severance[e.Code] = e.SeveranceName
+	}
+	want := map[string]string{"230201": "PROTECCION", "230301": "PORVENIR", "230901": "SKANDIA", "230904": "SKANDIA", "231001": "COLFONDOS", "899999284": "FNA"}
+	if !maps.Equal(severance, want) {
+		t.Errorf("severance funds = %v, want %v", severance, want)
 	}
 	for dept, want := range map[string]string{
 		"76": "CCF56,CCF57",                   // Valle del Cauca: Comfenalco Valle and Comfandi

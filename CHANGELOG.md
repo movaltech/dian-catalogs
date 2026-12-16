@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.17.0] - 2026-12-15
+
+### Added
+
+- `social_security_entities`: the Fondo Nacional del Ahorro (`899999284`, its NIT without the
+  check digit, since it has no PILA code: it takes severance, not pension), with the new `type`
+  FCE (fondo de cesantías).
+- `Entry.SeveranceName` (`severance_name`): on every fund that keeps severance, the name the PILA
+  operators' severance upload file gives it, in upper case without accents: PROTECCION
+  (230201), PORVENIR (230301), SKANDIA (230901 and 230904), COLFONDOS (231001) and FNA. The
+  pension funds of the State (Colpensiones, Caxdac, Fonprecon) keep no severance and carry none.
+- `SeveranceFunds()`: the funds a worker can choose for their severance, sorted by code.
+
 ## [2.16.0] - 2026-12-13
 
 ### Added

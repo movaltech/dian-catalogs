@@ -3,31 +3,36 @@
         "code": "230201",
         "name": "AFP PROTECCION",
         "description": "Administradora de fondos de pensiones (AFP), código PILA 230201 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "AFP"
+        "type": "AFP",
+        "severance_name": "PROTECCION"
     },
     {
         "code": "230301",
         "name": "AFP PORVENIR",
         "description": "Administradora de fondos de pensiones (AFP), código PILA 230301 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "AFP"
+        "type": "AFP",
+        "severance_name": "PORVENIR"
     },
     {
         "code": "230901",
         "name": "AFP SKANDIA PENSIONES Y CESANTÍAS S.A.",
         "description": "Administradora de fondos de pensiones (AFP), código PILA 230901 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "AFP"
+        "type": "AFP",
+        "severance_name": "SKANDIA"
     },
     {
         "code": "231001",
         "name": "AFP COLFONDOS",
         "description": "Administradora de fondos de pensiones (AFP), código PILA 231001 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "AFP"
+        "type": "AFP",
+        "severance_name": "COLFONDOS"
     },
     {
         "code": "230904",
         "name": "AFP SKANDIA PENSIONES Y CESANTÍAS S.A.",
         "description": "Administradora de fondos de pensiones (AFP), código PILA 230904 (listado de códigos PILA de administradoras de la UGPP, 2024).",
-        "type": "AFP"
+        "type": "AFP",
+        "severance_name": "SKANDIA"
     },
     {
         "code": "25-14",
@@ -46,6 +51,13 @@
         "name": "AFP FONPRECON",
         "description": "Administradora de fondos de pensiones (AFP), código PILA 25-3 (listado de códigos PILA de administradoras de la UGPP, 2024).",
         "type": "AFP"
+    },
+    {
+        "code": "899999284",
+        "name": "FONDO NACIONAL DEL AHORRO",
+        "description": "Fondo de cesantías (FCE) del Estado, NIT 899.999.284-4 (Ley 432 de 1998): no tiene código PILA porque no recibe aportes de pensión, solo cesantías; se identifica por su NIT sin dígito de verificación.",
+        "type": "FCE",
+        "severance_name": "FNA"
     },
     {
         "code": "14-11",

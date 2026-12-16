@@ -203,9 +203,12 @@ const (
 	PayrollWithholdingLimits = "payroll_withholding_limits"
 
 	// SocialSecurityEntities are the administrators of social security and the family funds by
-	// their PILA code (the UGPP's list of 2024): Type is "AFP" (pension funds, which also keep
-	// severance), "ARL" (occupational risks), "CCF" (family funds) or "EPS" (health). A contract
-	// names its EPS, pension fund, ARL and family fund with them. A family fund's
+	// their PILA code (the UGPP's list of 2024): Type is "AFP" (pension funds, some of which also
+	// keep severance), "ARL" (occupational risks), "CCF" (family funds), "EPS" (health) or "FCE"
+	// (a severance fund that takes no pension, the Fondo Nacional del Ahorro, which has no PILA
+	// code and is keyed by its NIT without the check digit). A contract names its EPS, pension
+	// fund, severance fund, ARL and family fund with them. SeveranceName is set on the funds that
+	// keep severance (SeveranceFunds lists them). A family fund's
 	// DepartmentCodes are the departments it operates in (the UGPP's list of family funds of 14
 	// January 2026): an employer affiliates to one of the city where the salaries are earned
 	// (Ley 21 de 1982, art. 15); FamilyFundsIn lists those of a department.
@@ -360,6 +363,11 @@ type Entry struct {
 	Formula     string   `json:"formula,omitempty"`
 	Nonnegative bool     `json:"nonnegative,omitempty"`
 	Sources     []string `json:"sources,omitempty"`
+
+	// SeveranceName is set only by SocialSecurityEntities, on the funds that keep severance: the
+	// name the PILA operators' severance upload file gives the fund ("PORVENIR", "FNA"), written
+	// as their validators expect it, in upper case without accents.
+	SeveranceName string `json:"severance_name,omitempty"`
 }
 
 // InForce reports whether an entry with ValidFrom and ValidTo (inclusive "YYYY-MM-DD"
@@ -516,6 +524,19 @@ func FamilyFundsIn(departmentCode string) []Entry {
 	var out []Entry
 	for _, e := range All(SocialSecurityEntities) {
 		if e.Type == "CCF" && slices.Contains(e.DepartmentCodes, departmentCode) {
+			out = append(out, e)
+		}
+	}
+	return out
+}
+
+// SeveranceFunds returns the funds a worker can choose for their severance (SocialSecurityEntities
+// with a SeveranceName: the pension funds that also keep it and the Fondo Nacional del Ahorro),
+// sorted by code.
+func SeveranceFunds() []Entry {
+	var out []Entry
+	for _, e := range All(SocialSecurityEntities) {
+		if e.SeveranceName != "" {
 			out = append(out, e)
 		}
 	}
