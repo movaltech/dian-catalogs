@@ -311,8 +311,8 @@
         {
             "id": "social_security_entities",
             "file": "catalogs/social_security_entities.json",
-            "description": "Administradoras de la seguridad social y parafiscales por código PILA (UGPP, 2024): fondos de pensiones (AFP), riesgos laborales (ARL), cajas de compensación (CCF) y EPS. type = AFP, ARL, CCF o EPS; department_codes = departamentos donde opera cada caja (UGPP, 14 de enero de 2026)",
-            "rows": 87
+            "description": "Administradoras de la seguridad social y parafiscales por código PILA (UGPP, 2024): fondos de pensiones (AFP), riesgos laborales (ARL), cajas de compensación (CCF), EPS y el Fondo Nacional del Ahorro (FCE, por su NIT, sin código PILA). type = AFP, ARL, CCF, EPS o FCE; severance_name = nombre del fondo de cesantías en el archivo de cargue de cesantías de los operadores PILA; department_codes = departamentos donde opera cada caja (UGPP, 14 de enero de 2026)",
+            "rows": 88
         },
         {
             "id": "exogenous_formats",
