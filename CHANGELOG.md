@@ -5,6 +5,35 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.18.0] - 2026-12-19
+
+### Added
+
+- `index.json` records where each catalog comes from: `source.document` (the annex, standard or
+  rule, with its version) and `source.reference` (the table, article or field), taken from what
+  the catalogs' descriptions and this changelog already said. In Go, `CatalogSource(id)` returns
+  it as a `Source`. `item_standards`, `payment_methods`, `payment_terms`, `withholding_concepts`,
+  `income_tax_rates`, `arl_rates`, `payroll_contribution_rates`, `payroll_withholding_limits` and
+  `exogenous_thresholds` have none yet.
+- `Version()`: the release of the catalogs and its date, from `index.json`.
+
+### Changed
+
+- The catalogs are read the first time each one is used, instead of all of them when the package
+  is imported. `Get`, `IsValid`, `All` and the rest return the same; a program that uses a few
+  catalogs no longer parses the 59.
+- `All` sorts each catalog once and returns a copy of it, instead of sorting on every call.
+  Changing the slice it returns does not change the catalog, as before.
+- The repository serves Go only, through this package: the PHP conversion script
+  (`scripts/csv_to_json.php`) is removed, and the README no longer describes reading the JSON
+  from other languages or a CDN. The JSON files are unchanged.
+
+### Fixed
+
+- `index.json`'s `version` and `updated` said 2.14.0 of 2026-12-10; they follow the release
+  again, and a test keeps them in step with this changelog.
+- The README's `go get` and import lacked the module's `/v2`.
+
 ## [2.17.0] - 2026-12-15
 
 ### Added
