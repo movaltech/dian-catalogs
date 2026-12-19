@@ -12,6 +12,7 @@ import (
 	"sort"
 	"strconv"
 	"strings"
+	"sync"
 )
 
 // Catalog IDs, as listed in index.json.
@@ -448,10 +449,11 @@ func On(catalogID, date string) []Entry {
 var embeddedFS embed.FS
 
 type indexEntry struct {
-	ID          string `json:"id"`
-	File        string `json:"file"`
-	Description string `json:"description"`
-	Rows        int    `json:"rows"`
+	ID          string  `json:"id"`
+	File        string  `json:"file"`
+	Description string  `json:"description"`
+	Rows        int     `json:"rows"`
+	Source      *Source `json:"source,omitempty"`
 }
 
 type indexFile struct {
@@ -460,47 +462,103 @@ type indexFile struct {
 	Catalogs []indexEntry `json:"catalogs"`
 }
 
-var catalogsByID map[string]map[string]Entry
+// Source is where a catalog's data comes from, as index.json records it.
+type Source struct {
+	// Document is the annex, standard or rule the catalog follows, with its version, e.g.
+	// "Anexo Técnico de Factura Electrónica de Venta V1.9".
+	Document string `json:"document"`
+	// Reference is the table, article or field within Document, e.g. "tabla 13.3.6". Empty when
+	// the whole document is the source.
+	Reference string `json:"reference,omitempty"`
+}
 
-func init() {
-	raw, err := embeddedFS.ReadFile("index.json")
-	if err != nil {
-		panic(fmt.Errorf("catalogs: reading index.json: %w", err))
-	}
+// catalog is one catalog of index.json, read from its file the first time it is used.
+type catalog struct {
+	entry  indexEntry
+	once   sync.Once
+	byCode map[string]Entry
+	sorted []Entry // byCode's entries sorted by code
+}
 
-	var idx indexFile
-	if err := json.Unmarshal(raw, &idx); err != nil {
-		panic(fmt.Errorf("catalogs: parsing index.json: %w", err))
-	}
+var (
+	indexOnce sync.Once
+	index     indexFile
+	byID      map[string]*catalog
+)
 
-	catalogsByID = make(map[string]map[string]Entry, len(idx.Catalogs))
-	for _, c := range idx.Catalogs {
-		data, err := embeddedFS.ReadFile(c.File)
+// loadIndex reads index.json once. The data is embedded and checked by the tests, so a failure
+// here is a broken build of this package: it panics, as reading it at init did.
+func loadIndex() {
+	indexOnce.Do(func() {
+		raw, err := embeddedFS.ReadFile("index.json")
 		if err != nil {
-			panic(fmt.Errorf("catalogs: reading %s (catalog %q): %w", c.File, c.ID, err))
+			panic(fmt.Errorf("catalogs: reading index.json: %w", err))
 		}
+		if err := json.Unmarshal(raw, &index); err != nil {
+			panic(fmt.Errorf("catalogs: parsing index.json: %w", err))
+		}
+		byID = make(map[string]*catalog, len(index.Catalogs))
+		for _, c := range index.Catalogs {
+			byID[c.ID] = &catalog{entry: c}
+		}
+	})
+}
 
+// lookup returns the catalog with the given ID, loaded, or nil when index.json has none.
+func lookup(catalogID string) *catalog {
+	loadIndex()
+	c, ok := byID[catalogID]
+	if !ok {
+		return nil
+	}
+	c.once.Do(func() {
+		data, err := embeddedFS.ReadFile(c.entry.File)
+		if err != nil {
+			panic(fmt.Errorf("catalogs: reading %s (catalog %q): %w", c.entry.File, c.entry.ID, err))
+		}
 		var entries []Entry
 		if err := json.Unmarshal(data, &entries); err != nil {
-			panic(fmt.Errorf("catalogs: parsing %s (catalog %q): %w", c.File, c.ID, err))
+			panic(fmt.Errorf("catalogs: parsing %s (catalog %q): %w", c.entry.File, c.entry.ID, err))
 		}
-
-		byCode := make(map[string]Entry, len(entries))
+		c.byCode = make(map[string]Entry, len(entries))
 		for _, e := range entries {
-			byCode[e.Code] = e
+			c.byCode[e.Code] = e
 		}
-		catalogsByID[c.ID] = byCode
+		c.sorted = make([]Entry, 0, len(c.byCode))
+		for _, e := range c.byCode {
+			c.sorted = append(c.sorted, e)
+		}
+		sort.Slice(c.sorted, func(i, j int) bool { return c.sorted[i].Code < c.sorted[j].Code })
+	})
+	return c
+}
+
+// Version returns the version of the catalogs, as index.json records it (the release, e.g.
+// "2.18.0"), and the date of that release.
+func Version() (version, updated string) {
+	loadIndex()
+	return index.Version, index.Updated
+}
+
+// CatalogSource returns where a catalog's data comes from. ok is false when the catalog ID is
+// unknown or index.json records no source for it yet.
+func CatalogSource(catalogID string) (source Source, ok bool) {
+	loadIndex()
+	c, found := byID[catalogID]
+	if !found || c.entry.Source == nil {
+		return Source{}, false
 	}
+	return *c.entry.Source, true
 }
 
 // Get returns the entry for code in the given catalog. ok is false if the catalog ID is
 // unknown or the code does not exist in it.
 func Get(catalogID, code string) (entry Entry, ok bool) {
-	byCode, ok := catalogsByID[catalogID]
-	if !ok {
+	c := lookup(catalogID)
+	if c == nil {
 		return Entry{}, false
 	}
-	entry, ok = byCode[code]
+	entry, ok = c.byCode[code]
 	return entry, ok
 }
 
@@ -544,25 +602,20 @@ func SeveranceFunds() []Entry {
 }
 
 // All returns every entry in the given catalog, sorted by code. A nil slice means the catalog
-// ID is unknown.
+// ID is unknown. The slice is the caller's: changing it does not change the catalog.
 func All(catalogID string) []Entry {
-	byCode, ok := catalogsByID[catalogID]
-	if !ok {
+	c := lookup(catalogID)
+	if c == nil {
 		return nil
 	}
-
-	entries := make([]Entry, 0, len(byCode))
-	for _, e := range byCode {
-		entries = append(entries, e)
-	}
-	sort.Slice(entries, func(i, j int) bool { return entries[i].Code < entries[j].Code })
-	return entries
+	return slices.Clone(c.sorted)
 }
 
-// CatalogIDs returns every known catalog ID, as declared in index.json.
+// CatalogIDs returns every known catalog ID, as declared in index.json, sorted.
 func CatalogIDs() []string {
-	ids := make([]string, 0, len(catalogsByID))
-	for id := range catalogsByID {
+	loadIndex()
+	ids := make([]string, 0, len(byID))
+	for id := range byID {
 		ids = append(ids, id)
 	}
 	sort.Strings(ids)

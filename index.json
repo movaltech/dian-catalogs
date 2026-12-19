@@ -1,48 +1,72 @@
 {
-    "version": "2.14.0",
-    "updated": "2026-12-10",
+    "version": "2.18.0",
+    "updated": "2026-12-19",
     "catalogs": [
         {
             "id": "countries",
             "file": "catalogs/countries.json",
             "description": "Países por su código ISO 3166-1, el de la factura; exogenous_code es el código numérico de la DIAN en la exógena (169 Colombia)",
-            "rows": 235
+            "rows": 235,
+            "source": {
+                "document": "Prevalidador Tributario Informantes AG2025 (DIAN), con el código ISO 3166-1",
+                "reference": "tabla D_2_107"
+            }
         },
         {
             "id": "currencies",
             "file": "catalogs/currencies.json",
             "description": "Monedas (ISO 4217)",
-            "rows": 3
+            "rows": 3,
+            "source": {
+                "document": "ISO 4217"
+            }
         },
         {
             "id": "departments",
             "file": "catalogs/departments.json",
             "description": "Departamentos de Colombia (código DANE)",
-            "rows": 33
+            "rows": 33,
+            "source": {
+                "document": "Codificación de departamentos del DANE"
+            }
         },
         {
             "id": "municipalities",
             "file": "catalogs/municipalities.json",
             "description": "Municipios de Colombia (código DANE), referencia department_code",
-            "rows": 1122
+            "rows": 1122,
+            "source": {
+                "document": "Codificación de municipios del DANE"
+            }
         },
         {
             "id": "dian_document_types",
             "file": "catalogs/dian_document_types.json",
             "description": "Tipos de documento electrónico DIAN (factura, nota crédito, nota débito, documento equivalente, etc.)",
-            "rows": 17
+            "rows": 17,
+            "source": {
+                "document": "Anexo Técnico del Documento Equivalente Electrónico V1.0 (Resolución 000165 de 2023)",
+                "reference": "tabla 16.3 (documentos equivalentes)"
+            }
         },
         {
             "id": "dian_tax_types",
             "file": "catalogs/dian_tax_types.json",
             "description": "Tributos DIAN (tabla 16.5.2 del anexo del documento equivalente, igual a la de factura): IVA, INC, ICA, INC Bolsas, IBUA, ICUI, etc.",
-            "rows": 22
+            "rows": 22,
+            "source": {
+                "document": "Anexo Técnico del Documento Equivalente Electrónico V1.0 (Resolución 000165 de 2023)",
+                "reference": "tabla 16.5.2 (igual a la de factura)"
+            }
         },
         {
             "id": "identification_types",
             "file": "catalogs/identification_types.json",
             "description": "Tipos de identificación (NIT, cédula, pasaporte, PPT, etc.)",
-            "rows": 12
+            "rows": 12,
+            "source": {
+                "document": "Anexo Técnico 1.9 (Resolución DIAN 000165 de 2023)"
+            }
         },
         {
             "id": "item_standards",
@@ -54,7 +78,11 @@
             "id": "liability_codes",
             "file": "catalogs/liability_codes.json",
             "description": "Responsabilidades fiscales",
-            "rows": 7
+            "rows": 7,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tablas 13.2.6.1 y 13.2.6.2"
+            }
         },
         {
             "id": "payment_methods",
@@ -72,19 +100,30 @@
             "id": "tax_regimes",
             "file": "catalogs/tax_regimes.json",
             "description": "Regímenes tributarios",
-            "rows": 7
+            "rows": 7,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "@listName de cbc:TaxLevelCode"
+            }
         },
         {
             "id": "unit_measures",
             "file": "catalogs/unit_measures.json",
             "description": "Unidades de medida (UN/ECE Rec. 20, Anexo Técnico 1.9 tabla 13.3.6)",
-            "rows": 1081
+            "rows": 1081,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9, UN/ECE Recomendación 20",
+                "reference": "tabla 13.3.6"
+            }
         },
         {
             "id": "ciiu_codes",
             "file": "catalogs/ciiu_codes.json",
             "description": "Códigos CIIU (actividad económica)",
-            "rows": 507
+            "rows": 507,
+            "source": {
+                "document": "Clasificación CIIU del DANE"
+            }
         },
         {
             "id": "withholding_concepts",
@@ -96,7 +135,10 @@
             "id": "uvt",
             "file": "catalogs/uvt.json",
             "description": "Unidad de Valor Tributario por año gravable, en pesos colombianos. code = año",
-            "rows": 7
+            "rows": 7,
+            "source": {
+                "document": "Resolución DIAN de cada año (2026: Resolución 000238 de 2025)"
+            }
         },
         {
             "id": "income_tax_rates",
@@ -114,187 +156,304 @@
             "id": "smmlv",
             "file": "catalogs/smmlv.json",
             "description": "Salario Mínimo Mensual Legal Vigente en Colombia por año, en pesos colombianos. code = año",
-            "rows": 8
+            "rows": 8,
+            "source": {
+                "document": "Decreto del salario mínimo de cada año (2026: Decreto 1469 de 2025 y Decreto 0159 de 2026)"
+            }
         },
         {
             "id": "plastic_bag_tax",
             "file": "catalogs/plastic_bag_tax.json",
             "description": "Tarifa por bolsa del impuesto nacional al consumo de bolsas plásticas (art. 512-15 E.T.) por año, en pesos colombianos. code = año",
-            "rows": 3
+            "rows": 3,
+            "source": {
+                "document": "Estatuto Tributario",
+                "reference": "art. 512-15"
+            }
         },
         {
             "id": "credit_note_concepts",
             "file": "catalogs/credit_note_concepts.json",
             "description": "Conceptos de corrección para notas crédito (tabla 13.2.4, cac:DiscrepancyResponse/cbc:ResponseCode). DIAN exige que cbc:Description sea el nombre exacto del código, tildes incluidas",
-            "rows": 6
+            "rows": 6,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tabla 13.2.4"
+            }
         },
         {
             "id": "debit_note_concepts",
             "file": "catalogs/debit_note_concepts.json",
             "description": "Conceptos de corrección para notas débito (tabla 13.2.5, cac:DiscrepancyResponse/cbc:ResponseCode). DIAN exige que cbc:Description sea el nombre exacto del código, tildes incluidas",
-            "rows": 4
+            "rows": 4,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tabla 13.2.5"
+            }
         },
         {
             "id": "adjustment_note_concepts",
             "file": "catalogs/adjustment_note_concepts.json",
             "description": "Conceptos de corrección para notas de ajuste al documento soporte (tabla 16.2.4 del Anexo Técnico del Documento Soporte V1.1, cac:DiscrepancyResponse/cbc:ResponseCode). cbc:Description es texto libre de 20 a 5000 caracteres (regla NSBF04)",
-            "rows": 5
+            "rows": 5,
+            "source": {
+                "document": "Anexo Técnico del Documento Soporte V1.1",
+                "reference": "tabla 16.2.4"
+            }
         },
         {
             "id": "equivalent_document_note_concepts",
             "file": "catalogs/equivalent_document_note_concepts.json",
             "description": "Conceptos de corrección para notas de ajuste al documento equivalente electrónico, crédito y débito (tabla 16.6 del Anexo Técnico del Documento Equivalente Electrónico V1.0, cac:DiscrepancyResponse/cbc:ResponseCode). cbc:Description es texto libre de 20 a 5000 caracteres (reglas NABF04 y NADBF04)",
-            "rows": 5
+            "rows": 5,
+            "source": {
+                "document": "Anexo Técnico del Documento Equivalente Electrónico V1.0 (Resolución 000165 de 2023)",
+                "reference": "tabla 16.6"
+            }
         },
         {
             "id": "allowance_charge_codes",
             "file": "catalogs/allowance_charge_codes.json",
             "description": "Códigos de descuento y recargo (tabla 13.3.8, cac:AllowanceCharge/cbc:AllowanceChargeReasonCode): 00 y 01 descuentos, 02 y 03 recargos",
-            "rows": 4
+            "rows": 4,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tabla 13.3.8"
+            }
         },
         {
             "id": "tax_rates",
             "file": "catalogs/tax_rates.json",
             "description": "Tarifas porcentuales válidas de cbc:Percent por tributo (tabla 13.3.11) para IVA (01), INC (04), ReteIVA (05) y ReteRenta (06). code = {tributo}-{tarifa con 2 decimales}, p. ej. 01-19.00",
-            "rows": 24
+            "rows": 24,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tabla 13.3.11"
+            }
         },
         {
             "id": "withholding_rates",
             "file": "catalogs/withholding_rates.json",
             "description": "Tarifas de retención en la fuente (renta) y ReteIVA por concepto, beneficiario del pago y vigencia",
-            "rows": 61
+            "rows": 61,
+            "source": {
+                "document": "Decreto 572 de 2025 y normas de retención por concepto"
+            }
         },
         {
             "id": "event_types",
             "file": "catalogs/event_types.json",
             "description": "Eventos de un documento electrónico (tabla 13.1.6, cac:DocumentResponse/cac:Response/cbc:ResponseCode): los de la DIAN (02, 04) y los RADIAN de aceptación y reclamo (030 a 034)",
-            "rows": 7
+            "rows": 7,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tabla 13.1.6"
+            }
         },
         {
             "id": "claim_reasons",
             "file": "catalogs/claim_reasons.json",
             "description": "Motivos del reclamo de una factura (evento 031, tabla 13.3.12, @listID y @name de cbc:ResponseCode). El @name debe ser el nombre exacto, espacios incluidos",
-            "rows": 4
+            "rows": 4,
+            "source": {
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
+                "reference": "tabla 13.3.12"
+            }
         },
         {
             "id": "holidays",
             "file": "catalogs/holidays.json",
             "description": "Días festivos de Colombia por año (Ley 51 de 1983), de 2024 a 2035. code = la fecha (AAAA-MM-DD); para contar días hábiles, como los tres del reclamo de una factura (Decreto 1074 de 2015, art. 2.2.2.53.4)",
-            "rows": 214
+            "rows": 214,
+            "source": {
+                "document": "Ley 51 de 1983"
+            }
         },
         {
             "id": "transport_allowance",
             "file": "catalogs/transport_allowance.json",
             "description": "Auxilio de transporte por año, en centavos de peso, para quien devenga hasta dos salarios mínimos",
-            "rows": 8
+            "rows": 8,
+            "source": {
+                "document": "Decreto del auxilio de transporte de cada año (citado en cada fila)"
+            }
         },
         {
             "id": "payroll_periods",
             "file": "catalogs/payroll_periods.json",
             "description": "Periodo de nómina (tabla 5.5.1, Anexo Técnico Nómina Electrónica V1.0): PeriodoNomina",
-            "rows": 6
+            "rows": 6,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.1"
+            }
         },
         {
             "id": "contract_types",
             "file": "catalogs/contract_types.json",
             "description": "Tipo de contrato (tabla 5.5.2, Anexo Técnico Nómina Electrónica V1.0): TipoContrato",
-            "rows": 5
+            "rows": 5,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.2"
+            }
         },
         {
             "id": "worker_types",
             "file": "catalogs/worker_types.json",
             "description": "Tipo de trabajador (tabla 5.5.3, Anexo Técnico Nómina Electrónica V1.0): TipoTrabajador",
-            "rows": 16
+            "rows": 16,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.3"
+            }
         },
         {
             "id": "worker_subtypes",
             "file": "catalogs/worker_subtypes.json",
             "description": "Subtipo de trabajador (tabla 5.5.4, Anexo Técnico Nómina Electrónica V1.0): SubTipoTrabajador",
-            "rows": 2
+            "rows": 2,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.4"
+            }
         },
         {
             "id": "overtime_types",
             "file": "catalogs/overtime_types.json",
             "description": "Tipo de hora extra o recargo (tabla 5.5.5, Anexo Técnico Nómina Electrónica V1.0) con el Porcentaje que exige la regla NIE077 en el XML",
-            "rows": 7
+            "rows": 7,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.5"
+            }
         },
         {
             "id": "disability_types",
             "file": "catalogs/disability_types.json",
             "description": "Tipo de incapacidad (tabla 5.5.6, Anexo Técnico Nómina Electrónica V1.0)",
-            "rows": 3
+            "rows": 3,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.6"
+            }
         },
         {
             "id": "payroll_xml_types",
             "file": "catalogs/payroll_xml_types.json",
             "description": "Tipo de XML de nómina (tabla 5.5.7, Anexo Técnico Nómina Electrónica V1.0): 102 y 103",
-            "rows": 2
+            "rows": 2,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.7"
+            }
         },
         {
             "id": "payroll_note_types",
             "file": "catalogs/payroll_note_types.json",
             "description": "Tipo de nota de ajuste de nómina (tabla 5.5.8, Anexo Técnico Nómina Electrónica V1.0): Reemplazar o Eliminar",
-            "rows": 2
+            "rows": 2,
+            "source": {
+                "document": "Anexo Técnico de Nómina Electrónica V1.0 (Resolución 000013 de 2021)",
+                "reference": "tabla 5.5.8"
+            }
         },
         {
             "id": "overtime_rates",
             "file": "catalogs/overtime_rates.json",
             "description": "Recargos de horas extra, nocturnas, dominicales y festivas que se pagan por ley, por período de vigencia (CST arts. 168 y 179; Ley 2466 de 2025). concept = código de la tabla 5.5.5",
-            "rows": 19
+            "rows": 19,
+            "source": {
+                "document": "Código Sustantivo del Trabajo y Ley 2466 de 2025",
+                "reference": "CST arts. 168 y 179; Ley 2466 de 2025, art. 14"
+            }
         },
         {
             "id": "working_time",
             "file": "catalogs/working_time.json",
             "description": "Jornada máxima semanal (Ley 2101 de 2021) e inicio y fin del trabajo nocturno (Ley 2466 de 2025), por período de vigencia",
-            "rows": 8
+            "rows": 8,
+            "source": {
+                "document": "Ley 2101 de 2021 y Ley 2466 de 2025"
+            }
         },
         {
             "id": "labor_indemnity",
             "file": "catalogs/labor_indemnity.json",
             "description": "Días de salario de la indemnización por despido sin justa causa (CST art. 64, Ley 789 de 2002)",
-            "rows": 6
+            "rows": 6,
+            "source": {
+                "document": "Código Sustantivo del Trabajo (Ley 789 de 2002)",
+                "reference": "art. 64"
+            }
         },
         {
             "id": "labor_risk_activities",
             "file": "catalogs/labor_risk_activities.json",
             "description": "Tabla de clasificación de actividades económicas del Sistema General de Riesgos Laborales (Decreto 768 de 2022): código de 7 dígitos, clase de riesgo y CIIU",
-            "rows": 1104
+            "rows": 1104,
+            "source": {
+                "document": "Decreto 768 de 2022"
+            }
         },
         {
             "id": "pila_contributor_types",
             "file": "catalogs/pila_contributor_types.json",
             "description": "Tipos de cotizante de la PILA (Anexo Técnico 2 de la Resolución 2388 de 2016, registro tipo 2, campo 5)",
-            "rows": 51
+            "rows": 51,
+            "source": {
+                "document": "Resolución 2388 de 2016, Anexo Técnico 2",
+                "reference": "registro tipo 2, campo 5"
+            }
         },
         {
             "id": "pila_contributor_subtypes",
             "file": "catalogs/pila_contributor_subtypes.json",
             "description": "Subtipos de cotizante de la PILA (Anexo Técnico 2, registro tipo 2, campo 6)",
-            "rows": 11
+            "rows": 11,
+            "source": {
+                "document": "Resolución 2388 de 2016, Anexo Técnico 2",
+                "reference": "registro tipo 2, campo 6"
+            }
         },
         {
             "id": "pila_contributor_classes",
             "file": "catalogs/pila_contributor_classes.json",
             "description": "Clases de aportante de la PILA (Anexo Técnico 2, numeral 1.2.1)",
-            "rows": 5
+            "rows": 5,
+            "source": {
+                "document": "Resolución 2388 de 2016, Anexo Técnico 2",
+                "reference": "numeral 1.2.1"
+            }
         },
         {
             "id": "pila_contributor_kinds",
             "file": "catalogs/pila_contributor_kinds.json",
             "description": "Tipos de aportante de la PILA (Anexo Técnico 2, numeral 1.2.4)",
-            "rows": 17
+            "rows": 17,
+            "source": {
+                "document": "Resolución 2388 de 2016, Anexo Técnico 2",
+                "reference": "numeral 1.2.4"
+            }
         },
         {
             "id": "payroll_withholding_table",
             "file": "catalogs/payroll_withholding_table.json",
             "description": "Tabla de retención en la fuente sobre ingresos laborales, procedimiento 1 (art. 383 ET), en UVT",
-            "rows": 7
+            "rows": 7,
+            "source": {
+                "document": "Estatuto Tributario",
+                "reference": "art. 383, procedimiento 1"
+            }
         },
         {
             "id": "solidarity_fund_rates",
             "file": "catalogs/solidarity_fund_rates.json",
             "description": "Aporte al Fondo de Solidaridad Pensional según el ingreso base en salarios mínimos (Ley 797 de 2003)",
-            "rows": 6
+            "rows": 6,
+            "source": {
+                "document": "Ley 797 de 2003"
+            }
         },
         {
             "id": "payroll_contribution_rates",
@@ -312,19 +471,28 @@
             "id": "social_security_entities",
             "file": "catalogs/social_security_entities.json",
             "description": "Administradoras de la seguridad social y parafiscales por código PILA (UGPP, 2024): fondos de pensiones (AFP), riesgos laborales (ARL), cajas de compensación (CCF), EPS y el Fondo Nacional del Ahorro (FCE, por su NIT, sin código PILA). type = AFP, ARL, CCF, EPS o FCE; severance_name = nombre del fondo de cesantías en el archivo de cargue de cesantías de los operadores PILA; department_codes = departamentos donde opera cada caja (UGPP, 14 de enero de 2026)",
-            "rows": 88
+            "rows": 88,
+            "source": {
+                "document": "Códigos PILA de las administradoras (UGPP), con las cajas por departamento de la UGPP del 14 de enero de 2026"
+            }
         },
         {
             "id": "exogenous_formats",
             "file": "catalogs/exogenous_formats.json",
             "description": "Formatos de información exógena por versión y año gravable (Resolución 000227 de 2025, Título 3): 1001, 1003, 1005, 1006, 1007, 1008, 1009 y 2276. concept = formato, version, valid_from/valid_to = años gravables",
-            "rows": 11
+            "rows": 11,
+            "source": {
+                "document": "Resolución 000227 de 2025, Título 3"
+            }
         },
         {
             "id": "exogenous_concepts",
             "file": "catalogs/exogenous_concepts.json",
             "description": "Conceptos de los formatos de exógena 1001, 1003, 1007, 1008 y 1009 (Resolución 000227 de 2025). type = formato; valid_from/valid_to cuando un concepto aplica desde o hasta un año gravable",
-            "rows": 139
+            "rows": 139,
+            "source": {
+                "document": "Resolución 000227 de 2025, Título 3 y sus modificaciones (000233 y 000237 de 2025, 000033 de 2026)"
+            }
         },
         {
             "id": "exogenous_thresholds",
@@ -336,25 +504,38 @@
             "id": "exogenous_document_types",
             "file": "catalogs/exogenous_document_types.json",
             "description": "Tipos de documento del tercero en la exógena (art. 1.3.10.1): type = las tablas donde aplica (\"1,2\", o \"1\" para el 43)",
-            "rows": 11
+            "rows": 11,
+            "source": {
+                "document": "Resolución 000227 de 2025, Título 3",
+                "reference": "art. 1.3.10.1"
+            }
         },
         {
             "id": "exogenous_informant_entities",
             "file": "catalogs/exogenous_informant_entities.json",
             "description": "Entidad informante del formato 2276 (1 Informante general)",
-            "rows": 8
+            "rows": 8,
+            "source": {
+                "document": "Prevalidador Tributario Informantes (DIAN), formato 2276"
+            }
         },
         {
             "id": "banks",
             "file": "catalogs/banks.json",
             "description": "Bancos y entidades financieras donde una persona o empresa tiene cuenta, por su código de compensación CENIT (ACH) del Banco de la República: type = bank, financial_cooperative, financial_corporation, financing_company o sedpe; valid_from cuando empieza a operar en CENIT",
-            "rows": 41
+            "rows": 41,
+            "source": {
+                "document": "Tabla de códigos de compensación CENIT del Banco de la República del 3 de diciembre de 2026"
+            }
         },
         {
             "id": "tax_form_lines",
             "file": "catalogs/tax_form_lines.json",
             "description": "Casillas de los formularios de la DIAN: 350 (declaración mensual de retención en la fuente, 2026), 300 (declaración del impuesto sobre las ventas, 2026) y 220 (certificado de ingresos y retenciones por rentas de trabajo y de pensiones), con su tipo, sección, fórmula de los totales y vigencia",
-            "rows": 202
+            "rows": 202,
+            "source": {
+                "document": "Formularios 350 y 300 de la DIAN (2026) y 220 con sus instructivos; el 300 según la Resolución 000019 de 2020"
+            }
         }
     ]
 }
