@@ -7,11 +7,10 @@ values set by Colombian law that
 change on the same yearly cadence (UVT, income tax rate, withholding concepts, ARL
 rates, SMMLV) — as plain JSON files, versioned with git tags.
 
-This repository is **data only**. There is no business logic, no framework
-dependency, and no opinion about how you consume it — it's meant to be a single,
-versioned source of truth that any application (in any language) can pull from,
-instead of every project maintaining its own copy of the same reference data and
-letting those copies drift apart over time.
+This repository is **data only**: JSON files embedded in a Go package that adds typed lookups.
+There is no business logic and no framework dependency. It is the single, versioned source of
+those tables for `cofacture` and the systems built on it, instead of each one keeping its own
+copy and letting the copies drift apart.
 
 ---
 
@@ -102,53 +101,26 @@ avoids introducing translation errors into regulatory reference data.
 
 ## How to use it
 
-No installation and no server to run for the JSON itself. Three common patterns, pick
-whichever fits:
-
-### 1. Go
-
 ```bash
-go get github.com/movaltech/dian-catalogs
+go get github.com/movaltech/dian-catalogs/v2
 ```
 
 ```go
-import "github.com/movaltech/dian-catalogs"
+import catalogs "github.com/movaltech/dian-catalogs/v2"
 
 entry, ok := catalogs.Get(catalogs.Departments, "05") // {Code: "05", Name: "Antioquia", ...}
 catalogs.IsValid(catalogs.DianTaxTypes, "01")          // true
 catalogs.IsValidMunicipality("05001", "05")            // true — Medellín belongs to Antioquia
+src, _ := catalogs.CatalogSource(catalogs.UnitMeasures) // {Document: "Anexo Técnico de Factura Electrónica de Venta V1.9, …", Reference: "tabla 13.3.6"}
+version, _ := catalogs.Version()                        // "2.18.0"
 ```
 
-This is a thin binding, not a fork: `//go:embed` pulls in the same `catalogs/*.json` and
-`index.json` published for every other language, and one generic loader (driven by
-`index.json`) replaces what would otherwise be a hand-written struct and parser per catalog
-in every Go project that depends on this repo. Adding a catalog to `index.json` needs no Go
-code change. See [`catalogs.go`](catalogs.go) for the full API (`Get`, `IsValid`,
-`IsValidMunicipality`, `All`, `CatalogIDs`).
+`//go:embed` pulls in `catalogs/*.json` and `index.json`, and one generic loader, driven by
+`index.json`, reads each catalog the first time it is used. Adding a catalog to `index.json`
+needs no Go code change. See [`catalogs.go`](catalogs.go) for the full API (`Get`, `IsValid`,
+`IsValidMunicipality`, `All`, `On`, `CatalogIDs`, `CatalogSource`, `Version`…).
 
-### 2. On demand, via a CDN
-
-GitHub plus a CDN such as [jsDelivr](https://www.jsdelivr.com/?docs=gh) serves any
-file in a public repo as a plain HTTP endpoint, cached, with the version pinned
-directly in the URL:
-
-```
-https://cdn.jsdelivr.net/gh/movaltech/dian-catalogs@v1.0.0/catalogs/departments.json
-```
-
-Fetch it with whatever HTTP client your language provides, decode the JSON, and
-cache the result yourself (in memory, Redis, or wherever makes sense) — there's no
-need to request it on every operation.
-
-### 3. One-time download at deploy/seed time
-
-Fetch the JSON once, when you deploy or seed your own database, and store it
-locally from then on — the same shape as loading data from a local file, except the
-source lives in one place instead of being copied by hand into every project that
-needs it.
-
-Either way, always pin an exact version (a tag, e.g. `@v1.0.0`) rather than tracking
-a branch — see [Versioning](#versioning) below for why.
+Pin an exact version in `go.mod` and upgrade deliberately (see [Versioning](#versioning)).
 
 ---
 
@@ -178,6 +150,8 @@ DIAN/DANE source.** Some entries include a note in their `description` when a va
 was added from a secondary source and hasn't yet been cross-checked against the
 primary document — treat those as provisional until verified.
 
+Each catalog's source is recorded in `index.json` (`source`, and `CatalogSource` in Go).
+
 If you find outdated or incorrect data, please open an issue or a pull request with
 a reference to the official source.
 
@@ -191,26 +165,14 @@ go test ./...
 
 Cross-checks every catalog declared in `index.json` against its embedded file — same ID,
 same file path, same row count — so a JSON file added or edited without updating
-`index.json` (or vice versa) fails the build instead of silently drifting, plus targeted
-cases for `Get`/`IsValid`/`IsValidMunicipality`.
-
----
-
-## Regenerating from CSV
-
-[`scripts/csv_to_json.php`](scripts/csv_to_json.php) is the tool (plain PHP, no
-dependencies) used to produce `catalogs/*.json` from source CSV files. It isn't part
-of the published data itself — it's only needed when regenerating a catalog after a
-source changes:
-
-```bash
-php scripts/csv_to_json.php --source=<folder with .csv files> --dest=catalogs
-```
+`index.json` (or vice versa) fails the build instead of silently drifting; checks that
+`index.json`'s version is the CHANGELOG's latest release; plus targeted cases for each
+catalog and for concurrent first use (run `go test -race ./...` where cgo is available).
 
 ---
 
 ## License
 
-[MIT](LICENSE) for the contents of this repository (structure, scripts). The
+[MIT](LICENSE) for the contents of this repository (structure, code). The
 cataloged data itself originates from public sources of the Colombian government
 (DIAN, DANE) and public international standards (UN/ECE, ISO).
