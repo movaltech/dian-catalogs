@@ -1,6 +1,6 @@
 {
-    "version": "2.18.1",
-    "updated": "2026-12-19",
+    "version": "2.19.0",
+    "updated": "2026-12-25",
     "catalogs": [
         {
             "id": "countries",
@@ -156,9 +156,9 @@
             "id": "smmlv",
             "file": "catalogs/smmlv.json",
             "description": "Salario Mínimo Mensual Legal Vigente en Colombia por año, en pesos colombianos. code = año",
-            "rows": 8,
+            "rows": 9,
             "source": {
-                "document": "Decreto del salario mínimo de cada año (2026: Decreto 1469 de 2025 y Decreto 0159 de 2026)"
+                "document": "Decreto del salario mínimo de cada año (2027: Decreto 1985 de 2026)"
             }
         },
         {
@@ -225,10 +225,10 @@
             "id": "tax_rates",
             "file": "catalogs/tax_rates.json",
             "description": "Tarifas porcentuales válidas de cbc:Percent por tributo (tabla 13.3.11) para IVA (01), INC (04), ReteIVA (05) y ReteRenta (06). code = {tributo}-{tarifa con 2 decimales}, p. ej. 01-19.00",
-            "rows": 24,
+            "rows": 26,
             "source": {
-                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9",
-                "reference": "tabla 13.3.11"
+                "document": "Anexo Técnico de Factura Electrónica de Venta V1.9; las tarifas de INC del 10% y el 18%, Ley 2646 de 2026",
+                "reference": "tabla 13.3.11; arts. 512-3, 512-4, 512-7 y 512-20 ET"
             }
         },
         {
@@ -273,7 +273,7 @@
             "id": "transport_allowance",
             "file": "catalogs/transport_allowance.json",
             "description": "Auxilio de transporte por año, en centavos de peso, para quien devenga hasta dos salarios mínimos",
-            "rows": 8,
+            "rows": 9,
             "source": {
                 "document": "Decreto del auxilio de transporte de cada año (citado en cada fila)"
             }

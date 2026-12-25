@@ -5,6 +5,18 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.19.0] - 2026-12-25
+
+### Added
+
+- `smmlv` 2027: $1.927.746 (Decreto 1985 de 2026).
+- `transport_allowance` 2027: $294.254 (Decreto 1986 de 2026).
+- `tax_rates` `04-10.00` and `04-18.00`, the INC rates of the Ley 2646 de 2026 from 1 January
+  2027: 10% for restaurants, cafeterias and bars (art. 512-7 ET, until now 8%) and the goods of
+  art. 512-3 ET, and 18% for the goods of art. 512-4 ET and art. 512-20 ET (until now 16%). They
+  are not yet in table 13.3.11 of the annex; `04-8.00` and `04-16.00` stay for the documents
+  before 2027.
+
 ## [2.18.1] - 2026-12-19
 
 ### Fixed

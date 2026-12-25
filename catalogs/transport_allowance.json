@@ -54,5 +54,12 @@
         "description": "Auxilio de transporte mensual del año 2026, en pesos colombianos (Decreto 1470 de 2025; Decreto 0159 de 2026, transitorio, lo mantiene). Se paga a quien devenga hasta dos salarios mínimos (Ley 15 de 1959).",
         "year": 2026,
         "value_cents": 24909500
+    },
+    {
+        "code": "2027",
+        "name": "Auxilio de transporte 2027",
+        "description": "Auxilio de transporte mensual del año 2027, en pesos colombianos (Decreto 1986 de 2026). Se paga a quien devenga hasta dos salarios mínimos (Ley 15 de 1959).",
+        "year": 2027,
+        "value_cents": 29425400
     }
 ]

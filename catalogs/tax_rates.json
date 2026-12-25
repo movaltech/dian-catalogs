@@ -35,9 +35,19 @@
         "description": "Tabla 13.3.11 del Anexo Técnico FE V1.9 (Caja de Herramientas 2026), cbc:Percent del tributo 04. Conceptos: Tarifa general"
     },
     {
+        "code": "04-10.00",
+        "name": "INC 10.00%",
+        "description": "Ley 2646 de 2026, desde el 1 de enero de 2027: restaurantes, cafeterías y bares (art. 512-7 ET, antes 8%) y los bienes del art. 512-3 ET. Aún no está en la tabla 13.3.11 del Anexo Técnico FE V1.9. Conceptos: Tarifa general"
+    },
+    {
         "code": "04-16.00",
         "name": "INC 16.00%",
         "description": "Tabla 13.3.11 del Anexo Técnico FE V1.9 (Caja de Herramientas 2026), cbc:Percent del tributo 04. Conceptos: Tarifa especial"
+    },
+    {
+        "code": "04-18.00",
+        "name": "INC 18.00%",
+        "description": "Ley 2646 de 2026, desde el 1 de enero de 2027: los bienes del art. 512-4 ET (antes 16%) y el art. 512-20 ET (antes 16%). Aún no está en la tabla 13.3.11 del Anexo Técnico FE V1.9. Conceptos: Tarifa especial"
     },
     {
         "code": "05-15.00",
