@@ -2,11 +2,12 @@
     {
         "code": "health-employee",
         "name": "Salud a cargo del trabajador",
-        "description": "Salud a cargo del trabajador: 4% del ingreso base de cotización.",
+        "description": "Salud a cargo del trabajador: 4% del ingreso base de cotización. Hasta 2026; desde 2027 va por la escala de payroll_health_employee_rates (Ley 2646 de 2026).",
         "concept": "health",
         "payee": "employee",
         "rate_bp": 400,
-        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 1122 de 2007 art. 10"
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 1122 de 2007 art. 10",
+        "valid_to": "2026-12-31"
     },
     {
         "code": "health-employer",

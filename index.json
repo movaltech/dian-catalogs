@@ -1,6 +1,6 @@
 {
-    "version": "2.19.0",
-    "updated": "2026-12-25",
+    "version": "2.20.0",
+    "updated": "2026-12-26",
     "catalogs": [
         {
             "id": "countries",
@@ -439,11 +439,11 @@
         {
             "id": "payroll_withholding_table",
             "file": "catalogs/payroll_withholding_table.json",
-            "description": "Tabla de retención en la fuente sobre ingresos laborales, procedimiento 1 (art. 383 ET), en UVT",
-            "rows": 7,
+            "description": "Tabla de retención en la fuente sobre ingresos laborales, procedimiento 1 (art. 383 ET), en UVT, por periodo: la de la Ley 2010 de 2019 hasta 2026 y la de la Ley 2646 de 2026 desde 2027",
+            "rows": 15,
             "source": {
                 "document": "Estatuto Tributario",
-                "reference": "art. 383, procedimiento 1"
+                "reference": "art. 383, procedimiento 1 (Ley 2646 de 2026 art. 53)"
             }
         },
         {
@@ -462,10 +462,34 @@
             "rows": 7
         },
         {
+            "id": "payroll_health_employee_rates",
+            "file": "catalogs/payroll_health_employee_rates.json",
+            "description": "Cotización a salud a cargo del trabajador según su ingreso base en salarios mínimos: 4% hasta 2026; desde 2027 del 4% al 6,5% (Ley 2646 de 2026)",
+            "rows": 6,
+            "source": {
+                "document": "Ley 100 de 1993",
+                "reference": "art. 204 (Ley 2646 de 2026 art. 25)"
+            }
+        },
+        {
+            "id": "payroll_exemption",
+            "file": "catalogs/payroll_exemption.json",
+            "description": "Exoneración de la salud del empleador, el ICBF y el SENA: menos de 10 salarios mínimos hasta 2026; desde 2027 hasta 3, y por encima tarifas marginales sobre el exceso (Ley 2646 de 2026)",
+            "rows": 5,
+            "source": {
+                "document": "Estatuto Tributario",
+                "reference": "art. 114-1 (Ley 2646 de 2026 art. 23)"
+            }
+        },
+        {
             "id": "payroll_withholding_limits",
             "file": "catalogs/payroll_withholding_limits.json",
-            "description": "Límites de la depuración de la retención sobre ingresos laborales: renta exenta del 25% (hasta 790 UVT al año) y el 40% de rentas exentas y deducciones (hasta 1.340 UVT al año)",
-            "rows": 2
+            "description": "Límites de la depuración de la retención sobre ingresos laborales: renta exenta del 25% (790 UVT al año hasta 2026, 630 desde 2027) y el 40% de rentas exentas y deducciones (1.340 UVT hasta 2026, 1.180 desde 2027)",
+            "rows": 4,
+            "source": {
+                "document": "Estatuto Tributario",
+                "reference": "arts. 206 num. 10 y 336 num. 3 (Ley 2646 de 2026 arts. 47 y 51)"
+            }
         },
         {
             "id": "social_security_entities",

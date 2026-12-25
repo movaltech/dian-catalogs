@@ -1,0 +1,58 @@
+[
+    {
+        "code": "01",
+        "name": "Salud del trabajador 4%",
+        "description": "Cotización a salud a cargo del trabajador, sobre todo ingreso base de cotización, hasta 2026.",
+        "rate_bp": 400,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 1122 de 2007 art. 10",
+        "valid_to": "2026-12-31"
+    },
+    {
+        "code": "01-2027-01-01",
+        "name": "Salud del trabajador 4%",
+        "description": "Cotización a salud a cargo del trabajador cuando su ingreso base de cotización va hasta 3 salarios mínimos.",
+        "rate_bp": 400,
+        "to_smmlv": 3,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 2646 de 2026 art. 25",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "02-2027-01-01",
+        "name": "Salud del trabajador 4,5%",
+        "description": "Cotización a salud a cargo del trabajador cuando su ingreso base de cotización es de más de 3 hasta 4 salarios mínimos.",
+        "rate_bp": 450,
+        "from_smmlv": 3,
+        "to_smmlv": 4,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 2646 de 2026 art. 25",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "03-2027-01-01",
+        "name": "Salud del trabajador 5,5%",
+        "description": "Cotización a salud a cargo del trabajador cuando su ingreso base de cotización es de más de 4 hasta 10 salarios mínimos.",
+        "rate_bp": 550,
+        "from_smmlv": 4,
+        "to_smmlv": 10,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 2646 de 2026 art. 25",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "04-2027-01-01",
+        "name": "Salud del trabajador 6%",
+        "description": "Cotización a salud a cargo del trabajador cuando su ingreso base de cotización es de más de 10 hasta 20 salarios mínimos.",
+        "rate_bp": 600,
+        "from_smmlv": 10,
+        "to_smmlv": 20,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 2646 de 2026 art. 25",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "05-2027-01-01",
+        "name": "Salud del trabajador 6,5%",
+        "description": "Cotización a salud a cargo del trabajador cuando su ingreso base de cotización es de más de 20 salarios mínimos (hasta el tope de 25).",
+        "rate_bp": 650,
+        "from_smmlv": 20,
+        "source": "Ley 100 de 1993 art. 204, modificado por la Ley 2646 de 2026 art. 25",
+        "valid_from": "2027-01-01"
+    }
+]

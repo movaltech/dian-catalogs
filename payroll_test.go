@@ -39,8 +39,10 @@ func TestPayrollTablesMatchAnnex(t *testing.T) {
 // row in force on every day from 2023 to 2028.
 func TestPeriodsInForce(t *testing.T) {
 	concepts := map[string][]string{
-		OvertimeRates: {"1", "2", "3", "4", "5", "6", "7"},
-		WorkingTime:   {"weekly_hours", "night_start", "night_end"},
+		OvertimeRates:            {"1", "2", "3", "4", "5", "6", "7"},
+		WorkingTime:              {"weekly_hours", "night_start", "night_end"},
+		PayrollWithholdingLimits: {"exempt_income", "total_relief"},
+		PayrollExemption:         {"threshold"},
 		LaborIndemnity: {"threshold_smmlv", "indefinite_low_first_year", "indefinite_low_each_year",
 			"indefinite_high_first_year", "indefinite_high_each_year", "work_minimum_days"},
 	}
@@ -100,20 +102,35 @@ func TestOvertimeRatesFollowLey2466(t *testing.T) {
 	}
 }
 
-// TestRangesAreContiguous checks that the withholding table and the solidarity fund scales
-// leave no gap: each range starts where the one before ends, and only the last is open.
+// TestRangesAreContiguous checks that the withholding tables, the solidarity fund scales and
+// the employee's health scales leave no gap: each range starts where the one before ends, and
+// only the last is open.
 func TestRangesAreContiguous(t *testing.T) {
-	w := All(PayrollWithholdingTable)
-	for i, e := range w {
-		if i > 0 && e.FromUVT != w[i-1].ToUVT {
-			t.Errorf("withholding range %s starts at %d, the one before ends at %d", e.Code, e.FromUVT, w[i-1].ToUVT)
+	for date, ranges := range map[string]int{"2026-06-01": 7, "2027-06-01": 8} {
+		w := On(PayrollWithholdingTable, date)
+		if len(w) != ranges {
+			t.Errorf("withholding table on %s: %d ranges, want %d", date, len(w), ranges)
 		}
-		if (e.ToUVT == 0) != (i == len(w)-1) {
-			t.Errorf("withholding range %s: only the last is open", e.Code)
+		for i, e := range w {
+			if i > 0 && e.FromUVT != w[i-1].ToUVT {
+				t.Errorf("withholding range %s starts at %d, the one before ends at %d", e.Code, e.FromUVT, w[i-1].ToUVT)
+			}
+			if (e.ToUVT == 0) != (i == len(w)-1) {
+				t.Errorf("withholding range %s: only the last is open", e.Code)
+			}
 		}
-	}
-	if w[0].FromUVT != 0 || w[0].RateBp != 0 || w[len(w)-1].RateBp != 3900 {
-		t.Errorf("withholding table ends = %+v, %+v", w[0], w[len(w)-1])
+		if w[0].FromUVT != 0 || w[0].RateBp != 0 || w[len(w)-1].RateBp != 3900 {
+			t.Errorf("withholding table on %s ends = %+v, %+v", date, w[0], w[len(w)-1])
+		}
+		h := On(PayrollHealthEmployeeRates, date)
+		for i, e := range h {
+			if i > 0 && e.FromSMMLV != h[i-1].ToSMMLV {
+				t.Errorf("health range %s starts at %d, the one before ends at %d", e.Code, e.FromSMMLV, h[i-1].ToSMMLV)
+			}
+		}
+		if len(h) == 0 || h[0].FromSMMLV != 0 || h[0].RateBp != 400 || h[len(h)-1].ToSMMLV != 0 {
+			t.Errorf("health scale on %s = %+v", date, h)
+		}
 	}
 	f := All(SolidarityFundRates)
 	for i, e := range f {
@@ -138,11 +155,61 @@ func TestPayrollValues2026(t *testing.T) {
 }
 
 func TestPayrollWithholdingLimits(t *testing.T) {
-	if e, _ := Get(PayrollWithholdingLimits, "exempt_income"); e.RateBp != 2500 || e.CapUVT != 790 {
-		t.Errorf("exempt_income = %+v", e)
+	for _, c := range []struct {
+		date, concept string
+		bp, capUVT    int
+	}{
+		{"2026-12-31", "exempt_income", 2500, 790}, {"2026-12-31", "total_relief", 4000, 1340},
+		{"2027-01-01", "exempt_income", 2500, 630}, {"2027-01-01", "total_relief", 4000, 1180},
+	} {
+		var got []Entry
+		for _, e := range On(PayrollWithholdingLimits, c.date) {
+			if e.Concept == c.concept {
+				got = append(got, e)
+			}
+		}
+		if len(got) != 1 || got[0].RateBp != c.bp || got[0].CapUVT != c.capUVT {
+			t.Errorf("%s on %s = %+v, want %d bp up to %d UVT", c.concept, c.date, got, c.bp, c.capUVT)
+		}
 	}
-	if e, _ := Get(PayrollWithholdingLimits, "total_relief"); e.RateBp != 4000 || e.CapUVT != 1340 {
-		t.Errorf("total_relief = %+v", e)
+}
+
+// TestPayroll2027 keeps the payroll of the Ley 2646 de 2026: the 2027 withholding table, the
+// employee's health by base and the exemption up to 3 minimum wages with its marginal rates.
+func TestPayroll2027(t *testing.T) {
+	w := On(PayrollWithholdingTable, "2027-01-01")
+	if w[1].FromUVT != 65 || w[1].RateBp != 900 || w[2].PlusUVT != 3 || w[7].PlusUVT != 772 {
+		t.Errorf("withholding table 2027 = %+v", w)
+	}
+	if w := On(PayrollWithholdingTable, "2026-12-31"); w[1].FromUVT != 95 || w[1].RateBp != 1900 {
+		t.Errorf("withholding table 2026 = %+v", w)
+	}
+	var health []int
+	for _, e := range On(PayrollHealthEmployeeRates, "2027-03-01") {
+		health = append(health, e.RateBp)
+	}
+	if fmt.Sprint(health) != "[400 450 550 600 650]" {
+		t.Errorf("health scale 2027 = %v", health)
+	}
+	if h := On(PayrollHealthEmployeeRates, "2026-03-01"); len(h) != 1 || h[0].RateBp != 400 {
+		t.Errorf("health 2026 = %+v", h)
+	}
+	exemption := func(date string) map[string]Entry {
+		m := map[string]Entry{}
+		for _, e := range On(PayrollExemption, date) {
+			m[e.Concept] = e
+		}
+		return m
+	}
+	if x := exemption("2026-12-31"); len(x) != 1 || x["threshold"].ToSMMLV != 10 || x["threshold"].Type != "under" {
+		t.Errorf("exemption 2026 = %+v", x)
+	}
+	x := exemption("2027-01-01")
+	if x["threshold"].ToSMMLV != 3 || x["threshold"].Type != "up_to" || x["health"].RateBp != 1500 || x["icbf"].RateBp != 500 || x["sena"].RateBp != 300 {
+		t.Errorf("exemption 2027 = %+v", x)
+	}
+	if _, ok := Get(PayrollContributionRates, "health-employee"); !ok {
+		t.Error("health-employee is gone; it stays for 2026")
 	}
 }
 

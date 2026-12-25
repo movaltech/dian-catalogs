@@ -184,6 +184,9 @@ const (
 	// PayrollWithholdingTable is the monthly withholding table on labor income of art. 383 of
 	// the Estatuto Tributario (procedure 1): for a taxable income above FromUVT and up to ToUVT
 	// (0 when open), the withholding is RateBp of the excess over FromUVT plus PlusUVT, in UVT.
+	// Each table has its period (ValidFrom, ValidTo): the Ley 2010 de 2019's until 2026, the Ley
+	// 2646 de 2026's from 2027, with codes "{range}-{valid_from}". On(PayrollWithholdingTable,
+	// date) returns the one in force.
 	PayrollWithholdingTable = "payroll_withholding_table"
 
 	// SolidarityFundRates are the employee's contribution to the Fondo de Solidaridad Pensional
@@ -194,13 +197,29 @@ const (
 	// PayrollContributionRates are the social security and parafiscal rates over the
 	// contribution base, keyed by "{concept}-{payee}": Concept "health", "pension",
 	// "family_fund", "icbf" or "sena", Payee "employee" or "employer", RateBp and Source.
-	// Exemptions (art. 114-1 ET) are the caller's rule. ARL is in ARLRates.
+	// The employee's health is here until 2026 (ValidTo) and in PayrollHealthEmployeeRates from
+	// 2027. The exemption of art. 114-1 ET is in PayrollExemption. ARL is in ARLRates.
 	PayrollContributionRates = "payroll_contribution_rates"
+
+	// PayrollHealthEmployeeRates is the employee's health contribution by contribution base:
+	// RateBp for a base above FromSMMLV and up to ToSMMLV minimum wages, both inclusive of the
+	// upper end (0 when open; the base itself stops at 25). Until 2026 it is one row of 4% for
+	// any base; from 2027 the scale of the Ley 2646 de 2026, 4% to 6,5%. Pick the rows of a date
+	// with On.
+	PayrollHealthEmployeeRates = "payroll_health_employee_rates"
+
+	// PayrollExemption is the exemption of the employer's health, ICBF and SENA of art. 114-1 ET,
+	// by period (pick with On). Concept "threshold": ToSMMLV minimum wages, and Type "under"
+	// (until 2026: exempt below it, all paid at or above it) or "up_to" (from 2027: exempt up to
+	// it; above it, only the excess of the base over it pays, at the marginal rates). Concepts
+	// "health", "icbf" and "sena", from 2027: those marginal rates (RateBp).
+	PayrollExemption = "payroll_exemption"
 
 	// PayrollWithholdingLimits are the limits of the reliefs of the withholding on labor income:
 	// "exempt_income", the 25% exempt income (RateBp) up to CapUVT a year (art. 206 num. 10 ET),
 	// and "total_relief", every deduction and exempt income together up to RateBp of the net
-	// income and CapUVT a year (art. 336 ET).
+	// income and CapUVT a year (art. 336 ET), by Concept and period: 790 and 1.340 UVT until
+	// 2026, 630 and 1.180 UVT from 2027 (Ley 2646 de 2026). Pick them with On.
 	PayrollWithholdingLimits = "payroll_withholding_limits"
 
 	// SocialSecurityEntities are the administrators of social security and the family funds by
@@ -335,7 +354,8 @@ type Entry struct {
 	Source        string `json:"source,omitempty"`
 
 	// FromUVT, ToUVT and PlusUVT are set only by PayrollWithholdingTable, FromSMMLV and ToSMMLV
-	// only by SolidarityFundRates (see their doc comments). A To of 0 means the range is open.
+	// only by SolidarityFundRates, PayrollHealthEmployeeRates and PayrollExemption (see their
+	// doc comments). A To of 0 means the range is open.
 	FromUVT   int `json:"from_uvt,omitempty"`
 	ToUVT     int `json:"to_uvt,omitempty"`
 	PlusUVT   int `json:"plus_uvt,omitempty"`

@@ -51,8 +51,11 @@ The payroll catalogs follow the electronic payroll annex V1.0 (tables 5.5.1 to 5
 `transport_allowance` keys by year; `overtime_rates` and `working_time` key by concept plus
 `"-{valid_from}"` for each period, since Ley 2466 de 2025 raises the Sunday surcharge every
 July and Ley 2101 de 2021 shortens the week (in Go, `On(OvertimeRates, date)`);
-`payroll_withholding_table` (art. 383 ET, in UVT), `solidarity_fund_rates` (in minimum wages)
-and `payroll_contribution_rates` (`"{concept}-{payee}"`) carry the rates over the base.
+`payroll_withholding_table` (art. 383 ET, in UVT), `solidarity_fund_rates` (in minimum wages),
+`payroll_contribution_rates` (`"{concept}-{payee}"`) and `payroll_health_employee_rates` (the
+employee's health by base in minimum wages) carry the rates over the base, and
+`payroll_exemption` the exemption of art. 114-1 ET; the withholding table, the employee's
+health and the exemption change on 1 January 2027 (Ley 2646 de 2026), so pick them with `On`.
 `labor_risk_activities` keys by the 7-digit code of Decreto 768 de 2022 (risk class, CIIU and
 subactivity) and says the risk class (`risk_class`) and the CIIU (`concept`) of each. The PILA's
 tables of Anexo Técnico 2 of Resolución 2388 de 2016 are `pila_contributor_types`,
@@ -60,8 +63,8 @@ tables of Anexo Técnico 2 of Resolución 2388 de 2016 are `pila_contributor_typ
 `labor_indemnity` keys by concept: the days of salary of the indemnity of CST art. 64 for a
 contract ended without just cause (`days`), and the minimum wages that split its two tables.
 `overtime_types` keeps the annex's Porcentaje, which DIAN requires in the XML (rule NIE077),
-while `overtime_rates` is what is paid. `payroll_withholding_limits` keys by `exempt_income` and
-`total_relief`, the limits of the withholding's reliefs.
+while `overtime_rates` is what is paid. `payroll_withholding_limits` carries `exempt_income` and
+`total_relief`, the limits of the withholding's reliefs, by concept and period.
 `social_security_entities` keys by PILA code (`"EPS037"`, `"14-23"`), with `type` AFP,
 ARL, CCF or EPS; each family fund carries `department_codes`, the departments it operates in
 (in Go, `FamilyFundsIn("76")`). The Fondo Nacional del Ahorro, which has no PILA code, keys by
@@ -112,7 +115,7 @@ entry, ok := catalogs.Get(catalogs.Departments, "05") // {Code: "05", Name: "Ant
 catalogs.IsValid(catalogs.DianTaxTypes, "01")          // true
 catalogs.IsValidMunicipality("05001", "05")            // true — Medellín belongs to Antioquia
 src, _ := catalogs.CatalogSource(catalogs.UnitMeasures) // {Document: "Anexo Técnico de Factura Electrónica de Venta V1.9, …", Reference: "tabla 13.3.6"}
-version, _ := catalogs.Version()                        // "2.19.0"
+version, _ := catalogs.Version()                        // "2.20.0"
 ```
 
 `//go:embed` pulls in `catalogs/*.json` and `index.json`, and one generic loader, driven by
