@@ -233,7 +233,7 @@ func TestAllSortedByCode(t *testing.T) {
 // TestNoteConceptsMatchDianTables locks in the codes of DIAN tables 13.2.4 and 13.2.5 and
 // two names whose accents DIAN validates literally.
 func TestNoteConceptsMatchDianTables(t *testing.T) {
-	for catalog, n := range map[string]int{CreditNoteConcepts: 6, DebitNoteConcepts: 4, AdjustmentNoteConcepts: 5, EquivalentDocumentNoteConcepts: 5, AllowanceChargeCodes: 4, TaxRates: 24} {
+	for catalog, n := range map[string]int{CreditNoteConcepts: 6, DebitNoteConcepts: 4, AdjustmentNoteConcepts: 5, EquivalentDocumentNoteConcepts: 5, AllowanceChargeCodes: 4, TaxRates: 26} {
 		if got := len(All(catalog)); got != n {
 			t.Errorf("%s has %d entries, want %d", catalog, got, n)
 		}
@@ -457,5 +457,21 @@ func TestBanks(t *testing.T) {
 	}
 	if len(On(Banks, "2026-12-04")) != 40 || len(On(Banks, "2027-01-06")) != 41 {
 		t.Error("Nu Colombia starts on 6 January 2027")
+	}
+}
+
+// TestValues2027 keeps the values decreed for 2027: the minimum wage (Decreto 1985 de 2026), the
+// transport allowance (Decreto 1986 de 2026) and the INC rates of the Ley 2646 de 2026.
+func TestValues2027(t *testing.T) {
+	if e, ok := Get(SMMLV, "2027"); !ok || e.Year != 2027 || e.ValueCents != 192774600 {
+		t.Errorf("smmlv 2027 = %+v, %v; want 192774600 cents", e, ok)
+	}
+	if e, ok := Get(TransportAllowance, "2027"); !ok || e.Year != 2027 || e.ValueCents != 29425400 {
+		t.Errorf("transport_allowance 2027 = %+v, %v; want 29425400 cents", e, ok)
+	}
+	for _, code := range []string{"04-8.00", "04-10.00", "04-16.00", "04-18.00"} {
+		if !IsValid(TaxRates, code) {
+			t.Errorf("tax_rates lacks %s", code)
+		}
 	}
 }

@@ -112,7 +112,7 @@ entry, ok := catalogs.Get(catalogs.Departments, "05") // {Code: "05", Name: "Ant
 catalogs.IsValid(catalogs.DianTaxTypes, "01")          // true
 catalogs.IsValidMunicipality("05001", "05")            // true — Medellín belongs to Antioquia
 src, _ := catalogs.CatalogSource(catalogs.UnitMeasures) // {Document: "Anexo Técnico de Factura Electrónica de Venta V1.9, …", Reference: "tabla 13.3.6"}
-version, _ := catalogs.Version()                        // "2.18.0"
+version, _ := catalogs.Version()                        // "2.19.0"
 ```
 
 `//go:embed` pulls in `catalogs/*.json` and `index.json`, and one generic loader, driven by
