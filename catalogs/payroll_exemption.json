@@ -1,0 +1,49 @@
+[
+    {
+        "code": "threshold",
+        "name": "Tope de la exoneración",
+        "description": "La empresa exonerada no paga la salud del empleador, el ICBF ni el SENA de quien devenga menos de 10 salarios mínimos; de quien devenga 10 o más los paga completos.",
+        "type": "under",
+        "concept": "threshold",
+        "to_smmlv": 10,
+        "source": "Estatuto Tributario art. 114-1, modificado por la Ley 1943 de 2018 y la Ley 2277 de 2022",
+        "valid_to": "2026-12-31"
+    },
+    {
+        "code": "threshold-2027-01-01",
+        "name": "Tope de la exoneración",
+        "description": "La empresa exonerada no paga la salud del empleador, el ICBF ni el SENA de quien devenga hasta 3 salarios mínimos; de quien devenga más, los paga solo sobre el exceso de su base sobre 3 salarios mínimos, a las tarifas marginales.",
+        "type": "up_to",
+        "concept": "threshold",
+        "to_smmlv": 3,
+        "source": "Estatuto Tributario art. 114-1, modificado por la Ley 2646 de 2026 art. 23",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "health-2027-01-01",
+        "name": "Salud del empleador sobre el exceso",
+        "description": "Tarifa marginal de la salud a cargo de la empresa exonerada sobre el exceso de la base de cotización sobre 3 salarios mínimos.",
+        "concept": "health",
+        "rate_bp": 1500,
+        "source": "Estatuto Tributario art. 114-1 lit. a), modificado por la Ley 2646 de 2026 art. 23",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "icbf-2027-01-01",
+        "name": "ICBF sobre el exceso",
+        "description": "Tarifa marginal del ICBF a cargo de la empresa exonerada sobre el exceso de la base de liquidación sobre 3 salarios mínimos.",
+        "concept": "icbf",
+        "rate_bp": 500,
+        "source": "Estatuto Tributario art. 114-1 lit. b), modificado por la Ley 2646 de 2026 art. 23",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "sena-2027-01-01",
+        "name": "SENA sobre el exceso",
+        "description": "Tarifa marginal del SENA a cargo de la empresa exonerada sobre el exceso de la base de liquidación sobre 3 salarios mínimos.",
+        "concept": "sena",
+        "rate_bp": 300,
+        "source": "Estatuto Tributario art. 114-1 lit. c), modificado por la Ley 2646 de 2026 art. 23",
+        "valid_from": "2027-01-01"
+    }
+]

@@ -5,6 +5,29 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.20.0] - 2026-12-26
+
+### Added
+
+- `payroll_health_employee_rates`: the employee's health contribution by contribution base. 4%
+  for any base until 2026; from 1 January 2027 the scale of the Ley 2646 de 2026 (art. 25, Ley
+  100 art. 204): 4% up to 3 minimum wages, 4,5% above 3 up to 4, 5,5% up to 10, 6% up to 20 and
+  6,5% above 20.
+- `payroll_exemption`: the exemption of the employer's health, ICBF and SENA (art. 114-1 ET).
+  Until 2026, below 10 minimum wages, all or nothing (`type` "under"); from 2027, up to 3 minimum
+  wages (`type` "up_to"), and above them only the excess of the base over 3 pays, at the
+  marginal rates of health 15%, ICBF 5% and SENA 3% (Ley 2646 de 2026 art. 23).
+
+### Changed
+
+- `payroll_withholding_table`, `payroll_withholding_limits` and the employee's health of
+  `payroll_contribution_rates` are kept by period (`valid_from`, `valid_to`; pick them with
+  `On`). The current rows end on 31 December 2026; from 1 January 2027 the Ley 2646 de 2026's:
+  the art. 383 table from 65 UVT (0%, 9%, 19%, 28%, 33%, 35%, 37% and 39%; art. 53), the 25%
+  exempt income up to 630 UVT a year (art. 47) and the 40% limit up to 1.180 UVT (art. 51). The
+  limits carry their `concept`; the 2027 rows' codes end in "-2027-01-01". `health-employee`
+  stays, with its period, for the payrolls up to 2026.
+
 ## [2.19.0] - 2026-12-25
 
 ### Added

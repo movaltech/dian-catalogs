@@ -5,7 +5,9 @@
         "description": "El 25% del ingreso laboral neto, después de las deducciones y de las demás rentas exentas, es renta exenta, hasta 790 UVT al año.",
         "rate_bp": 2500,
         "cap_uvt": 790,
-        "source": "Estatuto Tributario art. 206 num. 10, modificado por la Ley 2277 de 2022"
+        "source": "Estatuto Tributario art. 206 num. 10, modificado por la Ley 2277 de 2022",
+        "concept": "exempt_income",
+        "valid_to": "2026-12-31"
     },
     {
         "code": "total_relief",
@@ -13,6 +15,28 @@
         "description": "Las deducciones y las rentas exentas, juntas, no pueden pasar del 40% del ingreso neto ni de 1.340 UVT al año.",
         "rate_bp": 4000,
         "cap_uvt": 1340,
-        "source": "Estatuto Tributario art. 336 num. 3, modificado por la Ley 2277 de 2022"
+        "source": "Estatuto Tributario art. 336 num. 3, modificado por la Ley 2277 de 2022",
+        "concept": "total_relief",
+        "valid_to": "2026-12-31"
+    },
+    {
+        "code": "exempt_income-2027-01-01",
+        "name": "Renta exenta del 25% de los pagos laborales",
+        "description": "El 25% del ingreso laboral neto, después de las deducciones y de las demás rentas exentas, es renta exenta, hasta 630 UVT al año.",
+        "rate_bp": 2500,
+        "cap_uvt": 630,
+        "source": "Estatuto Tributario art. 206 num. 10, modificado por la Ley 2646 de 2026 art. 47",
+        "concept": "exempt_income",
+        "valid_from": "2027-01-01"
+    },
+    {
+        "code": "total_relief-2027-01-01",
+        "name": "Límite de las rentas exentas y deducciones",
+        "description": "Las deducciones y las rentas exentas, juntas, no pueden pasar del 40% del ingreso neto ni de 1.180 UVT al año.",
+        "rate_bp": 4000,
+        "cap_uvt": 1180,
+        "source": "Estatuto Tributario art. 336 num. 3, modificado por la Ley 2646 de 2026 art. 51",
+        "concept": "total_relief",
+        "valid_from": "2027-01-01"
     }
 ]
