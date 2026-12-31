@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.21.0] - 2026-12-31
+
+### Added
+
+- `uvt`: the UVT of 2027, $55.673 (Resolución DIAN 000045 del 23 de diciembre de 2026).
+- `arl_rates`: the rates of 2027, the same as 2026's: Decreto 1772 de 1994 (art. 13) fixes them
+  and no rule changed them for 2027.
+
 ## [2.20.0] - 2026-12-26
 
 ### Added

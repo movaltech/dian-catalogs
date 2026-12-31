@@ -47,5 +47,12 @@
         "description": "Unidad de Valor Tributario vigente para el año gravable 2026, en pesos colombianos (Resolución DIAN 000238 de 2025).",
         "year": 2026,
         "value_cents": 5237400
+    },
+    {
+        "code": "2027",
+        "name": "UVT 2027",
+        "description": "Unidad de Valor Tributario vigente para el año gravable 2027, en pesos colombianos (Resolución DIAN 000045 de 2026).",
+        "year": 2027,
+        "value_cents": 5567300
     }
 ]

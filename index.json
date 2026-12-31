@@ -1,6 +1,6 @@
 {
-    "version": "2.20.0",
-    "updated": "2026-12-26",
+    "version": "2.21.0",
+    "updated": "2026-12-31",
     "catalogs": [
         {
             "id": "countries",
@@ -135,9 +135,9 @@
             "id": "uvt",
             "file": "catalogs/uvt.json",
             "description": "Unidad de Valor Tributario por año gravable, en pesos colombianos. code = año",
-            "rows": 7,
+            "rows": 8,
             "source": {
-                "document": "Resolución DIAN de cada año (2026: Resolución 000238 de 2025)"
+                "document": "Resolución DIAN de cada año (2026: Resolución 000238 de 2025; 2027: Resolución 000045 de 2026)"
             }
         },
         {
@@ -150,7 +150,7 @@
             "id": "arl_rates",
             "file": "catalogs/arl_rates.json",
             "description": "Tarifas de cotización a riesgos laborales (ARL) por clase de riesgo y año. code = {año}-{clase}",
-            "rows": 15
+            "rows": 20
         },
         {
             "id": "smmlv",
