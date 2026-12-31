@@ -103,6 +103,22 @@ func TestUVT2026(t *testing.T) {
 	}
 }
 
+func TestUVT2027(t *testing.T) {
+	entry, ok := Get(UVT, "2027")
+	if !ok || entry.Year != 2027 || entry.ValueCents != 5567300 {
+		t.Fatalf("uvt 2027 = %+v, %v; want 5567300 cents (Resolución DIAN 000045 de 2026)", entry, ok)
+	}
+}
+
+func TestARL2027(t *testing.T) {
+	for class, bp := range map[string]int{"I": 52, "V": 696} {
+		entry, ok := Get(ARLRates, "2027-"+class)
+		if !ok || entry.Year != 2027 || entry.RateBp != bp {
+			t.Fatalf("arl 2027-%s = %+v, %v; want %d bp", class, entry, ok, bp)
+		}
+	}
+}
+
 func TestGetUVTHasYearAndValue(t *testing.T) {
 	entry, ok := Get(UVT, "2025")
 	if !ok {

@@ -118,5 +118,45 @@
         "year": 2026,
         "risk_class": "V",
         "rate_bp": 696
+    },
+    {
+        "code": "2027-I",
+        "name": "ARL clase I 2027",
+        "description": "Tarifa mínima de cotización a riesgos laborales (ARL), clase de riesgo I (riesgo mínimo), año 2027.",
+        "year": 2027,
+        "risk_class": "I",
+        "rate_bp": 52
+    },
+    {
+        "code": "2027-II",
+        "name": "ARL clase II 2027",
+        "description": "Tarifa de cotización a riesgos laborales (ARL), clase de riesgo II (riesgo bajo), año 2027.",
+        "year": 2027,
+        "risk_class": "II",
+        "rate_bp": 104
+    },
+    {
+        "code": "2027-III",
+        "name": "ARL clase III 2027",
+        "description": "Tarifa de cotización a riesgos laborales (ARL), clase de riesgo III (riesgo medio), año 2027.",
+        "year": 2027,
+        "risk_class": "III",
+        "rate_bp": 244
+    },
+    {
+        "code": "2027-IV",
+        "name": "ARL clase IV 2027",
+        "description": "Tarifa de cotización a riesgos laborales (ARL), clase de riesgo IV (riesgo alto), año 2027.",
+        "year": 2027,
+        "risk_class": "IV",
+        "rate_bp": 435
+    },
+    {
+        "code": "2027-V",
+        "name": "ARL clase V 2027",
+        "description": "Tarifa máxima de cotización a riesgos laborales (ARL), clase de riesgo V (riesgo máximo), año 2027.",
+        "year": 2027,
+        "risk_class": "V",
+        "rate_bp": 696
     }
 ]
